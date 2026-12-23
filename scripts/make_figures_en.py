@@ -7,7 +7,7 @@
 
 [먼저 할 일]
   파이프라인을 끝까지 실행해 data/processed/, output/ 이 있어야 한다 (README의 Quick start).
-  matplotlib 이 필요하다: pip install matplotlib
+  matplotlib 이 필요하다 (requirements.txt 에 포함).
 
 [실행]
   python scripts/make_figures_en.py            # 9장 모두
@@ -448,8 +448,8 @@ def ep07():
     s, tag, rule, al, t_ok, t_bad = correlation_example()
     cause = str(rule["Correlate_Tag"])
     wb, wa = float(rule["Window_Before_Sec"]), float(rule["Window_After_Sec"])
-    m_all = pd.concat([pd.read_csv(f, usecols=["Timestamp", "cc_state"], parse_dates=["Timestamp"])
-                       for f in sorted(OPS.glob("CC_*_master.csv"))]).set_index("Timestamp")["cc_state"]
+    m_all = pd.concat([pd.read_csv(f, usecols=["Timestamp", "cc_state", "cc_event"], parse_dates=["Timestamp"])
+                       for f in sorted(OPS.glob("CC_*_master.csv"))]).set_index("Timestamp").sort_index()
     phase_name = {"stop": "plant stopped", "shutdown": "during shutdown", "starting": "during startup", "normal": "in normal operation"}
     fig = new_fig(7, "With its cause the alarm is expected; alone, it reopens",
                   f"Rule: '{nice(tag)}' is expected if '{nice(cause)}' appears within "
@@ -477,8 +477,14 @@ def ep07():
         ax.set_xlabel("seconds from the alarm", fontsize=16)
         ax.tick_params(axis="y", length=0)
         ax.spines["left"].set_visible(False)
-        st = m_all.asof(t.floor("min")) if len(m_all) else ""
-        fig.text(0.06 + k * 0.48, 0.775, f"{t:%b %d %H:%M:%S} · {phase_name.get(st, st)}", fontsize=18, fontweight="bold")
+        st = m_all["cc_state"].asof(t.floor("min")) if len(m_all) else ""
+        label = phase_name.get(st, st)
+        # 원인 신호(차단기 개방) 뒤 30분 안에 트립 표시 없는 정지 과정이 시작되면 계획 정지로 표시
+        nxt = m_all[(m_all.index >= t.floor("min")) & (m_all.index <= t + pd.Timedelta(minutes=30))]
+        if rel and (nxt["cc_state"] == "shutdown").any() and nxt["cc_event"].astype(str).isin(["none", "nan"]).all():
+            label = "planned shutdown (breaker opening)"
+        fig.text(0.06 + k * 0.48, 0.80, f"{t:%b %d %H:%M:%S}", fontsize=18, fontweight="bold", va="top")
+        fig.text(0.06 + k * 0.48, 0.755, label, fontsize=17, color=TEXT2, va="top")
         fig.patches.append(FancyBboxPatch((0.06 + k * 0.48, 0.085), 0.41, 0.065, boxstyle="round,pad=0.004,rounding_size=0.008",
                                           transform=fig.transFigure, facecolor=SURF, edgecolor=col, linewidth=3))
         fig.text(0.265 + k * 0.48, 0.1175, verdict, ha="center", va="center", fontsize=18)
@@ -500,7 +506,7 @@ def ep08():
         routine += int((c["Class"] == "정상이벤트").sum())
         for k, v in c.loc[c["Class"] == "알람이벤트", "Status"].value_counts().items():
             cnt[k] = cnt.get(k, 0) + int(v)
-    fig = new_fig(8, f"Every alarm event carries a status, and 'done' can reopen: {cnt['재발']} did",
+    fig = new_fig(8, "Every alarm event carries a status, and 'done' can reopen",
                   "Alarm-event kinds by status, GT + ST, at the end of the demo period")
 
     def box(x, y, w, h, key, color):
