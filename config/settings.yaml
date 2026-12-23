@@ -1,0 +1,73 @@
+# ============================================================
+# 공개판 설정 파일 (Settings)
+# 화면·보고서·판정에 쓰는 이름과 기준을 코드 대신 여기서 관리한다.
+# - 아날로그 값은 태그별 0~100%로 표준화되어 있으므로 기준값도 모두 % 단위다.
+# - 판정 기준값(thresholds)과 마일스톤 지점은 config/thresholds.yaml (자동 생성 파일)에 있다.
+# ============================================================
+
+demo:
+  # 시연용 '오늘' 날짜. 신규 등록일·경과일·데이터 최신성 판정에 쓴다.
+  # 비워 두면("") 컴퓨터의 실제 오늘 날짜를 쓴다.
+  today: "2031-03-10"
+
+report:
+  title_prefix: "복합화력 데모"            # 보고서 제목 앞에 붙는 이름
+  cycle_numbering_base_date: "2031-02-09" # 사이클 1회차의 기준일(보고서에 표시만 함)
+  permanently_missing_dates: []            # 영구 결측으로 확정한 날짜(YYMMDD) — 보고서 보류 대상에서 제외
+
+ai:
+  # AI 요약은 기본 꺼짐. 켜려면 enabled: true 로 바꾸고 .env 에 GEMINI_API_KEY 를 넣는다.
+  enabled: false
+  model: "gemini-2.5-pro"
+
+# 운전데이터에서 판정에 쓰는 핵심 컬럼(역할 → 컬럼 이름)
+columns:
+  gt_output: GT_OUTPUT
+  gt_speed: GT_SPEED
+  gt_vibration: GT_VIBRATION_MAX
+  st_output: ST_OUTPUT
+  st_speed: ST_SPEED
+  st_vibration: ST_VIBRATION_MAX
+
+# 고착값(같은 값이 오래 계속) 검사 대상과 최소 연속 길이(분)
+stuck_check:
+  columns: [gt_output, gt_speed, st_output, st_speed]
+  min_run_minutes: 240
+
+# 기동·정지 차트와 마일스톤 표에 그릴 컬럼(컬럼 이름: 화면 표시 이름)
+chart_tags:
+  GT:
+    GT_SPEED: "GT Speed"
+    GT_OUTPUT: "GT Output"
+    GT_EXHAUST_TEMP: "GT Exhaust Temp."
+    GT_VIBRATION_MAX: "GT Max Vibration"
+    GT_INLET_GUIDE_VANE_POS: "Inlet Guide Vane Position"
+    GT_GAS_CTRL_VLV_A_POS: "Gas Control Valve A"
+    GT_GAS_CTRL_VLV_B_POS: "Gas Control Valve B"
+    GT_GAS_CTRL_VLV_C_POS: "Gas Control Valve C"
+    GT_GAS_CTRL_VLV_D_POS: "Gas Control Valve D"
+    GT_EXH_TEMP_SPREAD_1: "Exhaust Temp. Spread 1"
+    GT_FUEL_GAS_TEMP: "Fuel Gas Temp."
+    GT_FUEL_GAS_CAVITY_A_PRESS: "Fuel Gas Cavity A Press."
+  ST:
+    ST_SPEED: "ST Speed"
+    ST_OUTPUT: "ST Output"
+    ST_MAIN_STEAM_PRESSURE: "Main Steam Pressure"
+    ST_MAIN_STEAM_TEMP: "Main Steam Temp."
+    ST_HOT_REHEAT_PRESSURE: "Hot Reheat Pressure"
+    ST_HOT_REHEAT_TEMP: "Hot Reheat Temp."
+    ST_LP_STEAM_PRESSURE: "LP Steam Pressure"
+    ST_LP_STEAM_TEMP: "LP Steam Temp."
+    ST_EXHAUST_TEMP: "Exhaust Temp."
+    ST_VIBRATION_MAX: "ST Max Vibration"
+    ST_HP_METAL_TEMP: "HP Metal Temp."
+    ST_THRUST_BEARING_TEMP_MAX: "Thrust Bearing Metal Temp."
+    ST_JOURNAL_BEARING_TEMP_MAX: "Journal Bearing Metal Temp."
+
+# 알람 파일의 장치(Device) 이름. 목록에 없는 장치가 나오면 경고만 한다.
+alarm_devices:
+  GT: [GT, EXC1, SFC]
+  ST: [ST, EXC2]
+
+# 운전데이터 원본 파일에서 헤더 줄을 찾을 때 반드시 있어야 하는 컬럼(2개 이상 보이면 헤더로 인정)
+header_required_columns: [GT_OUTPUT, GT_SPEED, ST_OUTPUT, ST_SPEED]

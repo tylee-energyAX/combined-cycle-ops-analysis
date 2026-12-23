@@ -1,0 +1,220 @@
+﻿Sequence_Type,Avg_Time_From_Start,Tag,State,Description
+starting,+00m 00s,GT_MASTER_CTRL_STARTUP_PERMISSIVE,ALARMED,Master control startup permissive is satisfied
+starting,+00m 00s,GT_EMERG_SEAL_OIL_PUMP_TEST_PASSED,NORMAL,DC emergency seal oil pump test passed all checks
+starting,+00m 00s,GT_EMERG_LUBE_PUMP_TEST_PASSED,NORMAL,DC emergency lube oil pump test passed all checks
+starting,+00m 00s,GT_EMERG_SEAL_OIL_PUMP_RUN_CMD,NORMAL,Run command to the DC emergency seal oil pump
+starting,+00m 00s,GT_EMERG_LUBE_PUMP_RUN_CMD,NORMAL,Gas turbine: emergency lube pump run command
+starting,+00m 00s,GT_EMERG_LUBE_PUMP_CONTACTOR,ALARMED,Gas turbine: emergency lube pump contactor
+starting,+00m 00s,GT_EMERG_SEAL_OIL_PUMP_CONTACTOR,ALARMED,Contactor status of the DC emergency seal oil pump
+starting,+00m 00s,GT_EMERG_SEAL_OIL_PUMP_RUNNING_EVENT,ALARMED,Event logged when emergency seal oil pump runs
+starting,+00m 00s,GT_EMERG_LUBE_PUMP_RUNNING_EVENT,ALARMED,Event logged when emergency lube oil pump runs
+starting,+00m 07s,GT_EMERG_SEAL_OIL_PUMP_TEST_PASSED,ALARMED,DC emergency seal oil pump test passed all checks
+starting,+00m 07s,GT_EMERG_LUBE_PUMP_TEST_PASSED,ALARMED,DC emergency lube oil pump test passed all checks
+starting,+00m 07s,GT_HEATING_BLANKET_ZONE_1_A_PID_OVERRIDE_CMD,ALARMED,Gas turbine: heating blanket zone 1 A controller override command
+starting,+00m 07s,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,ALARMED,Gas turbine: heating blanket zone 3 A controller override command
+starting,+00m 07s,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,ALARMED,Gas turbine: heating blanket zone 3 B controller override command
+starting,+00m 07s,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,ALARMED,Gas turbine: heating blanket zone 3 C controller override command
+starting,+00m 07s,GT_IGV_TRIP_SOLENOID_ENABLE,ALARMED,Inlet guide vane trip solenoid is enabled
+starting,+00m 07s,GT_IGV_COMMAND_ENABLE,ALARMED,Inlet guide vane positioning command is enabled
+starting,+00m 07s,GT_VSV_TRIP_SOLENOID_ENABLE,ALARMED,Variable stator vane trip solenoid is enabled
+starting,+00m 07s,GT_VSV_COMMAND_ENABLE,ALARMED,Variable stator vane positioning command is enabled
+starting,+00m 07s,GT_EMERG_LUBE_PUMP_RUNNING,ALARMED,Emergency lube oil pump is running
+starting,+00m 07s,GT_MASTER_PROTECTIVE,ALARMED,Master protective signal (unit allowed to run)
+starting,+00m 07s,GT_FUEL_GAS_MASTER_RUN_CMD,ALARMED,Fuel gas system run command
+starting,+00m 07s,GT_HEATING_BLANKET_MASTER_ENABLE,NORMAL,Heating blanket system is enabled
+starting,+00m 07s,GT_PERF_HEATER_LEAK_TEST_RESET,ALARMED,Reset of the fuel gas heater leak test result
+starting,+00m 07s,GT_PERF_HEATER_LEAK_TEST_FAIL_HP,NORMAL,Fuel gas heater leak test failed on the HP side
+starting,+00m 07s,GT_HEATING_BLANKET_ZONE_1_A_ON_CMD,NORMAL,Gas turbine: heating blanket zone 1 A on command
+starting,+00m 07s,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,NORMAL,Gas turbine: heating blanket zone 3 A on command
+starting,+00m 07s,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,NORMAL,Gas turbine: heating blanket zone 3 B on command
+starting,+00m 07s,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,NORMAL,Gas turbine: heating blanket zone 3 C on command
+starting,+00m 07s,GT_FUEL_GAS_AUX_STOP_VALVE_OPEN_CMD,ALARMED,Gas turbine: fuel gas aux stop valve open command
+starting,+00m 07s,GT_EMERG_SEAL_OIL_PUMP_RUN_CMD,ALARMED,Run command to the DC emergency seal oil pump
+starting,+00m 07s,GT_EMERG_LUBE_PUMP_RUN_CMD,ALARMED,Gas turbine: emergency lube pump run command
+starting,+00m 07s,GT_REMOTE_READY_TO_START_IND,NORMAL,Indication to remote panel that turbine is ready to start
+starting,+00m 07s,GT_EMERG_SEAL_OIL_PUMP_CONTACTOR,NORMAL,Contactor status of the DC emergency seal oil pump
+starting,+00m 07s,GT_EMERG_LUBE_PUMP_CONTACTOR,NORMAL,Gas turbine: emergency lube pump contactor
+starting,+00m 07s,GT_EMERG_SEAL_OIL_PUMP_RUNNING_EVENT,NORMAL,Event logged when emergency seal oil pump runs
+starting,+00m 07s,GT_EMERG_LUBE_PUMP_RUNNING_EVENT,NORMAL,Event logged when emergency lube oil pump runs
+starting,+00m 07s,GT_EMERG_LUBE_PUMP_RUNNING,NORMAL,Emergency lube oil pump is running
+starting,+00m 08s,GT_FUEL_GAS_SSOV_CLOSED_LS,NORMAL,Switch shows the fuel gas safety shutoff valve is closed
+starting,+00m 09s,GT_STATIC_START_MASTER_PERMISSIVE,ALARMED,Static start master permissive is satisfied
+starting,+00m 09s,GT_STATIC_STARTER_CONNECT_INITIATE,ALARMED,Begin sequence to connect the static starter
+starting,+00m 09s,GT_FUEL_GAS_SSOV_OPEN_LS,ALARMED,Switch shows the fuel gas safety shutoff valve is open
+starting,+00m 09s,SFC_SOURCE_ISOLATOR_BREAKER_CLOSED,ALARMED,Static starter supply isolating breaker is closed
+starting,+00m 09s,GT_STATIC_STARTER_NEUTRAL_GND_SW_OPEN_CMD,ALARMED,Command to open the static starter neutral grounding switch
+starting,+00m 10s,SFC_DRIVE_READY,ALARMED,Static starter drive is ready to run
+starting,+00m 12s,GT_STATIC_STARTER_NEUTRAL_GND_SW_OPEN,ALARMED,Static starter neutral grounding switch is open
+starting,+00m 12s,GT_STATIC_STARTER_NEUTRAL_GND_SW_OPEN_CMD,NORMAL,Command to open the static starter neutral grounding switch
+starting,+00m 12s,GT_STATIC_STARTER_DISCONNECT_SW_CLOSE_CMD,ALARMED,Command to close the static starter disconnect switch
+starting,+00m 12s,GT_STATIC_STARTER_DISCONNECT_SW_OPEN,NORMAL,Static starter disconnect switch is open
+starting,+00m 13s,GT_STATIC_STARTER_EMERGENCY_TRIP_BYPASS,NORMAL,Bypass of the static starter emergency trip
+starting,+00m 17s,GT_STATIC_STARTER_DISCONNECT_SW_CLOSED,ALARMED,Static starter disconnect switch is closed
+starting,+00m 17s,GT_STATIC_STARTER_CONNECT_COMPLETE,ALARMED,Static starter connection sequence has completed
+starting,+00m 17s,GT_STATIC_START_MASTER_CTRL_CMD,ALARMED,Master control signal telling the static starter to run
+starting,+00m 17s,GT_STATIC_STARTER_DISCONNECT_SW_CLOSE_CMD,NORMAL,Command to close the static starter disconnect switch
+starting,+00m 42s,GT_SPEED_COOLDOWN_SLOW_ROLL_START,ALARMED,Speed level at which cooldown slow roll begins
+starting,+00m 54s,GT_STATIC_STARTER_CONNECT_INITIATE,NORMAL,Begin sequence to connect the static starter
+starting,+01m 09s,GT_SPEED_CRANKING,ALARMED,Shaft speed has reached cranking speed
+starting,+01m 29s,GT_GAS_LEAK_TEST_DONE_IGNITION_PERMISSIVE,NORMAL,"Fuel gas leak test done, ignition allowed"
+starting,+01m 29s,GT_GAS_LEAK_TEST_MASTER_ENABLE,ALARMED,Fuel gas leak test is enabled
+starting,+01m 45s,GT_FUEL_GAS_CAVITY_A_CTRL_VLV_POS_REF_FORCE,ALARMED,Fuel gas cavity A control valve position reference is forced
+starting,+01m 53s,GT_FUEL_GAS_CAVITY_A_CTRL_VLV_POS_REF_FORCE,NORMAL,Fuel gas cavity A control valve position reference is forced
+starting,+02m 08s,GT_GAS_LEAK_TESTS_ALL_COMPLETE,ALARMED,All stages of fuel gas leak testing are complete
+starting,+02m 14s,GT_GAS_LEAK_TEST_DONE_IGNITION_PERMISSIVE,ALARMED,"Fuel gas leak test done, ignition allowed"
+starting,+02m 14s,GT_GAS_LEAK_TEST_MASTER_ENABLE,NORMAL,Fuel gas leak test is enabled
+starting,+02m 48s,GT_FUEL_GAS_VENT_VLV_B_SAFETY_CMD,NORMAL,Gas turbine: fuel gas vent valve B safety command
+starting,+02m 48s,GT_FUEL_GAS_VENT_VLV_B_RELAY_FEEDBACK,NORMAL,Gas turbine: fuel gas vent valve B relay feedback
+starting,+08m 40s,GT_FUEL_GAS_VENT_VLV_B_SAFETY_CMD,ALARMED,Gas turbine: fuel gas vent valve B safety command
+starting,+08m 40s,GT_FUEL_GAS_VENT_VLV_B_RELAY_FEEDBACK,ALARMED,Gas turbine: fuel gas vent valve B relay feedback
+starting,+08m 40s,GT_PURGE_VENT_TIMER,ALARMED,Turbine purge/vent timer
+starting,+08m 41s,GT_PURGE_COMPLETE,ALARMED,Turbine purge timer has finished
+starting,+08m 49s,GT_REMOTE_START_SELECTED,NORMAL,Hardwired remote panel selects gas turbine start
+starting,+11m 18s,GT_SPEED_MIN_FIRING_AFTER_PURGE_COASTDOWN,ALARMED,Speed suitable for firing after coasting down from purge
+starting,+11m 30s,GT_IGNITION_PERMISSIVE_STATUS,ALARMED,Permissive to begin ignition is satisfied
+starting,+11m 30s,GT_IGNITION_PERMISSIVE_RELAY,ALARMED,Permissive that allows ignition to proceed
+starting,+11m 30s,GT_IGNITION_EXCITER_CHANNEL_FAULT,ALARMED,"Ignition exciter channel fault, signal goes low when faulted"
+starting,+11m 33s,GT_FLAME_DETECTOR_A,ALARMED,Gas turbine: flame detector A
+starting,+11m 34s,GT_FLAME_DETECTED,ALARMED,Combustion flame is detected
+starting,+11m 34s,GT_FLAME_DETECTOR_C,ALARMED,Gas turbine: flame detector C
+starting,+11m 34s,GT_FLAME_DETECTOR_D,ALARMED,Gas turbine: flame detector D
+starting,+11m 34s,GT_WARMUP_TIMER,ALARMED,Turbine warm-up timer
+starting,+11m 34s,GT_FLAME_DETECTOR_B,ALARMED,Gas turbine: flame detector B
+starting,+11m 34s,GT_FLAME_ON,ALARMED,Flame is established in the gas turbine combustors
+starting,+11m 34s,GT_PERF_HEATER_ON,ALARMED,Fuel gas performance heater is switched on
+starting,+11m 40s,GT_IGNITION_PERMISSIVE_STATUS,NORMAL,Permissive to begin ignition is satisfied
+starting,+11m 40s,GT_IGNITION_PERMISSIVE_RELAY,NORMAL,Permissive that allows ignition to proceed
+starting,+11m 40s,GT_IGNITION_EXCITER_CHANNEL_FAULT,NORMAL,"Ignition exciter channel fault, signal goes low when faulted"
+starting,+13m 28s,GT_SPEED_HP_ACCELERATING,ALARMED,Shaft speed has reached the accelerating speed level
+starting,+13m 29s,GT_TURNING_GEAR_LIFT_OIL_PRESS_INTERLOCK,NORMAL,Turning gear interlock based on lift oil pressure
+starting,+13m 29s,GT_TURNING_GEAR_MOTOR_A_STARTER_GROUP_FAULT,ALARMED,Turning gear motor A starter reports a grouped fault
+starting,+13m 30s,GT_TURNING_GEAR_MOTOR_A_NOT_AVAILABLE,ALARMED,Turning gear motor A is not available
+starting,+13m 30s,GT_TURNING_GEAR_MOTOR_A_FAULT,ALARMED,Turning gear motor A has a fault
+starting,+17m 34s,GT_INLET_BLEED_HEAT_ENABLED,ALARMED,Inlet bleed heat is enabled
+starting,+17m 35s,GT_STATIC_STARTER_CONNECT_COMPLETE,NORMAL,Static starter connection sequence has completed
+starting,+17m 36s,GT_STATIC_START_MASTER_CTRL_CMD,NORMAL,Master control signal telling the static starter to run
+starting,+17m 37s,SFC_DRIVE_READY,NORMAL,Static starter drive is ready to run
+starting,+17m 37s,SFC_SOURCE_ISOLATOR_BREAKER_CLOSED,NORMAL,Static starter supply isolating breaker is closed
+starting,+17m 38s,GT_SPEED_LEVEL_SIGNAL,ALARMED,Gas turbine: speed level signal
+starting,+17m 38s,GT_STATIC_STARTER_DISCONNECT_INITIATE,ALARMED,Begin sequence to disconnect the static starter
+starting,+17m 38s,GT_STATIC_STARTER_DISCONNECT_SW_OPEN_CMD,ALARMED,Command to open the static starter disconnect switch
+starting,+17m 39s,GT_STATIC_STARTER_DISCONNECT_SW_CLOSED,NORMAL,Static starter disconnect switch is closed
+starting,+17m 40s,GT_STATIC_STARTER_DISCONNECT_INITIATE,NORMAL,Begin sequence to disconnect the static starter
+starting,+17m 43s,GT_STATIC_STARTER_DISCONNECT_SW_OPEN,ALARMED,Static starter disconnect switch is open
+starting,+17m 43s,GT_STATIC_STARTER_NEUTRAL_GND_SW_CLOSE_CMD,ALARMED,Command to close the static starter neutral grounding switch
+starting,+17m 43s,GT_STATIC_STARTER_EMERGENCY_TRIP_BYPASS,ALARMED,Bypass of the static starter emergency trip
+starting,+17m 43s,GT_STATIC_STARTER_DISCONNECT_SW_OPEN_CMD,NORMAL,Command to open the static starter disconnect switch
+starting,+17m 44s,GT_STATIC_STARTER_NEUTRAL_GND_SW_OPEN,NORMAL,Static starter neutral grounding switch is open
+starting,+17m 45s,GT_STATIC_START_SEQUENCE_COMPLETE,ALARMED,Static start sequence has completed
+starting,+17m 45s,GT_STATIC_START_MASTER_PERMISSIVE,NORMAL,Static start master permissive is satisfied
+starting,+17m 46s,GT_STATIC_STARTER_NEUTRAL_GND_SW_CLOSE_CMD,NORMAL,Command to close the static starter neutral grounding switch
+starting,+17m 48s,GT_STATIC_START_MODE_ACTIVE,NORMAL,Unit is being started by the static starter
+starting,+17m 48s,EXC1_AUTO_MODE_ACTIVE,ALARMED,Exciter is regulating in automatic mode
+starting,+17m 48s,EXC1_MANUAL_MODE_ACTIVE,NORMAL,Exciter is regulating in manual mode
+starting,+17m 56s,GT_PERF_HTR_IP_WATER_OUTLET_FLOW_CTRL_AUTO,ALARMED,Perf heater IP water outlet flow controller is in auto
+starting,+17m 56s,GT_PERF_HTR_IP_WATER_OUTLET_FLOW_CTRL_OVERRIDE,NORMAL,Perf heater IP water outlet flow controller is overridden
+starting,+17m 56s,GT_SPEED_HP_OPERATING,ALARMED,Shaft speed has reached operating speed
+starting,+18m 07s,GT_SPEED_FIELD_FLASHING,ALARMED,Shaft speed has reached the field flashing level
+starting,+18m 36s,GT_COMPLETE_SEQUENCE,ALARMED,Turbine start sequence is complete
+starting,+18m 36s,GT_REMOTE_SEQUENCE_IN_PROGRESS_IND,NORMAL,Indication to remote panel that a sequence is in progress
+starting,+19m 45s,GT_REMOTE_AUTO_SYNC_SELECTED,ALARMED,Hardwired remote panel selects automatic synchronizing
+starting,+19m 45s,GT_SYNC_OFF,NORMAL,Generator synchronizing function is switched off
+starting,+19m 48s,GT_REMOTE_AUTO_SYNC_SELECTED,NORMAL,Hardwired remote panel selects automatic synchronizing
+starting,+19m 54s,GT_GEN_BREAKER_CLOSED_AUX,ALARMED,Auxiliary contact shows the generator breaker is closed
+starting,+19m 54s,EXC1_GEN_BREAKER_AUX_CONTACT,ALARMED,Auxiliary contact state of the generator breaker
+starting,+19m 54s,EXC1_GEN_BREAKER_CLOSED_ONLINE,ALARMED,Generator breaker is closed and the unit is online
+starting,+19m 54s,GT_GEN_BREAKER_STATUS,ALARMED,Generator breaker open/closed status
+starting,+19m 54s,GT_REMOTE_GEN_BREAKER_STATUS_IND,ALARMED,Generator breaker status sent to the hardwired remote panel
+starting,+19m 54s,GT_SYNC_OFF,ALARMED,Generator synchronizing function is switched off
+starting,+20m 24s,GT_MASTER_CTRL_STARTUP_PERMISSIVE,NORMAL,Master control startup permissive is satisfied
+starting,+20m 24s,GT_REMOTE_START_IND,NORMAL,Start indication sent to the hardwired remote panel
+starting,+23m 28s,GT_TEMP_MATCHING_EXHAUST_CTRL_PERMISSIVE,ALARMED,Temperature matching is allowed to control exhaust temperature
+starting,+23m 30s,GT_REMOTE_TEMP_MATCHING_SELECTED,ALARMED,Remote panel turns on exhaust temperature matching
+starting,+23m 30s,GT_TEMP_MATCHING_ENABLED,ALARMED,Exhaust temperature matching is enabled
+starting,+78m 14s,GT_REMOTE_TEMP_MATCHING_SELECTED,NORMAL,Remote panel turns on exhaust temperature matching
+starting,+78m 14s,GT_REMOTE_TEMP_MATCHING_DESELECTED,ALARMED,Remote panel turns off exhaust temperature matching
+starting,+78m 14s,GT_TEMP_MATCHING_ENABLED,NORMAL,Exhaust temperature matching is enabled
+starting,+78m 16s,GT_REMOTE_TEMP_MATCHING_DESELECTED,NORMAL,Remote panel turns off exhaust temperature matching
+starting,+135m 27s,GT_TEMP_MATCHING_EXHAUST_CTRL_PERMISSIVE,NORMAL,Temperature matching is allowed to control exhaust temperature
+starting,+136m 06s,GT_AT_MIN_EMISSION_LOAD,ALARMED,Gas turbine is at its minimum emissions-compliant turndown load
+starting,+136m 13s,GT_OUT_OF_EMISSION_COMPLIANCE,NORMAL,Unit is operating outside emissions compliance mode
+starting,+136m 22s,GT_AT_MIN_EMISSION_LOAD,NORMAL,Gas turbine is at its minimum emissions-compliant turndown load
+shutdown,+00m 11s,GT_GEN_BREAKER_CLOSED_AUX,NORMAL,Auxiliary contact shows the generator breaker is closed
+shutdown,+00m 11s,EXC1_GEN_BREAKER_AUX_CONTACT,NORMAL,Auxiliary contact state of the generator breaker
+shutdown,+00m 11s,EXC1_GEN_BREAKER_CLOSED_ONLINE,NORMAL,Generator breaker is closed and the unit is online
+shutdown,+00m 11s,GT_GEN_BREAKER_STATUS,NORMAL,Generator breaker open/closed status
+shutdown,+00m 11s,GT_GEN_BREAKER_OPENED_ALARM,ALARMED,Generator breaker has opened
+shutdown,+00m 11s,GT_REMOTE_GEN_BREAKER_STATUS_IND,NORMAL,Generator breaker status sent to the hardwired remote panel
+shutdown,+00m 11s,GT_PRIMARY_FREQ_REGULATION_ENABLED,NORMAL,Primary frequency regulation is enabled
+shutdown,+00m 13s,GT_GEN_BREAKER_OPENED_ALARM,NORMAL,Generator breaker has opened
+shutdown,+00m 22s,GT_SPEED_FIELD_FLASHING,NORMAL,Shaft speed has reached the field flashing level
+shutdown,+00m 23s,EXC1_RUNNING_STATE_REACHED,NORMAL,Exciter has reached its running state
+shutdown,+00m 23s,GT_EXCITER_RUNNING,NORMAL,Exciter reports running status
+shutdown,+00m 24s,GT_PERF_HTR_IP_WATER_OUTLET_FLOW_CTRL_AUTO,NORMAL,Perf heater IP water outlet flow controller is in auto
+shutdown,+00m 24s,GT_PERF_HTR_IP_WATER_OUTLET_FLOW_CTRL_MAN_REJECT,ALARMED,Perf heater IP water outlet flow controller rejected to manual
+shutdown,+00m 24s,GT_PERF_HTR_IP_WATER_OUTLET_FLOW_CTRL_OVERRIDE,ALARMED,Perf heater IP water outlet flow controller is overridden
+shutdown,+00m 24s,GT_SPEED_HP_OPERATING,NORMAL,Shaft speed has reached operating speed
+shutdown,+00m 24s,GT_PERF_HEATER_ON,NORMAL,Fuel gas performance heater is switched on
+shutdown,+00m 26s,GT_PERF_HTR_IP_WATER_OUTLET_FLOW_CTRL_MAN_REJECT,NORMAL,Perf heater IP water outlet flow controller rejected to manual
+shutdown,+00m 28s,EXC1_FIELD_BREAKER_AUX_CONTACT,NORMAL,Auxiliary contact state of the exciter field breaker
+shutdown,+00m 28s,EXC1_FIELD_BREAKER_CLOSED,NORMAL,Exciter DC field breaker is closed
+shutdown,+00m 28s,EXC1_STOP_STATE_REACHED,ALARMED,Exciter has reached its stopped state
+shutdown,+00m 28s,GT_EXCITER_STOPPED,ALARMED,Gas turbine: exciter stopped
+shutdown,+00m 30s,GT_INLET_BLEED_HEAT_ENABLED,NORMAL,Inlet bleed heat is enabled
+shutdown,+00m 35s,GT_SPEED_LEVEL_SIGNAL,NORMAL,Gas turbine: speed level signal
+shutdown,+00m 35s,GT_STATIC_START_SEQUENCE_COMPLETE,NORMAL,Static start sequence has completed
+shutdown,+00m 35s,EXC1_AUTO_MODE_ACTIVE,NORMAL,Exciter is regulating in automatic mode
+shutdown,+00m 35s,EXC1_MANUAL_MODE_ACTIVE,ALARMED,Exciter is regulating in manual mode
+shutdown,+01m 31s,GT_MASTER_PROTECTIVE,NORMAL,Master protective signal (unit allowed to run)
+shutdown,+01m 31s,GT_FUEL_GAS_MASTER_RUN_CMD,NORMAL,Fuel gas system run command
+shutdown,+01m 31s,GT_PERF_HEATER_LEAK_TEST_RESET,NORMAL,Reset of the fuel gas heater leak test result
+shutdown,+01m 31s,GT_FUEL_GAS_PURGE_PERMISSIVE,NORMAL,Fuel gas system unit purge is permitted
+shutdown,+01m 31s,GT_FUEL_GAS_VENT_VLV_B_CLOSE_CMD,NORMAL,Gas turbine: fuel gas vent valve B close command
+shutdown,+01m 31s,GT_FUEL_GAS_AUX_STOP_VALVE_OPEN_CMD,NORMAL,Gas turbine: fuel gas aux stop valve open command
+shutdown,+01m 32s,GT_FUEL_GAS_AUX_SSOV_OPEN_LS,NORMAL,Switch shows the auxiliary safety shutoff valve is open
+shutdown,+01m 32s,GT_FLAME_DETECTOR_A,NORMAL,Gas turbine: flame detector A
+shutdown,+01m 32s,GT_FLAME_DETECTED,NORMAL,Combustion flame is detected
+shutdown,+01m 32s,GT_FLAME_DETECTOR_C,NORMAL,Gas turbine: flame detector C
+shutdown,+01m 32s,GT_FLAME_DETECTOR_D,NORMAL,Gas turbine: flame detector D
+shutdown,+01m 32s,GT_FLAME_DETECTOR_B,NORMAL,Gas turbine: flame detector B
+shutdown,+01m 32s,GT_FUEL_GAS_AUX_SSOV_CLOSED_LS,ALARMED,Switch shows the auxiliary safety shutoff valve is closed
+shutdown,+01m 32s,GT_FUEL_GAS_VENT_VLV_B_CLOSED_LS,NORMAL,Gas turbine: fuel gas vent valve B closed limit switch
+shutdown,+01m 32s,GT_FUEL_GAS_VENT_VLV_B_OPEN_LS,ALARMED,Gas turbine: fuel gas vent valve B open limit switch
+shutdown,+01m 33s,GT_WARMUP_TIMER,NORMAL,Turbine warm-up timer
+shutdown,+01m 33s,GT_SPEED_MIN_FIRING_AFTER_PURGE_COASTDOWN,NORMAL,Speed suitable for firing after coasting down from purge
+shutdown,+01m 33s,GT_PURGE_VENT_TIMER,NORMAL,Turbine purge/vent timer
+shutdown,+01m 33s,GT_IGNITION_PERMISSIVE_SAFETY_CMD,NORMAL,Safety controller output permitting the ignition system to fire
+shutdown,+01m 33s,GT_IGNITION_PERMISSIVE_RELAY_FEEDBACK,NORMAL,"Relay feedback for ignition permissive output, high when closed"
+shutdown,+01m 33s,GT_FLAME_ON,NORMAL,Flame is established in the gas turbine combustors
+shutdown,+01m 33s,GT_PURGE_COMPLETE,NORMAL,Turbine purge timer has finished
+shutdown,+01m 33s,GT_FUEL_GAS_SSOV_OPEN_LS,NORMAL,Switch shows the fuel gas safety shutoff valve is open
+shutdown,+01m 35s,GT_FUEL_GAS_SSOV_CLOSED_LS,ALARMED,Switch shows the fuel gas safety shutoff valve is closed
+shutdown,+01m 40s,GT_REMOTE_STOP_SELECTED,NORMAL,Hardwired remote panel selects gas turbine stop
+shutdown,+01m 48s,GT_SPEED_HP_ACCELERATING,NORMAL,Shaft speed has reached the accelerating speed level
+shutdown,+02m 12s,GT_TURNING_GEAR_LIFT_OIL_PRESS_INTERLOCK,ALARMED,Turning gear interlock based on lift oil pressure
+shutdown,+02m 12s,GT_TURNING_GEAR_MOTOR_A_STARTER_GROUP_FAULT,NORMAL,Turning gear motor A starter reports a grouped fault
+shutdown,+02m 12s,GT_TURNING_GEAR_MOTOR_A_NOT_AVAILABLE,NORMAL,Turning gear motor A is not available
+shutdown,+02m 12s,GT_TURNING_GEAR_MOTOR_A_FAULT,NORMAL,Turning gear motor A has a fault
+shutdown,+02m 18s,GT_HEATING_BLANKET_ZONE_1_A_PID_OVERRIDE_CMD,NORMAL,Gas turbine: heating blanket zone 1 A controller override command
+shutdown,+02m 18s,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,NORMAL,Gas turbine: heating blanket zone 3 A controller override command
+shutdown,+02m 18s,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,NORMAL,Gas turbine: heating blanket zone 3 B controller override command
+shutdown,+02m 18s,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,NORMAL,Gas turbine: heating blanket zone 3 C controller override command
+shutdown,+02m 18s,GT_HEATING_BLANKET_MASTER_ENABLE,ALARMED,Heating blanket system is enabled
+shutdown,+02m 19s,GT_HEATING_BLANKET_ZONE_1_A_ON_CMD,ALARMED,Gas turbine: heating blanket zone 1 A on command
+shutdown,+02m 19s,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,ALARMED,Gas turbine: heating blanket zone 3 A on command
+shutdown,+02m 19s,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,ALARMED,Gas turbine: heating blanket zone 3 B on command
+shutdown,+02m 19s,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,ALARMED,Gas turbine: heating blanket zone 3 C on command
+shutdown,+05m 22s,GT_SPEED_MINIMUM,NORMAL,Shaft speed is above the minimum speed level
+shutdown,+05m 22s,GT_START_ABORTED_FUEL_SHUTOFF,ALARMED,Start aborted by shutdown; fuel cut off immediately
+shutdown,+05m 22s,GT_NORMAL_SHUTDOWN,NORMAL,Normal shutdown is in progress
+shutdown,+05m 22s,GT_START_ABORTED_FUEL_SHUTOFF,NORMAL,Start aborted by shutdown; fuel cut off immediately
+shutdown,+05m 22s,GT_REMOTE_NORMAL_SHUTDOWN_IND,NORMAL,Indication to remote panel of a normal shutdown
+shutdown,+08m 15s,GT_SPEED_CRANKING,NORMAL,Shaft speed has reached cranking speed
+shutdown,+11m 45s,GT_IGNITION_PERMISSIVE_SAFETY_CMD,ALARMED,Safety controller output permitting the ignition system to fire
+shutdown,+11m 45s,GT_IGNITION_PERMISSIVE_RELAY_FEEDBACK,ALARMED,"Relay feedback for ignition permissive output, high when closed"
+shutdown,+22m 14s,GT_IP_FEEDWATER_PUMP_RUNNING,NORMAL,Intermediate pressure feedwater pump is in service
+shutdown,+24m 58s,GT_SPEED_COOLDOWN_SLOW_ROLL_START,NORMAL,Speed level at which cooldown slow roll begins
+shutdown,+24m 58s,GT_IGV_TRIP_SOLENOID_ENABLE,NORMAL,Inlet guide vane trip solenoid is enabled
+shutdown,+24m 58s,GT_IGV_COMMAND_ENABLE,NORMAL,Inlet guide vane positioning command is enabled
+shutdown,+24m 58s,GT_VSV_TRIP_SOLENOID_ENABLE,NORMAL,Variable stator vane trip solenoid is enabled
+shutdown,+24m 58s,GT_VSV_COMMAND_ENABLE,NORMAL,Variable stator vane positioning command is enabled

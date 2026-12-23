@@ -1,0 +1,348 @@
+﻿Device Time ( Local Time ),Device Name,Alarm Class,Alarm State,Variable Name,Description,Severity
+2031-02-17T00:08:34.367,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T00:08:34.439,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T00:08:34.439,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T00:28:34.369,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T00:28:34.440,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T00:28:34.440,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T00:48:34.452,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T00:48:34.524,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T00:48:34.524,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T01:08:34.455,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T01:08:34.527,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T01:08:34.527,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T01:28:34.539,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T01:28:34.610,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T01:28:34.610,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T01:48:34.541,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T01:48:34.612,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T01:48:34.612,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T02:08:34.624,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T02:08:34.696,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T02:08:34.696,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T02:28:34.627,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T02:28:34.698,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T02:28:34.698,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T02:48:34.710,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T02:48:34.781,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T02:48:34.781,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T02:56:28.790,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T02:56:33.635,GT,DIAG,ALARMED,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,2
+2031-02-17T02:56:37.550,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T02:56:57.950,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T02:56:57.950,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T02:59:42.471,GT,ALERT,ALARMED,GT_GAS_FILTER_A_DRAIN_VLV_FAULT,Gas filter A lower drain valve has a device fault,2
+2031-02-17T02:59:42.511,GT,DIAG,ALARMED,GT_GAS_FILTER_A_DRAIN_VLV_DISCREPANCY,Gas filter A lower drain valve position disagrees with command,2
+2031-02-17T03:00:25.191,GT,DIAG,NORMAL,GT_GAS_FILTER_A_DRAIN_VLV_DISCREPANCY,Gas filter A lower drain valve position disagrees with command,1
+2031-02-17T03:00:25.191,GT,ALERT,NORMAL,GT_GAS_FILTER_A_DRAIN_VLV_FAULT,Gas filter A lower drain valve has a device fault,1
+2031-02-17T03:08:34.712,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T03:08:34.783,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T03:08:34.783,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T03:28:34.795,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T03:28:34.866,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T03:28:34.866,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T03:48:34.798,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T03:48:34.870,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T03:48:34.870,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T04:08:34.881,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T04:08:34.953,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T04:08:34.953,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T04:28:34.884,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T04:28:34.955,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T04:28:34.955,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T04:32:59.524,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T04:33:04.440,GT,DIAG,ALARMED,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,2
+2031-02-17T04:33:09.004,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:33:33.246,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T04:48:34.966,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T04:48:35.038,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T04:48:35.038,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T04:56:27.062,GT,SOE,ALARMED,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,2
+2031-02-17T04:56:27.227,GT,SOE,NORMAL,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,1
+2031-02-17T04:56:28.764,GT,SOE,ALARMED,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,2
+2031-02-17T04:56:30.303,GT,SOE,NORMAL,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,1
+2031-02-17T04:56:33.020,GT,SOE,ALARMED,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,2
+2031-02-17T04:56:37.588,GT,SOE,NORMAL,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,1
+2031-02-17T04:56:38.966,GT,SOE,ALARMED,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,2
+2031-02-17T05:08:34.968,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T05:08:35.041,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T05:08:35.041,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T05:28:35.052,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T05:28:35.123,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T05:28:35.123,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T05:48:35.055,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T05:48:35.126,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T05:48:35.126,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T05:52:40.335,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T05:52:44.095,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T05:52:52.495,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T05:52:55.615,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T05:53:29.615,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T05:53:33.375,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T06:08:35.137,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T06:08:35.209,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T06:08:35.209,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T06:28:35.141,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T06:28:35.212,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T06:28:35.212,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T06:48:35.223,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T06:48:35.294,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T06:48:35.294,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T06:58:26.584,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T06:58:27.864,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T06:58:34.904,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T06:58:38.744,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T07:08:35.225,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T07:08:35.298,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T07:08:35.298,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T07:28:35.308,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T07:28:35.380,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T07:28:35.380,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T07:48:35.312,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T07:48:35.383,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T07:48:35.383,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T07:52:54.432,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T07:52:54.472,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T07:53:15.552,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T07:53:16.152,GT,DIAG,ALARMED,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,2
+2031-02-17T07:53:30.952,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T07:55:18.432,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T07:55:22.312,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T07:55:53.632,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T07:56:07.753,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T08:00:23.043,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T08:00:23.043,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T08:00:56.353,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T08:01:00.800,GT,DIAG,ALARMED,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,2
+2031-02-17T08:01:15.593,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T08:02:09.283,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T08:08:35.394,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T08:08:35.466,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T08:08:35.466,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T08:28:35.397,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T08:28:35.469,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T08:28:35.469,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T08:48:35.479,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T08:48:35.552,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T08:48:35.552,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T09:08:35.482,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T09:08:35.554,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T09:08:35.554,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T09:08:35.560,GT,SOE,NORMAL,GT_TURNING_GEAR_LIFT_OIL_PRESS_INTERLOCK,Turning gear interlock based on lift oil pressure,1
+2031-02-17T09:08:35.561,GT,SOE,ALARMED,GT_TURNING_GEAR_LIFT_OIL_PRESS_INTERLOCK,Turning gear interlock based on lift oil pressure,2
+2031-02-17T09:28:35.565,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T09:28:35.637,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T09:28:35.637,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T09:48:35.568,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T09:48:35.640,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T09:48:35.640,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T09:48:35.646,GT,SOE,NORMAL,GT_REMOTE_TRIP_IND,Trip indication sent to the hardwired remote panel,1
+2031-02-17T09:48:35.647,GT,SOE,ALARMED,GT_REMOTE_TRIP_IND,Trip indication sent to the hardwired remote panel,2
+2031-02-17T10:08:35.651,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T10:08:35.723,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T10:08:35.723,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T10:12:11.007,GT,DIAG,ALARMED,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,2
+2031-02-17T10:13:05.410,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T10:13:05.410,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T10:13:05.410,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T10:13:05.410,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T10:13:05.410,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T10:13:05.410,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T10:13:05.410,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T10:13:05.410,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T10:13:05.410,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T10:13:05.410,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T10:28:35.654,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T10:28:35.726,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T10:28:35.726,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T10:48:35.737,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T10:48:35.808,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T10:48:35.808,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T11:08:35.739,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T11:08:35.811,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T11:08:35.811,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T11:28:35.822,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T11:28:35.894,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T11:28:35.894,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T11:48:35.825,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T11:48:35.897,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T11:48:35.897,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T12:08:35.908,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T12:08:35.979,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T12:08:35.979,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T12:28:35.911,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T12:28:35.982,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T12:28:35.982,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T12:37:44.392,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T12:37:47.787,GT,DIAG,ALARMED,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,2
+2031-02-17T12:37:53.592,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T12:38:34.509,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T12:38:34.509,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T12:38:34.509,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T12:38:34.509,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T12:38:34.509,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T12:38:34.509,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T12:38:34.509,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T12:38:34.509,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T12:38:34.509,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T12:38:34.509,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T12:48:35.994,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T12:48:36.065,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T12:48:36.065,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T13:08:35.997,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T13:08:36.068,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T13:08:36.068,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T13:28:36.079,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T13:28:36.151,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T13:28:36.151,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T13:48:36.082,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T13:48:36.153,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T13:48:36.153,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T14:08:36.165,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T14:08:36.236,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T14:08:36.236,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T14:28:36.167,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T14:28:36.239,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T14:28:36.239,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T14:48:36.250,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T14:48:36.322,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T14:48:36.322,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T15:08:36.254,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T15:08:36.325,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T15:08:36.325,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T15:28:36.336,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T15:28:36.408,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T15:28:36.408,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T15:48:36.339,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T15:48:36.411,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T15:48:36.411,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T16:08:36.421,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T16:08:36.493,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T16:08:36.493,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T16:10:13.861,GT,DIAG,BAD QLTY,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve (bad quality),2
+2031-02-17T16:10:18.709,GT,DIAG,ALARMED,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,2
+2031-02-17T16:10:25.182,GT,ANALOG,NORMAL,GT_ONLINE_WATER_WASH_SUPPLY_VALVE_FEEDBACK,Position feedback of the online compressor wash supply valve,1
+2031-02-17T16:11:05.430,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T16:11:05.430,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T16:11:05.430,GT,DIAG,NORMAL,GT_DISCRETE_OUTPUT_DEVICE_FAULT_STATE,Gas turbine: discrete output device fault state,1
+2031-02-17T16:28:36.424,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T16:28:36.496,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T16:28:36.496,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T16:48:36.507,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T16:48:36.579,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T16:48:36.579,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T17:08:36.510,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T17:08:36.581,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T17:08:36.582,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T17:08:36.588,GT,SOE,ALARMED,GT_GEN_STATOR_GROUND_INJECTION_FAIL,Stator ground fault injection signal failed in protection relay,2
+2031-02-17T17:08:36.588,GT,SOE,NORMAL,GT_GEN_STATOR_GROUND_INJECTION_FAIL,Stator ground fault injection signal failed in protection relay,1
+2031-02-17T17:28:36.593,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T17:28:36.665,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T17:28:36.665,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T17:48:36.595,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T17:48:36.668,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T17:48:36.668,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T18:08:36.678,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T18:08:36.750,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T18:08:36.750,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T18:28:36.682,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T18:28:36.753,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T18:28:36.753,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T18:48:36.764,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T18:48:36.836,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T18:48:36.836,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T19:03:53.695,GT,SOE,NORMAL,GT_COMPT_DOOR_A_LIMIT_SWITCH,Gas turbine: compartment door A limit switch,1
+2031-02-17T19:03:58.869,GT,SOE,ALARMED,GT_COMPT_DOOR_A_LIMIT_SWITCH,Gas turbine: compartment door A limit switch,2
+2031-02-17T19:05:11.823,GT,SOE,NORMAL,GT_COMPT_DOOR_A_LIMIT_SWITCH,Gas turbine: compartment door A limit switch,1
+2031-02-17T19:08:36.767,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T19:08:36.839,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T19:08:36.839,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T19:28:36.850,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T19:28:36.921,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T19:28:36.921,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T19:48:36.852,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T19:48:36.924,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T19:48:36.924,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T20:02:54.838,GT,SOE,NORMAL,GT_COMPT_DOOR_C_LIMIT_SWITCH,Gas turbine: compartment door C limit switch,1
+2031-02-17T20:02:59.040,GT,SOE,ALARMED,GT_COMPT_DOOR_C_LIMIT_SWITCH,Gas turbine: compartment door C limit switch,2
+2031-02-17T20:03:44.721,GT,SOE,NORMAL,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,1
+2031-02-17T20:03:49.859,GT,SOE,ALARMED,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,2
+2031-02-17T20:03:50.927,GT,SOE,NORMAL,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,1
+2031-02-17T20:05:25.707,GT,SOE,ALARMED,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,2
+2031-02-17T20:08:37.175,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T20:08:37.247,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T20:08:37.247,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T20:21:24.074,GT,SOE,ALARMED,GT_COMPT_DOOR_A_LIMIT_SWITCH,Gas turbine: compartment door A limit switch,2
+2031-02-17T20:28:37.178,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T20:28:37.249,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T20:28:37.249,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T20:48:37.260,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T20:48:37.332,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T20:48:37.332,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T21:08:37.262,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T21:08:37.335,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T21:08:37.335,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T21:28:37.347,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T21:28:37.418,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T21:28:37.418,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T21:48:37.348,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T21:48:37.420,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T21:48:37.420,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T22:08:37.431,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T22:08:37.503,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T22:08:37.503,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T22:28:37.435,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T22:28:37.506,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T22:28:37.506,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T22:48:37.517,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T22:48:37.590,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T22:48:37.590,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T23:08:37.520,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T23:08:37.591,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T23:08:37.592,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T23:28:37.603,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-17T23:28:37.675,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-17T23:28:37.675,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-17T23:48:37.606,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-17T23:48:37.677,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-17T23:48:37.677,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-17T23:51:35.326,GT,DIAG,NORMAL,GT_SIGNAL_FORCED,One or more signals are forced in the turbine controller,1
+2031-02-17T23:51:37.326,GT,DIAG,ALARMED,GT_SIGNAL_FORCED,One or more signals are forced in the turbine controller,2
+2031-02-17T23:51:50.447,GT,DIAG,NORMAL,GT_SIGNAL_FORCED,One or more signals are forced in the turbine controller,1
+2031-02-17T23:51:52.447,GT,DIAG,ALARMED,GT_SIGNAL_FORCED,One or more signals are forced in the turbine controller,2
+2031-02-17T23:52:03.326,GT,DIAG,NORMAL,GT_SIGNAL_FORCED,One or more signals are forced in the turbine controller,1
+2031-02-17T23:52:05.326,GT,DIAG,ALARMED,GT_SIGNAL_FORCED,One or more signals are forced in the turbine controller,2
+2031-02-17T23:52:16.687,GT,EVENT,ALARMED,GT_PERF_HTR_WATER_OUTLET_STOP_VLV_FORCE_CLOSE,Fuel performance heater water outlet stop valve forced closed,2
+2031-02-17T23:52:16.687,GT,EVENT,ALARMED,GT_GAS_FUEL_PERF_HTR_GROUP_FORCE_OFF,Gas fuel performance heater group forced off,2
+2031-02-17T23:52:16.687,GT,LEVEL_2,ALARMED,GT_PERF_HEATER_LOCKOUT_ALARM,Fuel gas performance heater has gone to safe lockout state,2
+2031-02-17T23:52:21.647,GT,DIAG,NORMAL,GT_SIGNAL_FORCED,One or more signals are forced in the turbine controller,1
+2031-02-17T23:52:23.647,GT,DIAG,ALARMED,GT_SIGNAL_FORCED,One or more signals are forced in the turbine controller,2
+2031-02-17T23:52:36.687,GT,DIAG,ALARMED,GT_PERF_HTR_WATER_INLET_FILL_VLV_POS_DEV_HIGH,Fuel performance heater water inlet fill valve position deviates,2
+2031-02-17T23:52:41.727,GT,DIAG,ALARMED,GT_PERF_HTR_WATER_OUTLET_STOP_VLV_FAIL_TO_CLOSE,Fuel performance heater water outlet stop valve did not close,2
+2031-02-17T23:52:41.727,GT,ALERT,ALARMED,GT_PERF_HTR_WATER_OUTLET_STOP_VLV_FAULT,Fuel performance heater water outlet stop valve has a fault,2
+2031-02-17T23:52:49.566,GT,ALERT,ALARMED,GT_PERF_HTR_IP_WATER_OUTLET_FLOW_CTRL_DEV_HIGH,Perf heater IP water outlet flow control valve deviation high,2
+2031-02-17T23:52:49.606,GT,EVENT,ALARMED,GT_PERF_HTR_WATER_INLET_FILL_VLV_FORCE_CMD,Fuel performance heater water inlet stop/fill valve command forced,2
+2031-02-17T23:52:49.606,GT,EVENT,ALARMED,GT_PERF_HTR_WATER_INLET_STOP_VLV_FORCE_CLOSE,Fuel performance heater water inlet stop valve forced closed,2
+2031-02-17T23:52:49.606,GT,EVENT,ALARMED,GT_PERF_HTR_WATER_OUTLET_VENT_VLV_FORCE_OPEN,Fuel performance heater water outlet vent valve forced open,2
+2031-02-17T23:52:49.606,GT,DIAG,NORMAL,GT_PERF_HTR_WATER_INLET_FILL_VLV_POS_DEV_HIGH,Fuel performance heater water inlet fill valve position deviates,1
+2031-02-17T23:53:12.446,GT,DIAG,ALARMED,GT_PERF_HTR_WATER_INLET_FILL_VLV_POS_DEV_HIGH,Fuel performance heater water inlet fill valve position deviates,2
+2031-02-17T23:53:14.646,GT,DIAG,ALARMED,GT_PERF_HTR_WATER_INLET_STOP_VLV_FAIL_TO_CLOSE,Fuel performance heater water inlet stop valve did not close,2
+2031-02-17T23:53:14.646,GT,ALERT,ALARMED,GT_PERF_HTR_WATER_INLET_STOP_VLV_FAULT,Fuel performance heater water inlet stop valve has a fault,2
+2031-02-17T23:53:14.686,GT,EVENT,ALARMED,GT_PERF_HTR_WATER_INLET_VENT_VLV_FORCE_OPEN,Fuel performance heater water inlet vent valve forced open,2
+2031-02-17T23:56:39.207,GT,ALERT,NORMAL,GT_PERF_HTR_IP_WATER_OUTLET_FLOW_CTRL_DEV_HIGH,Perf heater IP water outlet flow control valve deviation high,1
+2031-02-17T23:56:39.207,GT,ALERT,NORMAL,GT_PERF_HTR_IP_WATER_OUTLET_FLOW_CTRL_DEV_HIGH,Perf heater IP water outlet flow control valve deviation high,1

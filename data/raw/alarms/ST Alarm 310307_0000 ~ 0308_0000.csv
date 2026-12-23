@@ -1,0 +1,117 @@
+﻿Device Time ( Local Time ),Device Name,Alarm Class,Alarm State,Variable Name,Description,Severity
+2031-03-07T00:00:32.500,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T00:20:32.583,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T00:26:25.509,ST,SOE,NORMAL,ST_GEN_PROTECTION_RELAY_B_TRIP_INPUT,Second generator protection relay has operated,1.0
+2031-03-07T00:26:25.544,ST,LEVEL_2,NORMAL,ST_GEN_PROTECTION_RELAY_B_TRIP_ALARM,Generator protection relay A has tripped,1.0
+2031-03-07T00:26:25.613,ST,SOE,NORMAL,ST_GEN_PROTECTION_RELAY_A_TRIP_INPUT,First generator protection relay has operated,1.0
+2031-03-07T00:26:25.624,ST,LEVEL_2,NORMAL,ST_GEN_PROTECTION_RELAY_TRIP_ALARM,Generator protection relay B has tripped,1.0
+2031-03-07T00:40:32.584,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T00:49:24.306,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-07T00:49:29.266,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-07T00:49:30.586,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-07T00:49:30.666,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-07T01:00:32.667,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T01:20:32.670,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T01:40:30.792,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-07T01:40:32.751,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T01:40:35.751,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-07T01:40:37.952,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-07T01:40:38.071,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-07T01:42:27.552,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-07T01:42:32.671,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-07T01:42:48.152,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-07T01:42:48.272,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-07T01:49:04.233,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-07T01:49:09.352,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-07T01:49:11.513,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-07T01:49:11.592,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-07T02:00:32.754,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T02:08:08.274,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-07T02:08:13.355,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-07T02:08:17.154,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-07T02:08:17.275,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-07T02:20:32.836,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T02:40:32.838,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T03:00:32.921,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T03:06:29.627,ST,SOE,NORMAL,ST_LUBE_VAPOR_EXTRACTOR_B_AUTO,Second lube oil vapor extractor is in automatic,1.0
+2031-03-07T03:06:29.641,ST,EVENT,ALARMED,ST_LUBE_VAPOR_EXTRACTOR_B_LOCAL_MODE,Second lube oil vapor extractor motor is under local control,2.0
+2031-03-07T03:14:16.598,ST,SOE,NORMAL,ST_LUBE_VAPOR_EXTRACTOR_A_RUNNING,First lube oil vapor extraction blower is running,1.0
+2031-03-07T03:14:16.612,ST,SOE,NORMAL,ST_LUBE_VAPOR_EXTRACTOR_A_AUTO,First lube oil vapor extractor is in automatic,1.0
+2031-03-07T03:14:16.642,ST,EVENT,ALARMED,ST_LUBE_VAPOR_EXTRACTOR_A_LOCAL_MODE,First lube oil vapor extractor motor is under local control,2.0
+2031-03-07T03:20:32.923,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T03:40:33.005,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T04:00:33.007,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T04:20:33.090,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T04:40:33.091,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T05:00:33.174,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T05:20:33.176,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T05:21:46.176,ST,ALERT,BAD QLTY,ST_BEARING_6_METAL_TEMP,Metal temperature of bearing 6 (variant 2),2.0
+2031-03-07T05:21:46.216,ST,ANALOG,NORMAL,ST_BEARING_6_METAL_TEMP,Metal temperature of bearing 6,1.0
+2031-03-07T05:40:33.258,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T06:00:33.260,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T06:20:33.343,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T06:40:33.344,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T07:00:33.427,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T07:20:33.429,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T07:40:33.512,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T08:00:33.513,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T08:20:33.596,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T08:40:33.597,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T09:00:33.680,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T09:20:33.682,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T09:40:33.764,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T10:00:33.766,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T10:20:33.849,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T10:21:07.599,EXC2,DIAG,ALARMED,EXC2_LOCKOUT_TRIP_CTRL_B,"Exciter tripped through lockout relay, second controller",2.0
+2031-03-07T10:21:07.599,EXC2,DIAG,ALARMED,EXC2_LOCKOUT_TRIP_CTRL_A,"Exciter tripped through lockout relay, first controller",2.0
+2031-03-07T10:21:07.599,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-07T10:21:07.958,ST,LEVEL_1,LOW LOW LOW,ST_LUBE_OIL_CENTERLINE_PRESS_LOW,Lube oil pressure at the shaft centerline is low,2.0
+2031-03-07T10:21:07.958,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-03-07T10:21:07.958,ST,LEVEL_1,LOW LOW,ST_GEN_SEAL_OIL_DIFF_PRESS,Generator seal oil to gas differential pressure (variant 3),2.0
+2031-03-07T10:21:07.958,ST,ALERT,LOW LOW,ST_HYDRAULIC_OIL_HEADER_PRESS_LOW_LOW,Control hydraulic oil header pressure is very low,2.0
+2031-03-07T10:21:07.958,ST,ALERT,ALARMED,ST_GEN_SIDE_GROUND_SWITCH_NOT_OPEN,Generator-side earthing switch is not open,2.0
+2031-03-07T10:21:07.958,ST,LEVEL_1,ALARMED,ST_LUBE_OIL_TANK_LEVEL_HIGH,Lube oil reservoir level high,2.0
+2031-03-07T10:21:07.958,ST,ALERT,ALARMED,ST_GEN_LOCKOUT_RELAY_B_TRIP,Trip by generator lockout relay B,2.0
+2031-03-07T10:21:07.958,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_DIAGNOSTIC,"Network diagnostic alarm on analog output module, shared controllers A/B",2.0
+2031-03-07T10:21:07.958,ST,ALERT,ALARMED,ST_GEN_LOCKOUT_RELAY_A_TRIP,Trip by generator lockout relay A,2.0
+2031-03-07T10:21:07.958,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-07T10:40:33.852,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T11:00:33.933,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T11:20:33.936,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T11:40:34.017,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T12:00:34.020,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T12:20:34.102,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T12:40:34.104,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T13:00:34.186,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T13:20:34.189,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T13:40:34.270,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T14:00:34.273,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T14:20:34.356,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T14:40:34.357,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T15:00:34.440,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T15:20:34.442,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T15:40:34.524,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T16:00:34.526,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T16:20:34.609,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T16:40:34.610,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T17:00:34.693,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T17:20:34.695,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T17:40:34.776,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T18:00:34.779,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T18:20:34.862,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T18:40:34.864,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T19:00:34.946,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T19:20:34.949,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T19:40:35.030,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T20:00:35.033,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T20:20:35.115,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T20:40:34.600,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T21:00:34.682,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T21:20:34.685,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T21:40:34.766,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T22:00:34.769,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T22:20:34.850,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T22:40:34.853,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T23:00:34.935,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-07T23:20:34.937,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-07T23:40:35.019,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0

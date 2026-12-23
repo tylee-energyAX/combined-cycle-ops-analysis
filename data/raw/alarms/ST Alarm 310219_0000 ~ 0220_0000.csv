@@ -1,0 +1,170 @@
+﻿Device Time ( Local Time ),Device Name,Alarm Class,Alarm State,Variable Name,Description,Severity
+2031-02-19T00:09:50.277,ST,LEVEL_1,ALARMED,ST_ONCE_PER_REV_SPEED_PICKUP_DISAGREE,Once-per-rev probe and speed pickups do not agree,2.0
+2031-02-19T00:09:54.597,ST,LEVEL_1,NORMAL,ST_ONCE_PER_REV_SPEED_PICKUP_DISAGREE,Once-per-rev probe and speed pickups do not agree,1.0
+2031-02-19T00:19:40.118,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T00:34:05.720,ST,LEVEL_1,ALARMED,ST_ONCE_PER_REV_SPEED_PICKUP_DISAGREE,Once-per-rev probe and speed pickups do not agree,2.0
+2031-02-19T00:34:11.160,ST,LEVEL_1,NORMAL,ST_ONCE_PER_REV_SPEED_PICKUP_DISAGREE,Once-per-rev probe and speed pickups do not agree,1.0
+2031-02-19T00:39:40.121,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T00:57:59.283,ST,LEVEL_3,ALARMED,ST_GEN_H2_PRESSURE_LOW,Generator hydrogen gas pressure low,2.0
+2031-02-19T00:57:59.323,ST,EVENT,ALARMED,ST_PREROLL_HOLD_GEN_H2_TROUBLE_STATUS,Startup sequence held by generator hydrogen trouble,2.0
+2031-02-19T00:57:59.323,ST,EVENT,ALARMED,ST_OPERATOR_BYPASSABLE_HOLD_ACTIVE,A hold that the operator may bypass is active,2.0
+2031-02-19T00:57:59.323,ST,ALERT,ALARMED,ST_PREROLL_HOLD_GEN_H2_TROUBLE_ALARM,Alarm: generator hydrogen trouble holding startup,2.0
+2031-02-19T00:57:59.323,ST,LEVEL_3,ALARMED,ST_SPEED_LOAD_TEMP_HOLD_SELECTED,"Speed, load or temperature hold has been selected",2.0
+2031-02-19T00:59:40.203,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T01:19:40.205,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T01:39:40.288,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T01:59:40.290,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T02:19:40.372,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T02:39:40.374,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T02:41:19.214,ST,LEVEL_3,ALARMED,ST_GEN_H2_SUPPLY_HDR_PRESSURE_HIGH,Steam turbine: generator hydrogen supply header pressure high,2.0
+2031-02-19T02:43:19.414,ST,LEVEL_3,NORMAL,ST_GEN_H2_PRESSURE_LOW,Generator hydrogen gas pressure low,1.0
+2031-02-19T02:43:19.454,ST,LEVEL_3,NORMAL,ST_SPEED_LOAD_TEMP_HOLD_SELECTED,"Speed, load or temperature hold has been selected",1.0
+2031-02-19T02:43:19.454,ST,EVENT,NORMAL,ST_OPERATOR_BYPASSABLE_HOLD_ACTIVE,A hold that the operator may bypass is active,1.0
+2031-02-19T02:43:19.454,ST,EVENT,NORMAL,ST_PREROLL_HOLD_GEN_H2_TROUBLE_STATUS,Startup sequence held by generator hydrogen trouble,1.0
+2031-02-19T02:43:19.454,ST,ALERT,NORMAL,ST_PREROLL_HOLD_GEN_H2_TROUBLE_ALARM,Alarm: generator hydrogen trouble holding startup,1.0
+2031-02-19T02:43:47.455,ST,LEVEL_3,NORMAL,ST_GEN_H2_SUPPLY_HDR_PRESSURE_HIGH,Steam turbine: generator hydrogen supply header pressure high,1.0
+2031-02-19T02:59:40.456,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T03:19:40.458,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T03:39:40.540,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T03:59:40.542,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T04:19:40.625,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T04:39:40.627,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T04:59:40.709,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T05:19:40.712,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T05:39:40.793,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T05:59:40.796,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T06:19:40.878,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T06:39:40.880,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T06:59:40.962,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T07:19:40.964,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T07:39:41.047,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T07:59:41.049,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T08:19:41.131,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T08:39:41.133,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T08:59:41.216,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T09:10:55.176,ST,LEVEL_3,ALARMED,ST_GEN_H2_PRESSURE_LOW,Generator hydrogen gas pressure low,2.0
+2031-02-19T09:10:55.216,ST,LEVEL_3,ALARMED,ST_SPEED_LOAD_TEMP_HOLD_SELECTED,"Speed, load or temperature hold has been selected",2.0
+2031-02-19T09:10:55.216,ST,EVENT,ALARMED,ST_PREROLL_HOLD_GEN_H2_TROUBLE_STATUS,Startup sequence held by generator hydrogen trouble,2.0
+2031-02-19T09:10:55.216,ST,EVENT,ALARMED,ST_OPERATOR_BYPASSABLE_HOLD_ACTIVE,A hold that the operator may bypass is active,2.0
+2031-02-19T09:10:55.216,ST,ALERT,ALARMED,ST_PREROLL_HOLD_GEN_H2_TROUBLE_ALARM,Alarm: generator hydrogen trouble holding startup,2.0
+2031-02-19T09:19:41.217,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T09:31:20.939,ST,LEVEL_3,ALARMED,ST_GEN_H2_SUPPLY_HDR_PRESSURE_HIGH,Steam turbine: generator hydrogen supply header pressure high,2.0
+2031-02-19T09:32:13.058,ST,LEVEL_3,NORMAL,ST_GEN_H2_PRESSURE_LOW,Generator hydrogen gas pressure low,1.0
+2031-02-19T09:32:13.098,ST,ALERT,NORMAL,ST_PREROLL_HOLD_GEN_H2_TROUBLE_ALARM,Alarm: generator hydrogen trouble holding startup,1.0
+2031-02-19T09:32:13.098,ST,LEVEL_3,NORMAL,ST_SPEED_LOAD_TEMP_HOLD_SELECTED,"Speed, load or temperature hold has been selected",1.0
+2031-02-19T09:32:13.098,ST,EVENT,NORMAL,ST_OPERATOR_BYPASSABLE_HOLD_ACTIVE,A hold that the operator may bypass is active,1.0
+2031-02-19T09:32:13.098,ST,EVENT,NORMAL,ST_PREROLL_HOLD_GEN_H2_TROUBLE_STATUS,Startup sequence held by generator hydrogen trouble,1.0
+2031-02-19T09:33:20.899,ST,LEVEL_3,NORMAL,ST_GEN_H2_SUPPLY_HDR_PRESSURE_HIGH,Steam turbine: generator hydrogen supply header pressure high,1.0
+2031-02-19T09:39:41.300,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T09:59:41.302,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T10:19:41.384,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T10:39:41.386,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T10:59:41.468,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T11:19:41.470,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T11:39:41.553,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T11:59:41.555,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T12:19:41.637,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T12:39:41.640,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T12:59:41.721,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T13:19:41.724,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T13:39:41.805,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T13:59:41.808,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T14:19:41.890,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T14:39:41.891,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T14:59:41.974,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T15:19:41.977,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T15:39:42.059,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T15:59:42.061,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T16:19:42.143,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T16:39:42.145,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T16:59:42.228,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T17:02:54.387,ST,LEVEL_3,ALARMED,ST_GEN_H2_PRESSURE_LOW,Generator hydrogen gas pressure low,2.0
+2031-02-19T17:02:54.427,ST,EVENT,ALARMED,ST_PREROLL_HOLD_GEN_H2_TROUBLE_STATUS,Startup sequence held by generator hydrogen trouble,2.0
+2031-02-19T17:02:54.427,ST,ALERT,ALARMED,ST_PREROLL_HOLD_GEN_H2_TROUBLE_ALARM,Alarm: generator hydrogen trouble holding startup,2.0
+2031-02-19T17:02:54.427,ST,LEVEL_3,ALARMED,ST_SPEED_LOAD_TEMP_HOLD_SELECTED,"Speed, load or temperature hold has been selected",2.0
+2031-02-19T17:02:54.427,ST,EVENT,ALARMED,ST_OPERATOR_BYPASSABLE_HOLD_ACTIVE,A hold that the operator may bypass is active,2.0
+2031-02-19T17:19:28.709,ST,LEVEL_3,ALARMED,ST_GEN_H2_SUPPLY_HDR_PRESSURE_HIGH,Steam turbine: generator hydrogen supply header pressure high,2.0
+2031-02-19T17:19:42.230,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T17:20:36.189,ST,LEVEL_3,NORMAL,ST_GEN_H2_PRESSURE_LOW,Generator hydrogen gas pressure low,1.0
+2031-02-19T17:20:36.229,ST,LEVEL_3,NORMAL,ST_SPEED_LOAD_TEMP_HOLD_SELECTED,"Speed, load or temperature hold has been selected",1.0
+2031-02-19T17:20:36.229,ST,ALERT,NORMAL,ST_PREROLL_HOLD_GEN_H2_TROUBLE_ALARM,Alarm: generator hydrogen trouble holding startup,1.0
+2031-02-19T17:20:36.229,ST,EVENT,NORMAL,ST_OPERATOR_BYPASSABLE_HOLD_ACTIVE,A hold that the operator may bypass is active,1.0
+2031-02-19T17:20:36.229,ST,EVENT,NORMAL,ST_PREROLL_HOLD_GEN_H2_TROUBLE_STATUS,Startup sequence held by generator hydrogen trouble,1.0
+2031-02-19T17:21:56.910,ST,LEVEL_3,NORMAL,ST_GEN_H2_SUPPLY_HDR_PRESSURE_HIGH,Steam turbine: generator hydrogen supply header pressure high,1.0
+2031-02-19T17:24:02.270,ST,LEVEL_3,ALARMED,ST_GEN_H2_SUPPLY_HDR_PRESSURE_HIGH,Steam turbine: generator hydrogen supply header pressure high,2.0
+2031-02-19T17:26:11.030,ST,LEVEL_3,NORMAL,ST_GEN_H2_SUPPLY_HDR_PRESSURE_HIGH,Steam turbine: generator hydrogen supply header pressure high,1.0
+2031-02-19T17:39:42.312,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T17:59:42.314,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T18:19:42.396,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T18:39:42.398,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T18:59:42.480,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T19:19:42.482,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T19:20:14.082,ST,ALERT,NORMAL,ST_TRIP_CMD_FROM_DCS,Turbine trip command received from plant DCS,1.0
+2031-02-19T19:20:14.082,ST,EVENT,ALARMED,ST_MASTER_RESET_CMD,Master reset command issued,2.0
+2031-02-19T19:20:14.122,ST,EVENT,NORMAL,ST_TRIP_WITHOUT_OVERSPEED,Turbine trip not caused by overspeed,1.0
+2031-02-19T19:20:14.122,ST,ALERT,NORMAL,ST_SHUTDOWN_TRIP_ALARM,Alarm: turbine tripped by shutdown logic,1.0
+2031-02-19T19:20:14.122,ST,EVENT,NORMAL,ST_MASTER_PROTECTIVE_TRIP,Master protective turbine trip,1.0
+2031-02-19T19:20:14.162,ST,EVENT,ALARMED,ST_CLOSE_VALVES_SELECT_FROM_STARTUP_SEQ,Close-valves command from auto startup sequence,2.0
+2031-02-19T19:20:14.162,ST,EVENT,NORMAL,ST_SHUTDOWN_MODE_SELECTED,Shutdown mode is selected,1.0
+2031-02-19T19:20:14.162,ST,EVENT,ALARMED,ST_CLOSE_VALVES_MODE_SELECTED,Valve closing mode is selected,2.0
+2031-02-19T19:20:14.293,ST,SOE,NORMAL,ST_EMERG_TRIP_DEVICE_C_TRIPPED,Steam turbine: emergency trip device C tripped,1.0
+2031-02-19T19:20:14.293,ST,SOE,NORMAL,ST_EMERG_TRIP_DEVICE_B_TRIPPED,Steam turbine: emergency trip device B tripped,1.0
+2031-02-19T19:20:14.303,ST,SOE,NORMAL,ST_EMERG_TRIP_DEVICE_A_TRIPPED,Steam turbine: emergency trip device A tripped,1.0
+2031-02-19T19:20:14.315,ST,SOE,ALARMED,ST_EMERG_TRIP_DEVICE_B_RESET,Steam turbine: emergency trip device B reset,2.0
+2031-02-19T19:20:14.315,ST,SOE,ALARMED,ST_EMERG_TRIP_DEVICE_C_RESET,Steam turbine: emergency trip device C reset,2.0
+2031-02-19T19:20:14.325,ST,SOE,ALARMED,ST_EMERG_TRIP_DEVICE_A_RESET,Steam turbine: emergency trip device A reset,2.0
+2031-02-19T19:20:14.522,ST,ANALOG,NORMAL,ST_HYDRAULIC_OIL_PRESS_AFTER_TRIP_MANIFOLD_LOW,Hydraulic oil pressure downstream of the trip manifold is low (variant 2),1.0
+2031-02-19T19:20:14.803,ST,SOE,NORMAL,ST_HP_EXHAUST_CHECK_VALVE_CLOSED_FEEDBACK,Assisted check valve on HP exhaust confirmed closed,1.0
+2031-02-19T19:20:15.042,ST,EVENT,NORMAL,ST_MASTER_RESET_CMD,Master reset command issued,1.0
+2031-02-19T19:20:15.500,ST,SOE,ALARMED,ST_EQUALIZER_VALVE_LEFT_OPEN,Left equalizing valve open limit switch made,2.0
+2031-02-19T19:20:15.877,ST,SOE,ALARMED,ST_ADMISSION_CV_BEFORE_SEAT_DRAIN_OPEN,Drain upstream of admission control valve seat is open,2.0
+2031-02-19T19:20:15.877,ST,SOE,NORMAL,ST_ADMISSION_CV_BEFORE_SEAT_DRAIN_CLOSED,Drain upstream of admission control valve seat is closed,1.0
+2031-02-19T19:20:16.739,ST,SOE,ALARMED,ST_HP_EXHAUST_CHECK_VALVE_OPEN_FEEDBACK,Assisted check valve on HP exhaust confirmed open,2.0
+2031-02-19T19:20:18.870,ST,SOE,NORMAL,ST_EQUALIZER_VALVE_LEFT_CLOSED,Left equalizing valve closed limit switch made,1.0
+2031-02-19T19:21:37.251,ST,SOE,NORMAL,ST_REHEAT_STOP_VALVE_A_CLOSED,Steam turbine: reheat stop valve A closed,1.0
+2031-02-19T19:21:37.821,ST,SOE,ALARMED,ST_EQUALIZER_VALVE_LEFT_CLOSED,Left equalizing valve closed limit switch made,2.0
+2031-02-19T19:21:38.449,ST,SOE,NORMAL,ST_EQUALIZER_VALVE_LEFT_OPEN,Left equalizing valve open limit switch made,1.0
+2031-02-19T19:22:03.000,ST,SOE,ALARMED,ST_REHEAT_STOP_VALVE_A_CLOSED,Steam turbine: reheat stop valve A closed,2.0
+2031-02-19T19:22:04.370,ST,SOE,ALARMED,ST_EQUALIZER_VALVE_LEFT_OPEN,Left equalizing valve open limit switch made,2.0
+2031-02-19T19:22:07.781,ST,SOE,NORMAL,ST_EQUALIZER_VALVE_LEFT_CLOSED,Left equalizing valve closed limit switch made,1.0
+2031-02-19T19:22:18.162,ST,SOE,NORMAL,ST_REHEAT_STOP_VALVE_A_CLOSED,Steam turbine: reheat stop valve A closed,1.0
+2031-02-19T19:22:18.692,ST,SOE,ALARMED,ST_EQUALIZER_VALVE_LEFT_CLOSED,Left equalizing valve closed limit switch made,2.0
+2031-02-19T19:22:19.313,ST,SOE,NORMAL,ST_EQUALIZER_VALVE_LEFT_OPEN,Left equalizing valve open limit switch made,1.0
+2031-02-19T19:22:52.368,ST,SOE,ALARMED,ST_REHEAT_STOP_VALVE_A_CLOSED,Steam turbine: reheat stop valve A closed,2.0
+2031-02-19T19:22:53.729,ST,SOE,ALARMED,ST_EQUALIZER_VALVE_LEFT_OPEN,Left equalizing valve open limit switch made,2.0
+2031-02-19T19:22:57.142,ST,SOE,NORMAL,ST_EQUALIZER_VALVE_LEFT_CLOSED,Left equalizing valve closed limit switch made,1.0
+2031-02-19T19:23:05.563,ST,EVENT,NORMAL,ST_CLOSE_VALVES_MODE_SELECTED,Valve closing mode is selected,1.0
+2031-02-19T19:23:05.563,ST,EVENT,NORMAL,ST_CLOSE_VALVES_SELECT_FROM_STARTUP_SEQ,Close-valves command from auto startup sequence,1.0
+2031-02-19T19:23:05.563,ST,EVENT,ALARMED,ST_AUTO_STOP_FROM_STARTUP_SEQ,Auto stop requested by auto startup sequence,2.0
+2031-02-19T19:23:05.563,ST,EVENT,ALARMED,ST_SHUTDOWN_MODE_SELECTED,Shutdown mode is selected,2.0
+2031-02-19T19:23:05.563,ST,EVENT,ALARMED,ST_SHUTDOWN_TRIP_ENABLED,Shutdown trip function is armed,2.0
+2031-02-19T19:23:05.603,ST,EVENT,ALARMED,ST_TRIP_WITHOUT_OVERSPEED,Turbine trip not caused by overspeed,2.0
+2031-02-19T19:23:05.603,ST,ALERT,ALARMED,ST_SHUTDOWN_TRIP_ALARM,Alarm: turbine tripped by shutdown logic,2.0
+2031-02-19T19:23:05.603,ST,EVENT,ALARMED,ST_MASTER_PROTECTIVE_TRIP,Master protective turbine trip,2.0
+2031-02-19T19:23:05.957,ST,SOE,NORMAL,ST_EMERG_TRIP_DEVICE_A_RESET,Steam turbine: emergency trip device A reset,1.0
+2031-02-19T19:23:05.981,ST,SOE,ALARMED,ST_EMERG_TRIP_DEVICE_A_TRIPPED,Steam turbine: emergency trip device A tripped,2.0
+2031-02-19T19:23:05.983,ST,SOE,NORMAL,ST_EMERG_TRIP_DEVICE_B_RESET,Steam turbine: emergency trip device B reset,1.0
+2031-02-19T19:23:05.993,ST,SOE,NORMAL,ST_EMERG_TRIP_DEVICE_C_RESET,Steam turbine: emergency trip device C reset,1.0
+2031-02-19T19:23:06.005,ST,SOE,ALARMED,ST_EMERG_TRIP_DEVICE_B_TRIPPED,Steam turbine: emergency trip device B tripped,2.0
+2031-02-19T19:23:06.014,ST,SOE,ALARMED,ST_EMERG_TRIP_DEVICE_C_TRIPPED,Steam turbine: emergency trip device C tripped,2.0
+2031-02-19T19:23:06.155,ST,SOE,NORMAL,ST_HP_EXHAUST_CHECK_VALVE_OPEN_FEEDBACK,Assisted check valve on HP exhaust confirmed open,1.0
+2031-02-19T19:23:06.291,ST,SOE,ALARMED,ST_EQUALIZER_VALVE_LEFT_CLOSED,Left equalizing valve closed limit switch made,2.0
+2031-02-19T19:23:06.523,ST,EVENT,NORMAL,ST_SHUTDOWN_TRIP_ENABLED,Shutdown trip function is armed,1.0
+2031-02-19T19:23:06.523,ST,EVENT,NORMAL,ST_AUTO_STOP_FROM_STARTUP_SEQ,Auto stop requested by auto startup sequence,1.0
+2031-02-19T19:23:06.531,ST,SOE,ALARMED,ST_HP_EXHAUST_CHECK_VALVE_CLOSED_FEEDBACK,Assisted check valve on HP exhaust confirmed closed,2.0
+2031-02-19T19:23:06.910,ST,SOE,NORMAL,ST_EQUALIZER_VALVE_LEFT_OPEN,Left equalizing valve open limit switch made,1.0
+2031-02-19T19:23:06.923,ST,LEVEL_3,ALARMED,ST_HYDRAULIC_OIL_PRESS_AFTER_TRIP_MANIFOLD_LOW,Hydraulic oil pressure downstream of the trip manifold is low,2.0
+2031-02-19T19:39:42.565,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T19:59:42.567,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T20:19:42.649,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T20:39:42.651,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T20:59:42.733,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T21:19:42.736,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T21:39:42.818,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T21:59:42.820,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T22:19:42.902,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T22:39:42.904,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T22:59:42.987,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T23:19:42.989,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-19T23:39:43.071,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-19T23:59:43.073,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0

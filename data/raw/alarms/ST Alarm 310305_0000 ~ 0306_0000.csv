@@ -1,0 +1,596 @@
+﻿Device Time ( Local Time ),Device Name,Alarm Class,Alarm State,Variable Name,Description,Severity
+2031-03-05T00:00:27.136,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T00:04:06.698,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:04:11.777,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:04:32.258,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:04:32.337,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:06:01.978,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:06:07.018,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:06:24.258,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:06:24.337,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:20:27.220,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T00:21:20.339,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:21:25.419,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:21:30.579,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:21:30.660,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:23:09.779,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:23:14.820,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:23:33.099,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:23:33.140,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:25:05.100,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:25:10.060,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:25:38.580,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:25:38.659,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:27:04.300,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:27:09.300,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:27:19.500,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:27:19.660,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:29:44.340,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:29:49.420,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:30:03.380,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:30:03.420,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:30:03.460,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:30:08.540,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:30:08.980,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:30:09.060,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:31:40.220,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:31:45.300,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:32:05.101,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:32:05.261,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:33:36.381,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:33:41.420,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:33:55.341,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:33:55.461,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:40:27.221,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T00:46:57.982,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:47:03.023,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:47:07.343,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:47:07.463,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:48:47.503,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:48:52.543,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:49:07.423,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:49:07.543,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:50:39.543,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:50:44.623,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:51:12.223,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:51:12.342,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:52:37.863,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:52:42.943,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:53:07.382,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:53:07.462,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:55:22.023,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:55:27.103,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:55:27.543,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:55:27.663,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:57:17.183,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:57:22.223,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:57:44.343,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:57:44.464,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T00:59:13.223,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T00:59:18.343,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T00:59:37.143,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T00:59:37.264,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:00:27.304,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T01:14:28.544,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:14:33.626,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:14:42.624,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:14:42.746,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:16:20.265,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:16:25.346,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:16:44.385,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:16:44.465,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:18:14.826,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:18:19.866,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:18:50.626,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:18:50.746,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:20:14.666,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:20:19.746,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:20:27.306,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T01:20:28.386,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:20:28.466,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:22:54.826,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:22:59.906,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:23:20.386,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:23:20.467,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:24:49.826,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:24:54.906,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:25:17.827,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:25:17.866,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:26:48.427,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:26:53.547,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:27:09.027,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:27:09.187,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:40:09.988,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:40:15.068,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:40:23.468,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:40:23.588,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:40:27.388,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T01:41:58.868,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:42:03.908,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:42:22.789,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:42:22.868,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:43:51.708,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:43:56.748,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:44:28.308,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:44:28.389,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:45:49.188,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:45:54.188,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:46:25.108,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:46:25.188,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:48:34.069,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:48:39.149,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:48:39.589,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:48:39.669,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:50:28.270,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:50:33.310,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:50:58.710,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:50:58.790,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:52:23.670,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:52:28.750,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:52:50.630,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:52:50.670,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T01:54:22.869,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T01:54:27.950,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T01:54:41.229,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T01:54:41.390,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:00:27.391,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T02:05:54.911,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:05:59.911,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:06:01.071,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:06:01.191,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:07:42.111,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:07:47.151,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:07:57.191,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:07:57.271,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:09:33.311,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:09:38.311,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:10:01.911,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:10:01.992,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:11:27.552,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:11:32.631,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:12:05.152,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:12:05.272,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:16:07.712,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:16:12.753,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:16:37.912,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:16:37.992,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:18:03.712,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:18:08.713,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:18:29.152,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:18:29.192,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:20:01.913,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:20:06.913,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:20:19.553,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:20:19.592,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:20:27.472,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T02:31:31.714,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:31:36.754,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:31:40.394,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:31:40.514,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:33:20.394,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:33:25.434,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:33:38.874,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:33:38.994,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:35:13.315,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:35:18.354,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:35:45.115,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:35:45.195,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:37:11.594,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:37:16.594,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:37:41.114,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:37:41.195,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:39:54.914,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:39:59.914,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:40:04.314,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:40:04.394,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:40:27.475,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T02:41:50.115,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:41:55.195,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:42:15.715,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:42:15.795,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:43:44.355,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:43:49.396,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:44:08.435,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:44:08.515,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:45:46.035,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:45:51.035,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:45:51.595,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:45:51.715,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T02:59:00.556,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T02:59:05.637,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T02:59:11.676,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T02:59:11.717,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:00:27.558,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T03:00:48.597,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:00:53.676,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:01:12.437,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:01:12.517,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:02:46.837,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:02:51.837,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:03:21.317,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:03:21.398,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:07:24.598,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:07:29.598,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:07:48.518,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:07:48.598,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:09:22.038,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:09:27.078,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:09:44.958,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:09:44.998,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:11:20.598,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:11:25.638,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:11:31.678,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:11:31.798,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:20:27.559,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T03:24:37.439,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:24:42.440,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:24:46.799,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:24:46.920,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:26:27.800,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:26:32.840,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:26:47.680,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:26:47.840,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:28:22.080,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:28:27.160,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:28:51.760,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:28:51.841,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:30:22.200,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:30:27.241,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:30:38.840,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:30:38.921,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:33:00.640,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:33:05.720,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:33:12.480,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:33:12.520,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:34:56.600,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:35:01.680,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:35:18.840,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:35:18.920,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:36:56.600,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:37:01.721,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:37:05.361,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:37:05.441,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:40:27.642,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T03:50:12.483,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:50:17.443,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:50:18.123,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:50:18.243,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:52:01.243,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:52:06.283,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:52:22.843,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:52:22.923,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:53:58.243,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:54:03.323,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:54:27.763,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:54:27.843,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T03:58:36.964,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T03:58:41.964,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T03:58:54.924,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T03:58:55.044,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T04:00:27.644,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T04:00:35.004,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T04:00:40.044,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T04:00:54.884,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T04:00:54.924,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T04:15:47.806,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T04:15:52.766,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T04:15:54.166,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T04:15:54.245,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T04:17:39.805,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T04:17:44.806,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T04:18:02.086,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T04:18:02.166,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T04:19:41.445,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T04:19:46.446,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T04:20:01.406,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T04:20:01.566,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T04:20:27.726,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T04:24:15.886,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T04:24:20.886,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T04:24:34.246,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T04:24:34.367,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T04:26:13.366,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T04:26:18.367,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T04:26:28.486,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T04:26:28.567,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T04:37:42.574,ST,DIAG,ALARMED,ST_CONTROLLER_A_STATE_VOTER_DISAGREEMENT,"Redundant controller state exchange voter disagrees, first controller",2.0
+2031-03-05T04:40:27.728,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T04:41:27.769,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T04:41:32.768,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T04:41:34.929,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T04:41:35.048,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T04:43:19.129,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T04:43:24.168,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T04:43:41.449,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T04:43:41.568,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T04:45:19.889,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T04:45:24.929,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T04:45:37.449,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T04:45:37.568,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T04:47:43.254,ST,DIAG,NORMAL,ST_CONTROLLER_A_STATE_VOTER_DISAGREEMENT,"Redundant controller state exchange voter disagrees, first controller",1.0
+2031-03-05T04:49:55.970,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T04:50:01.050,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T04:50:10.249,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T04:50:10.370,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T04:51:54.210,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T04:51:59.170,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T04:52:08.570,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T04:52:08.650,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T05:00:27.811,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T05:08:57.651,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T05:09:02.771,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T05:09:14.931,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T05:09:15.051,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T05:10:54.251,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T05:10:59.331,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T05:11:22.131,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T05:11:22.252,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T05:15:34.372,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T05:15:39.452,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T05:15:41.372,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T05:15:41.492,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T05:17:30.972,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T05:17:36.013,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T05:17:49.492,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T05:17:49.572,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T05:20:27.812,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T05:34:43.814,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T05:34:48.774,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T05:34:52.534,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T05:34:52.694,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T05:36:35.975,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T05:36:41.015,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T05:36:57.535,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T05:36:57.575,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T05:38:36.775,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T05:38:41.895,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T05:38:57.455,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T05:38:57.575,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T05:39:46.299,ST,DIAG,ALARMED,ST_CONTROLLER_A_STATE_VOTER_DISAGREEMENT,"Redundant controller state exchange voter disagrees, first controller",2.0
+2031-03-05T05:40:27.895,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T05:43:11.775,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T05:43:16.855,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T05:43:35.895,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T05:43:35.975,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T05:45:08.696,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T05:45:13.735,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T05:45:26.176,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T05:45:26.295,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T05:49:46.981,ST,DIAG,NORMAL,ST_CONTROLLER_A_STATE_VOTER_DISAGREEMENT,"Redundant controller state exchange voter disagrees, first controller",1.0
+2031-03-05T06:00:27.897,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T06:02:11.978,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:02:17.017,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:02:31.138,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:02:31.177,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:04:07.057,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:04:12.137,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:04:36.697,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:04:36.778,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:06:09.417,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:06:14.498,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:06:15.977,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:06:16.098,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:08:47.098,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:08:52.178,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:08:55.058,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:08:55.098,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:08:55.098,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:09:00.178,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:09:01.418,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:09:01.498,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:10:41.538,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:10:46.539,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:11:04.578,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:11:04.698,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:12:44.018,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:12:49.098,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:12:52.738,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:12:52.818,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:20:27.979,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T06:27:52.060,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:27:57.060,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:28:11.060,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:28:11.101,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:29:46.420,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:29:51.500,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:30:17.420,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:30:17.501,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:31:48.860,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:31:53.860,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:32:03.900,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:32:04.020,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:34:27.981,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:34:32.981,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:34:37.501,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:34:37.621,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:36:23.061,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:36:28.101,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:36:47.061,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:36:47.101,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:38:22.462,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:38:27.461,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:38:35.902,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:38:36.021,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:40:27.982,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T06:51:44.022,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:51:49.103,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:51:49.502,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:51:49.623,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:53:32.063,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:53:37.103,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:53:51.063,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:53:51.103,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:55:24.743,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:55:29.703,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:55:55.943,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:55:56.023,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T06:57:24.903,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T06:57:29.984,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T06:57:45.623,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T06:57:45.703,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:00:07.304,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:00:12.344,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:00:16.664,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:00:16.704,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:00:28.064,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T07:02:02.424,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:02:07.424,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:02:26.384,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:02:26.424,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:03:59.144,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:04:04.144,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:04:16.704,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:04:16.824,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:12:07.985,ST,DIAG,BAD QLTY,ST_PACKING_VENT_STEAM_TEMP,Steam temperature at the shaft packing vent (variant 2),2.0
+2031-03-05T07:12:08.065,ST,ANALOG,NORMAL,ST_PACKING_VENT_STEAM_TEMP,Steam temperature at the shaft packing vent,1.0
+2031-03-05T07:17:20.786,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:17:25.746,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:17:27.106,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:17:27.226,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:19:10.506,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:19:15.626,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:19:28.066,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:19:28.146,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:20:28.066,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T07:21:02.386,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:21:07.466,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:21:35.906,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:21:36.026,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:23:02.507,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:23:07.626,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:23:24.867,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:23:24.946,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:25:44.907,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:25:50.027,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:25:55.227,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:25:55.347,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:27:39.307,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:27:44.387,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:28:05.587,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:28:05.747,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:29:36.828,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:29:41.907,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:29:56.708,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:29:56.827,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:40:28.148,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T07:44:44.748,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:44:49.829,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:45:03.308,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:45:03.428,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:46:36.869,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:46:41.869,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:47:07.149,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:47:07.229,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:48:35.269,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:48:40.310,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:49:04.869,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:49:04.949,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:51:16.229,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:51:21.230,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:51:22.469,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:51:22.550,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:53:10.430,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:53:15.510,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:53:37.550,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:53:37.629,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T07:55:07.270,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T07:55:12.310,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T07:55:28.830,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T07:55:28.950,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T08:00:28.150,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T08:10:21.712,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T08:10:26.831,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T08:10:36.912,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T08:10:36.952,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T08:12:13.752,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T08:12:18.831,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T08:12:41.552,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T08:12:41.672,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T08:14:11.272,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T08:14:16.272,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T08:14:43.312,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T08:14:43.352,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T08:18:50.432,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T08:18:55.552,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T08:19:17.672,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T08:19:17.753,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T08:20:28.232,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T08:20:46.433,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T08:20:51.553,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T08:21:11.193,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T08:21:11.273,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T08:22:44.113,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T08:22:49.073,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T08:23:00.153,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T08:23:00.273,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T08:36:04.994,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T08:36:10.034,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T08:36:14.594,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T08:36:14.674,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T08:37:55.314,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T08:38:00.314,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T08:38:16.154,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T08:38:16.275,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T08:39:48.954,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T08:39:53.955,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T08:40:22.555,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T08:40:22.675,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T08:40:28.235,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T08:41:48.155,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T08:41:53.195,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T08:42:15.195,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T08:42:15.275,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T08:44:30.635,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T08:44:35.636,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T08:44:38.595,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T08:44:38.676,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T08:46:24.995,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T08:46:30.036,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T08:46:52.075,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T08:46:52.156,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T08:48:22.516,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T08:48:27.635,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T08:48:43.356,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T08:48:43.476,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T09:00:28.317,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-05T09:03:34.638,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T09:03:39.757,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T09:03:49.758,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T09:03:49.877,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T09:05:24.918,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T09:05:30.038,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T09:05:52.958,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T09:05:53.078,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T09:07:21.078,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T09:07:26.158,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T09:07:56.198,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T09:07:56.278,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T09:12:02.639,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T09:12:07.799,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T09:12:29.799,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T09:12:29.878,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T09:13:56.999,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T09:14:02.078,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T09:14:21.839,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T09:14:21.879,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T09:15:53.719,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T09:15:58.759,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T09:16:10.639,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T09:16:10.679,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T09:20:28.319,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-05T09:29:13.840,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T09:29:18.920,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T09:29:22.640,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T09:29:22.680,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T09:31:02.721,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T09:31:07.720,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T09:31:24.961,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T09:31:25.081,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T09:32:57.000,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T09:33:02.081,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T09:33:30.601,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T09:33:30.681,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0
+2031-03-05T09:34:56.041,ST,DIAG,NORMAL,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",1.0
+2031-03-05T09:35:01.001,ST,DIAG,NORMAL,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",1.0
+2031-03-05T09:35:24.881,ST,DIAG,ALARMED,ST_ANALOG_OUT_FEEDBACK_UNHEALTHY_CTRL_A,"Analog output feedback unhealthy, controller A",2.0
+2031-03-05T09:35:25.001,ST,DIAG,ALARMED,ST_ANALOG_OUT_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog output module, shared controllers A/B",2.0

@@ -1,0 +1,11 @@
+Tag,Potential_Cause,Operator_Action
+GT_FUEL_GAS_CAVITY_A_CTRL_VLV_POS_REF_FORCE,시험·정비 때 걸어 둔 강제(Force) 설정이 해제되지 않은 채 기동,제어기의 강제 설정 목록을 확인하고 필요 없는 강제 설정은 절차에 따라 해제
+GT_SEAL_OIL_MASTER_CTRL_DISCREPANCY,실 오일 제어 지령과 기기 피드백 불일치 (기기 응답 지연 또는 피드백 접점 불량),실 오일 펌프 운전 상태와 압력을 현장 확인하고 반복되면 피드백 회로 점검 요청
+GT_SEAL_OIL_DRAIN_TANK_LEVEL_XMTR_A_DISABLED,레벨 발신기를 사용 중지(정비·교정) 상태로 둔 채 기동,사용 중지 사유와 복구 예정 여부를 확인하고 다른 발신기 값으로 레벨을 감시
+ST_ECCENTRICITY_RATE_1_HIGH_STATUS,저속 구간에서 축 편심 변화율 증가 (축 휨·열변형 또는 측정 프로브 문제),편심값 추세를 확인하고 승속 전 편심이 기준 안으로 안정되는지 확인
+ST_EXCESSIVE_SPEED_ERROR,속도 제어 응답 지연 또는 부하 급변으로 실제 속도와 설정값 차이 확대,속도 설정값·실제값·밸브 개도 추이를 비교하고 반복되면 제어 튜닝 검토 요청
+ST_HYDRAULIC_OIL_PRESS_AFTER_TRIP_MANIFOLD_LOW,트립 매니폴드 후단 작동유 압력 저하 (트립 동작 직후이면 정상 동작일 수 있음),같은 시각의 트립·정지 신호와 함께 발생했는지 확인하고 단독 발생이면 작동유 계통 점검
+ST_TURNING_GEAR_GROUP_DISCREPANCY,터닝기어 그룹 지령과 실제 상태 불일치 (이탈·투입 지연),터닝기어 이탈·투입 상태와 현장 리밋스위치를 확인
+ST_HP_STEAM_TEMP_LOW_FORCED_COOLING,기동 중 고압 증기온도가 기준보다 낮아 터빈이 냉각되는 상태,보일러 측 증기온도 상승 추이를 확인하고 승온 조건이 맞을 때까지 부하 증가 보류
+ST_DISTRICT_HEAT_CHECK_VALVE_A_TROUBLE,지역난방 체크밸브 위치 신호 이상 또는 구동부 문제,체크밸브 개도 신호를 현장 상태와 비교하고 B 밸브와 함께 발생하는지 확인
+ST_HP_EXHAUST_VALVE_FAIL_TO_OPEN,작동유 압력 부족·전자밸브 불량 또는 리밋스위치 오동작,밸브 지령·개도 피드백·작동유 압력을 확인하고 재발 시 밸브 구동부 점검 요청

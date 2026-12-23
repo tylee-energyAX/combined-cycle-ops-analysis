@@ -1,0 +1,488 @@
+﻿Device Time ( Local Time ),Device Name,Alarm Class,Alarm State,Variable Name,Description,Severity
+2031-02-14T00:08:25.836,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T00:08:25.908,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T00:08:25.908,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T00:17:20.078,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T00:17:20.078,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T00:17:20.078,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T00:17:20.149,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T00:17:20.149,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T00:17:20.149,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T00:17:46.957,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-14T00:17:47.030,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-14T00:24:51.919,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-14T00:24:51.991,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-14T00:28:25.839,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T00:28:25.911,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T00:28:25.911,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T00:38:11.920,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T00:38:11.920,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T00:38:11.920,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T00:38:11.993,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T00:38:11.993,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T00:38:11.993,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T00:45:39.922,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-14T00:45:39.993,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-14T00:48:25.922,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T00:48:25.993,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T00:48:25.993,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T00:52:07.762,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-14T00:52:07.835,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-14T00:57:21.923,GT,DIAG,ALARMED,GT_PERF_HTR_WATER_OUTLET_PRESS_XMTR_A_DEV_HIGH,Perf heater water outlet pressure transmitter A deviates from others,2
+2031-02-14T00:57:22.643,GT,DIAG,NORMAL,GT_PERF_HTR_WATER_OUTLET_PRESS_XMTR_A_DEV_HIGH,Perf heater water outlet pressure transmitter A deviates from others,1
+2031-02-14T00:57:22.643,GT,DIAG,NORMAL,GT_PERF_HTR_WATER_OUTLET_PRESS_XMTR_A_DEV_HIGH,Perf heater water outlet pressure transmitter A deviates from others,1
+2031-02-14T00:58:43.284,GT,ALERT,NORMAL,GT_PERF_HEATER_IP_OUTLET_CAVITY_PRESS_HIGH,Pressure in the fuel gas heater IP outlet cavity is high,1
+2031-02-14T00:58:58.004,GT,ALERT,NORMAL,GT_PERF_HTR_IP_INLET_CAVITY_PRESS_HIGH,Fuel performance heater IP inlet cavity pressure is high,1
+2031-02-14T01:02:32.404,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T01:02:32.404,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T01:02:32.404,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T01:02:32.476,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T01:02:32.476,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T01:02:32.476,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T01:08:25.925,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T01:08:25.997,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T01:08:25.997,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T01:14:29.846,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-14T01:14:29.917,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-14T01:21:10.487,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-14T01:21:10.559,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-14T01:22:33.047,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T01:22:33.047,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T01:22:33.047,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T01:22:33.119,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T01:22:33.119,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T01:22:33.119,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T01:28:26.007,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T01:28:26.080,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T01:28:26.080,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T01:47:33.851,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-14T01:47:33.922,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-14T01:48:05.211,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T01:48:05.211,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T01:48:05.211,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T01:48:05.282,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T01:48:05.282,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T01:48:05.282,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T01:48:26.011,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T01:48:26.082,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T01:48:26.082,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T01:53:59.132,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-14T01:53:59.203,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-14T02:08:10.334,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T02:08:10.334,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T02:08:10.334,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T02:08:10.405,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T02:08:10.405,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T02:08:10.405,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T02:08:26.094,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T02:08:26.165,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T02:08:26.165,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T02:21:04.736,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-14T02:21:04.807,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-14T02:26:49.696,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-14T02:26:49.767,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-14T02:28:26.097,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T02:28:26.168,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T02:28:26.168,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T02:35:01.857,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T02:35:01.857,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T02:35:01.857,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T02:35:01.929,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T02:35:01.929,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T02:35:01.929,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T02:48:26.179,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T02:48:26.251,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T02:48:26.251,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T02:53:32.900,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T02:53:32.900,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T02:53:32.900,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T02:53:32.971,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T02:53:32.971,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T02:53:32.971,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T02:54:43.940,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-14T02:54:44.011,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-14T03:00:34.661,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-14T03:00:34.733,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-14T03:08:26.181,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T03:08:26.254,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T03:08:26.254,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T03:20:41.703,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T03:20:41.703,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T03:20:41.703,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T03:20:41.776,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T03:20:41.776,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T03:20:41.776,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T03:28:26.264,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T03:28:26.336,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T03:28:26.336,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T03:33:53.385,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-14T03:33:53.457,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-14T03:38:59.946,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T03:38:59.946,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T03:38:59.946,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T03:39:00.017,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T03:39:00.017,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T03:39:00.017,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T03:39:40.906,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-14T03:39:40.978,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-14T03:48:26.267,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T03:48:26.339,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T03:48:26.339,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T04:08:03.950,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T04:08:03.950,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T04:08:03.950,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T04:08:04.021,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T04:08:04.021,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T04:08:04.021,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T04:08:26.350,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T04:08:26.421,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T04:08:26.421,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T04:17:56.592,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-14T04:17:56.663,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-14T04:23:49.872,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-14T04:23:49.945,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-14T04:26:06.832,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T04:26:06.832,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T04:26:06.832,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T04:26:06.905,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T04:26:06.905,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T04:26:06.905,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T04:28:26.352,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T04:28:26.424,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T04:28:26.424,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T04:48:26.435,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T04:48:26.507,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T04:48:26.507,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T04:56:10.356,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T04:56:10.356,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T04:56:10.356,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T04:56:10.429,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T04:56:10.429,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T04:56:10.429,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T05:08:26.439,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T05:08:26.510,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T05:08:26.510,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T05:09:04.758,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-14T05:09:04.831,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-14T05:13:34.839,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T05:13:34.839,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T05:13:34.839,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T05:13:34.910,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T05:13:34.910,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T05:13:34.910,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T05:14:37.559,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-14T05:14:37.630,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-14T05:28:26.521,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T05:28:26.593,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T05:28:26.593,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T05:45:16.924,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T05:45:16.924,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T05:45:16.924,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T05:45:16.995,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T05:45:16.995,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T05:45:16.995,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T05:48:26.524,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T05:48:26.596,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T05:48:26.596,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T06:02:07.486,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T06:02:07.486,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T06:02:07.486,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T06:02:07.557,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T06:02:07.557,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T06:02:07.557,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T06:07:38.367,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-14T06:07:38.438,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-14T06:08:26.607,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T06:08:26.678,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T06:08:26.678,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T06:12:37.247,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-14T06:12:37.319,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-14T06:28:26.610,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T06:28:26.681,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T06:28:26.681,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T06:35:32.610,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T06:35:32.610,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T06:35:32.610,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T06:35:32.682,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T06:35:32.682,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T06:35:32.682,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T06:48:26.692,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T06:48:26.764,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T06:48:26.764,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T06:52:00.133,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T06:52:00.133,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T06:52:00.133,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T06:52:00.205,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T06:52:00.205,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T06:52:00.205,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T07:08:26.695,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T07:08:26.767,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T07:08:26.767,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T07:26:54.857,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T07:26:54.857,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T07:26:54.857,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T07:26:54.930,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T07:26:54.930,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T07:26:54.930,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T07:28:26.778,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T07:28:26.849,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T07:28:26.849,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T07:32:46.858,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-14T07:32:46.930,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-14T07:38:04.299,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-14T07:38:04.371,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-14T07:43:01.260,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T07:43:01.260,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T07:43:01.260,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T07:43:01.331,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T07:43:01.331,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T07:43:01.331,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T07:48:26.780,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T07:48:26.852,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T07:48:26.852,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T08:08:26.864,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T08:08:26.936,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T08:08:26.936,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T08:19:35.825,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T08:19:35.825,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T08:19:35.825,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T08:19:35.897,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T08:19:35.897,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T08:19:35.897,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T08:28:26.866,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T08:28:26.937,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T08:28:26.937,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T08:34:52.947,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T08:34:52.947,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T08:34:52.947,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T08:34:53.019,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T08:34:53.019,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T08:34:53.019,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T08:48:26.949,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T08:48:27.021,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T08:48:27.021,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T09:08:26.952,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T09:08:27.023,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T09:08:27.023,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T09:13:46.393,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T09:13:46.393,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T09:13:46.393,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T09:13:46.464,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T09:13:46.464,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T09:13:46.464,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T09:28:27.034,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T09:28:27.106,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T09:28:27.106,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T09:28:50.715,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T09:28:50.715,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T09:28:50.715,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T09:28:50.786,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T09:28:50.786,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T09:28:50.786,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T09:38:37.516,GT,SOE,NORMAL,GT_REMOTE_SEQUENCE_IN_PROGRESS_IND,Indication to remote panel that a sequence is in progress,1
+2031-02-14T09:48:27.037,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T09:48:27.109,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T09:48:27.109,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T10:08:27.120,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T10:08:27.192,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T10:08:27.192,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T10:09:57.281,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T10:09:57.281,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T10:09:57.281,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T10:09:57.352,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T10:09:57.352,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T10:09:57.352,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T10:24:17.442,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T10:24:17.442,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T10:24:17.442,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T10:24:17.514,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T10:24:17.514,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T10:24:17.514,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T10:28:27.123,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T10:28:27.195,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T10:28:27.195,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T10:48:27.205,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T10:48:27.277,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T10:48:27.277,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T11:07:56.328,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T11:07:56.328,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T11:07:56.328,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T11:07:56.400,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T11:07:56.400,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T11:07:56.401,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T11:08:27.208,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T11:08:27.280,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T11:08:27.280,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T11:21:50.890,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T11:21:50.890,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T11:21:50.890,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T11:21:50.962,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T11:21:50.962,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T11:21:50.962,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T11:28:27.290,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T11:28:27.362,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T11:28:27.362,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T11:48:27.295,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T11:48:27.366,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T11:48:27.366,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T12:08:27.377,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T12:08:27.448,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T12:08:27.448,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T12:08:44.977,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-14T12:08:44.977,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-14T12:08:44.977,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-14T12:08:45.048,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-14T12:08:45.048,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-14T12:08:45.048,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-14T12:22:30.579,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-14T12:22:30.579,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-14T12:22:30.579,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-14T12:22:30.651,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-14T12:22:30.651,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-14T12:22:30.651,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-14T12:28:27.379,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T12:28:27.451,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T12:28:27.451,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T12:48:27.463,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T12:48:27.535,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T12:48:27.535,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T13:08:27.466,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T13:08:27.538,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T13:08:27.538,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T13:09:32.345,GT,EVENT,NORMAL,GT_HEATING_BLANKET_MASTER_ENABLE,Heating blanket system is enabled,1
+2031-02-14T13:28:27.548,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T13:28:27.619,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T13:28:27.619,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T13:48:27.551,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T13:48:27.623,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T13:48:27.623,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T14:03:48.833,GT,DIAG,ALARMED,GT_GEN_H2_PRESSURE_LOW,Generator hydrogen gas pressure is low,2
+2031-02-14T14:08:27.634,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T14:08:27.706,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T14:08:27.706,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T14:28:27.637,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T14:28:27.709,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T14:28:27.709,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T14:28:27.715,GT,SOE,ALARMED,GT_GEN_INCREASED_SCAVENGING_TE_SOLENOID,Solenoid valve for increased gas scavenging at turbine end,2
+2031-02-14T14:28:27.716,GT,SOE,NORMAL,GT_GEN_INCREASED_SCAVENGING_TE_SOLENOID,Solenoid valve for increased gas scavenging at turbine end,1
+2031-02-14T14:48:27.720,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T14:48:27.791,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T14:48:27.791,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T15:08:27.722,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T15:08:27.794,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T15:08:27.794,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T15:11:46.802,GT,EVENT,ALARMED,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,2
+2031-02-14T15:11:46.802,GT,EVENT,ALARMED,GT_HEATING_BLANKET_RESET_PB,Operator button to reset the heating blanket system,2
+2031-02-14T15:11:48.801,GT,EVENT,NORMAL,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,1
+2031-02-14T15:11:48.801,GT,EVENT,NORMAL,GT_HEATING_BLANKET_RESET_PB,Operator button to reset the heating blanket system,1
+2031-02-14T15:11:59.961,GT,EVENT,ALARMED,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,2
+2031-02-14T15:11:59.961,GT,EVENT,ALARMED,GT_HEATING_BLANKET_RESET_PB,Operator button to reset the heating blanket system,2
+2031-02-14T15:12:01.961,GT,EVENT,NORMAL,GT_HEATING_BLANKET_RESET_PB,Operator button to reset the heating blanket system,1
+2031-02-14T15:12:01.961,GT,EVENT,NORMAL,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,1
+2031-02-14T15:12:06.002,GT,EVENT,ALARMED,GT_MASTER_RESET_PB,Operator master reset button,2
+2031-02-14T15:12:06.042,GT,EVENT,ALARMED,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,2
+2031-02-14T15:12:06.082,GT,ALERT,NORMAL,GT_SHAFT_VOLTAGE_HIGH,Shaft voltage is high,1
+2031-02-14T15:12:06.082,GT,ALERT,NORMAL,GT_SHAFT_CURRENT_HIGH,Shaft grounding current is high,1
+2031-02-14T15:12:07.002,GT,EVENT,NORMAL,GT_MASTER_RESET_PB,Operator master reset button,1
+2031-02-14T15:12:07.042,GT,EVENT,NORMAL,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,1
+2031-02-14T15:28:27.805,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T15:28:27.877,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T15:28:27.877,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T15:48:27.808,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T15:48:27.880,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T15:48:27.880,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T16:08:27.890,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T16:08:27.962,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T16:08:27.962,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T16:28:27.893,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T16:28:27.964,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T16:28:27.964,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T16:48:27.976,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T16:48:28.048,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T16:48:28.048,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T17:08:27.979,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T17:08:28.050,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T17:08:28.050,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T17:28:28.061,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T17:28:28.133,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T17:28:28.133,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T17:48:28.064,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T17:48:28.136,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T17:48:28.136,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T18:08:28.146,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T18:08:28.218,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T18:08:28.218,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T18:28:28.150,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T18:28:28.221,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T18:28:28.221,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T18:29:39.910,GT,DIAG,ALARMED,GT_SERIAL_COMM_IO_MODULE_DIAGNOSTIC,Serial communication I/O module reports a diagnostic,2
+2031-02-14T18:32:16.231,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_1_A_FAULT,Gas turbine: heating blanket zone 1 A fault,2
+2031-02-14T18:32:16.231,GT,ALERT,ALARMED,GT_HEATING_BLANKET_ZONE_1_A_IO_BAD,Gas turbine: heating blanket zone 1 A I/O bad,2
+2031-02-14T18:32:19.271,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_FAULT,Gas turbine: heating blanket zone 2 A fault,2
+2031-02-14T18:32:19.271,GT,ALERT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_IO_BAD,Gas turbine: heating blanket zone 2 A I/O bad,2
+2031-02-14T18:32:36.231,GT,ALERT,ALARMED,GT_HEATING_BLANKET_ZONE_1_A_MODE_MISMATCH,Gas turbine: heating blanket zone 1 A mode mismatch,2
+2031-02-14T18:32:39.271,GT,ALERT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_MODE_MISMATCH,Gas turbine: heating blanket zone 2 A mode mismatch,2
+2031-02-14T18:32:42.631,GT,ALERT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_IO_BAD,Gas turbine: heating blanket zone 3 C I/O bad,2
+2031-02-14T18:33:02.630,GT,ALERT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_MODE_MISMATCH,Gas turbine: heating blanket zone 3 C mode mismatch,2
+2031-02-14T18:33:02.630,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_FAULT,Gas turbine: heating blanket zone 3 C fault,2
+2031-02-14T18:48:28.232,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T18:48:28.304,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T18:48:28.304,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T19:08:28.235,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T19:08:28.307,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T19:08:28.307,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T19:28:28.318,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T19:28:28.390,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T19:28:28.390,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T19:48:28.321,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T19:48:28.392,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T19:48:28.392,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T20:08:28.404,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T20:08:28.476,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T20:08:28.476,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T20:28:23.287,GT,ALERT,NORMAL,GT_HEATING_BLANKET_ZONE_1_A_MODE_MISMATCH,Gas turbine: heating blanket zone 1 A mode mismatch,1
+2031-02-14T20:28:23.287,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_1_A_FAULT,Gas turbine: heating blanket zone 1 A fault,1
+2031-02-14T20:28:23.287,GT,ALERT,NORMAL,GT_HEATING_BLANKET_ZONE_1_A_IO_BAD,Gas turbine: heating blanket zone 1 A I/O bad,1
+2031-02-14T20:28:28.407,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T20:28:28.479,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T20:28:28.479,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T20:28:29.687,GT,ALERT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_IO_BAD,Gas turbine: heating blanket zone 2 A I/O bad,1
+2031-02-14T20:28:29.687,GT,ALERT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_MODE_MISMATCH,Gas turbine: heating blanket zone 2 A mode mismatch,1
+2031-02-14T20:28:29.687,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_FAULT,Gas turbine: heating blanket zone 2 A fault,1
+2031-02-14T20:29:25.207,GT,ALERT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_MODE_MISMATCH,Gas turbine: heating blanket zone 3 C mode mismatch,1
+2031-02-14T20:29:25.207,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_FAULT,Gas turbine: heating blanket zone 3 C fault,1
+2031-02-14T20:29:25.207,GT,ALERT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_IO_BAD,Gas turbine: heating blanket zone 3 C I/O bad,1
+2031-02-14T20:29:44.007,GT,EVENT,ALARMED,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,2
+2031-02-14T20:29:44.007,GT,EVENT,ALARMED,GT_HEATING_BLANKET_RESET_PB,Operator button to reset the heating blanket system,2
+2031-02-14T20:29:46.007,GT,EVENT,NORMAL,GT_HEATING_BLANKET_RESET_PB,Operator button to reset the heating blanket system,1
+2031-02-14T20:29:46.007,GT,EVENT,NORMAL,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,1
+2031-02-14T20:48:28.490,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T20:48:28.562,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T20:48:28.562,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T21:08:28.492,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T21:08:28.564,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T21:08:28.564,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T21:28:29.118,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T21:28:29.190,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T21:28:29.190,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T21:48:29.121,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T21:48:29.193,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T21:48:29.193,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T22:08:29.204,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T22:08:29.276,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T22:08:29.276,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T22:28:29.207,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T22:28:29.279,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T22:28:29.279,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T22:48:29.289,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T22:48:29.361,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T22:48:29.361,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T23:08:29.292,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T23:08:29.364,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-14T23:08:29.364,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T23:28:29.375,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-14T23:28:29.447,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-14T23:28:29.447,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-14T23:48:29.378,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-14T23:48:29.450,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-14T23:48:29.450,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1

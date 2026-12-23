@@ -1,0 +1,15 @@
+# 파이프라인 실행 결과(다시 만들 수 있음)
+data/processed/
+output/
+static/
+__pycache__/
+*.pyc
+
+# 비밀값
+.env
+
+# 편집기·OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,924 @@
+﻿Device Time ( Local Time ),Device Name,Alarm Class,Alarm State,Variable Name,Description,Severity
+2031-02-14T00:01:59.463,ST,EVENT,ALARMED,ST_REGULATOR_CALIBRATION_MODE_READY,Process conditions allow regulator calibration mode,2.0
+2031-02-14T00:19:25.386,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-02-14T00:19:25.386,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T00:19:52.585,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-02-14T00:39:25.388,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T00:59:25.470,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T00:59:25.470,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-02-14T00:59:53.270,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-02-14T01:09:27.150,ST,ALERT,ALARMED,ST_GEN_H2_ROTOR_FAN_DP_HIGH,Steam turbine: generator hydrogen rotor fan differential pressure high,2.0
+2031-02-14T01:12:41.151,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-02-14T01:13:43.672,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-02-14T01:13:43.752,ST,ALERT,ALARMED,ST_GEN_H2_PURITY_COLLECTOR_END_LOW,Steam turbine: generator hydrogen purity collector end low,2.0
+2031-02-14T01:13:47.192,ST,LEVEL_1,ALARMED,ST_GEN_H2_PURITY_COLLECTOR_END_LOW_LOW,Steam turbine: generator hydrogen purity collector end low low,2.0
+2031-02-14T01:13:47.192,ST,ALERT,NORMAL,ST_GEN_H2_PURITY_COLLECTOR_END_LOW,Steam turbine: generator hydrogen purity collector end low,1.0
+2031-02-14T01:14:16.631,ST,LEVEL_1,NORMAL,ST_GEN_H2_PURITY_COLLECTOR_END_LOW_LOW,Steam turbine: generator hydrogen purity collector end low low,1.0
+2031-02-14T01:14:16.631,ST,ALERT,ALARMED,ST_GEN_H2_PURITY_COLLECTOR_END_LOW,Steam turbine: generator hydrogen purity collector end low,2.0
+2031-02-14T01:14:23.751,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-02-14T01:14:27.951,ST,LEVEL_1,ALARMED,ST_GEN_H2_PURITY_COLLECTOR_END_LOW_LOW,Steam turbine: generator hydrogen purity collector end low low,2.0
+2031-02-14T01:14:27.951,ST,ALERT,NORMAL,ST_GEN_H2_PURITY_COLLECTOR_END_LOW,Steam turbine: generator hydrogen purity collector end low,1.0
+2031-02-14T01:18:28.832,ST,DIAG,BAD QLTY,ST_GEN_H2_PURITY_ANALYZER_B_BAD_QUALITY,Hydrogen purity analyzer B signal is invalid,2.0
+2031-02-14T01:18:32.152,ST,DIAG,BAD QLTY,ST_GEN_H2_PURITY_ANALYZER_A_BAD_QUALITY,Hydrogen purity analyzer A signal is invalid,2.0
+2031-02-14T01:18:32.192,ST,LEVEL_1,NORMAL,ST_GEN_H2_PURITY_COLLECTOR_END_LOW_LOW,Steam turbine: generator hydrogen purity collector end low low,1.0
+2031-02-14T01:18:32.192,ST,DIAG,ALARMED,ST_ANALOG_IO_MOD1_CTRL_B_NET_FAULT,"Network fault on analog I/O module 1, controller B",2.0
+2031-02-14T01:18:32.192,ST,LEVEL_1,NORMAL,ST_GEN_H2_PURITY_CASING_LOW_LOW,Steam turbine: generator hydrogen purity casing low low,1.0
+2031-02-14T01:18:32.232,ST,LEVEL_1,NORMAL,ST_GEN_H2_LOW_PURITY_SHUTDOWN,"Generator hydrogen purity low, shutdown and purge advised",1.0
+2031-02-14T01:18:32.232,ST,DIAG,ALARMED,ST_ANALOG_IO_MOD1_CTRL_A_NET_FAULT,"Network fault on analog I/O module 1, controller A",2.0
+2031-02-14T01:18:32.272,ST,DIAG,ALARMED,ST_ANALOG_IO_MOD1_CTRL_AB_NET_FAULT,"Network fault on analog I/O module 1, shared controllers A/B",2.0
+2031-02-14T01:19:25.472,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T01:19:25.552,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-02-14T01:39:25.555,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T01:59:25.556,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T02:19:25.639,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T02:39:25.641,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T02:59:25.723,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T03:19:25.726,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T03:39:25.808,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T03:59:25.810,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T04:19:25.892,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T04:39:25.895,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T04:59:25.977,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T05:19:25.979,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T05:39:26.062,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T05:59:26.063,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T06:19:26.146,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T06:39:26.149,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T06:59:26.230,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T07:19:26.233,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T07:39:26.315,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T07:59:26.317,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T08:19:26.400,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T08:39:26.402,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T08:59:26.484,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-02-14T09:19:26.486,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-02-14T16:45:08.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:45:08.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:45:51.976,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:45:52.216,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:45:53.216,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:45:53.456,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:45:53.696,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:45:54.216,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:45:54.456,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:45:54.976,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:45:56.696,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:45:56.976,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:45:58.216,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:45:58.697,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:46:01.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:46:02.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:46:02.697,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:46:02.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:46:03.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:46:03.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:46:03.697,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:46:04.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:46:04.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:46:04.697,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:46:05.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:46:05.697,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:46:06.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:46:08.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:46:08.697,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:46:09.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:46:11.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:46:11.697,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:46:12.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:46:39.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:46:41.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:46:42.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:47:52.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:47:52.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:47:52.697,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:47:52.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:47:53.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:47:53.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:47:53.697,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:47:54.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:47:54.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:47:55.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:47:55.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:09.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:10.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:11.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:11.697,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:14.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:14.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:14.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:15.697,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:16.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:16.697,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:16.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:17.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:17.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:18.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:20.697,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:20.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:22.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:22.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:23.458,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:23.698,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:26.458,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:26.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:27.218,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:27.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:27.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:31.218,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:31.458,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:31.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:32.218,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:33.458,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:33.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:35.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:36.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:38.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:39.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:41.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:42.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:42.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:43.737,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:44.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:45.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:45.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:46.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:46.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:46.737,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:46.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:47.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:47.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:47.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:48.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:48.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:48.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:49.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:49.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:49.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:50.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:50.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:50.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:51.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:51.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:51.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:52.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:52.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:53.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:48:54.737,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:55.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:56.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:48:56.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:00.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:01.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:01.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:02.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:03.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:03.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:05.737,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:05.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:07.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:07.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:17.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:18.218,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:19.218,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:19.458,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:20.458,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:20.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:21.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:22.218,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:22.458,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:22.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:22.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:23.218,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:23.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:23.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:26.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:26.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:27.218,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:31.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:32.218,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:32.458,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:32.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:33.218,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:33.458,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:38.218,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:38.458,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:38.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:39.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:40.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:41.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:52.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:52.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:58.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:59.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:49:59.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:49:59.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:50:00.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:50:00.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:50:01.737,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:50:01.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:50:02.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:50:02.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:50:04.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:50:04.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:50:04.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:50:05.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:50:06.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:50:07.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:50:07.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:50:07.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:50:14.457,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:50:14.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:50:22.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:50:22.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:50:23.458,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:50:23.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:50:57.737,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:50:58.457,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:50:58.737,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:50:58.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:51:34.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:51:35.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:51:35.497,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:51:35.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:51:49.497,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:51:49.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:51:50.497,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:51:50.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:10.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:10.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:11.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:11.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:14.218,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:14.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:18.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:18.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:31.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:32.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:33.218,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:33.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:33.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:34.218,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:37.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:38.218,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:41.218,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:41.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:42.218,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:42.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:43.218,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:43.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:44.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:45.218,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:53.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:54.218,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:56.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:56.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:52:58.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:52:59.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:01.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:01.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:01.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:02.218,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:04.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:05.218,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:11.497,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:11.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:13.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:13.497,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:14.737,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:14.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:15.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:15.497,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:16.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:16.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:19.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:19.497,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:19.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:20.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:21.497,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:21.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:22.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:22.497,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:23.737,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:23.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:24.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:24.497,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:24.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:26.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:27.737,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:28.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:31.217,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:31.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:31.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:32.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:35.737,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:35.977,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:36.737,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:37.737,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:40.977,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:41.217,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:41.737,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:42.257,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:42.497,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:42.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:43.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:43.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:46.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:46.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:47.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:47.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:49.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:50.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:51.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:52.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:52.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:54.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:55.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:56.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:58.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:53:59.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:53:59.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:00.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:01.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:02.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:03.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:03.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:04.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:04.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:04.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:05.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:05.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:05.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:07.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:07.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:07.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:07.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:08.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:09.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:14.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:15.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:16.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:18.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:18.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:19.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:19.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:20.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:21.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:21.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:21.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:22.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:23.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:23.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:23.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:24.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:24.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:25.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:25.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:26.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:26.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:26.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:29.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:29.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:30.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:31.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:32.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:32.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:33.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:33.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:34.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:35.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:35.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:36.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:36.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:38.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:39.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:39.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:40.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:41.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:41.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:42.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:43.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:44.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:44.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:45.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:46.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:46.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:47.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:48.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:49.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:50.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:51.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:51.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:52.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:52.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:53.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:54.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:54.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:54:56.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:54:58.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:00.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:00.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:01.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:01.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:03.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:03.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:04.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:05.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:07.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:09.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:10.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:11.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:11.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:11.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:12.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:12.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:14.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:14.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:14.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:15.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:15.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:15.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:16.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:17.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:17.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:18.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:18.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:19.979,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:20.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:20.739,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:21.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:21.739,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:22.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:22.739,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:23.979,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:24.979,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:25.259,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:25.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:25.979,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:26.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:26.499,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:26.739,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:27.259,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:27.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:27.739,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:28.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:29.259,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:29.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:30.739,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:30.979,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:31.259,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:31.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:33.259,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:33.979,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:34.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:38.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:39.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:39.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:40.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:40.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:41.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:43.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:44.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:44.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:44.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:44.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:45.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:46.978,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:47.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:48.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:48.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:48.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:48.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:49.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:49.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:50.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:50.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:50.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:52.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:53.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:53.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:54.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:54.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:55.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:56.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:56.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:56.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:57.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:57.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:55:59.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:55:59.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:00.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:00.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:00.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:00.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:01.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:01.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:03.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:03.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:04.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:04.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:04.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:06.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:09.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:09.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:12.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:12.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:13.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:13.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:13.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:13.978,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:14.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:14.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:16.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:17.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:21.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:22.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:22.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:22.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:22.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:23.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:25.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:26.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:26.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:27.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:28.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:28.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:29.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:29.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:30.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:30.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:31.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:32.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:33.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:33.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:33.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:34.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:34.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:34.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:37.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:38.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:38.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:40.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:40.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:40.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:40.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:41.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:41.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:41.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:42.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:42.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:45.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:46.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:48.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:48.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:49.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:50.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:56.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:57.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:58.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:56:59.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:56:59.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:00.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:00.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:02.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:03.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:03.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:07.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:09.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:09.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:10.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:10.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:11.499,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:11.739,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:12.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:12.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:12.739,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:13.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:13.739,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:14.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:14.739,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:16.739,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:17.259,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:17.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:17.739,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:18.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:19.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:19.739,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:20.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:20.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:21.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:21.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:21.499,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:21.739,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:22.739,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:25.739,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:26.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:26.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:26.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:27.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:27.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:27.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:28.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:30.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:30.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:30.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:31.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:31.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:32.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:32.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:33.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:33.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:35.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:36.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:36.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:41.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:42.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:42.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:42.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:44.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:44.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:45.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:45.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:45.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:46.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:46.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:47.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:47.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:47.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:48.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:48.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:48.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:49.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:49.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:49.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:50.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:51.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:51.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:52.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:52.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:52.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:53.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:53.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:53.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:54.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:54.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:54.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:56.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:57.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:57:58.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:57:58.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:02.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:02.499,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:02.739,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:03.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:03.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:04.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:04.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:05.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:05.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:06.259,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:06.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:08.739,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:11.739,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:12.739,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:13.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:13.739,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:14.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:15.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:16.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:16.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:16.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:17.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:17.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:18.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:18.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:18.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:18.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:19.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:19.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:20.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:20.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:20.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:21.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:22.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:23.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:28.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:29.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:29.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:29.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:30.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:30.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:30.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:30.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:32.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:32.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:33.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:33.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:33.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:34.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:37.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:38.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:38.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:38.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:39.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:40.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:40.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:40.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:40.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:41.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:46.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:46.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:47.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:47.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:48.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:49.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:50.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:50.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:50.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:51.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:51.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:51.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:52.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:53.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:54.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:55.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:56.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:56.738,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:58:57.738,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:58:58.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:00.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:00.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:00.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:01.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:02.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:02.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:02.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:03.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:03.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:04.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:04.499,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:04.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:05.499,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:05.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:08.499,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:08.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:13.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:13.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:14.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:14.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:15.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:15.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:15.499,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:16.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:17.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:17.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:18.259,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:18.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:18.778,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:19.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:19.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:19.778,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:20.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:20.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:24.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:24.778,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:26.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:26.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:26.778,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:27.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:27.778,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:28.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:34.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:34.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:35.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:35.778,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:38.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:38.778,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:41.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:41.778,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:44.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:44.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:46.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:47.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:47.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:47.778,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:50.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:51.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:52.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:52.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:54.499,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:54.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T16:59:55.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T16:59:56.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:01.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:02.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:03.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:03.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:03.499,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:04.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:04.259,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:04.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:06.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:06.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:07.259,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:07.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:16.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:17.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:18.259,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:18.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:20.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:20.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:20.499,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:20.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:22.499,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:22.778,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:23.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:23.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:31.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:31.778,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:38.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:39.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:39.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:40.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:47.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:48.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:00:58.499,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:00:58.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:04.259,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:05.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:06.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:06.499,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:06.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:07.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:16.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:16.778,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:20.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:20.778,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:21.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:21.498,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:30.018,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:30.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:30.498,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:31.258,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:37.778,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:38.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:38.778,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:39.018,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:39.538,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:39.778,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:41.258,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:41.538,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:43.259,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:43.539,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:44.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:45.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:47.539,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:47.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:48.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:49.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:01:54.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:01:54.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:02:38.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:02:38.539,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:02:38.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:02:39.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:02:39.539,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:02:39.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:02:46.039,ST,DIAG,ALARMED,ST_VIB_IO_MODULE_4_DIAG_FAULT_B,"Vibration input module 4 diagnostic fault, second channel",2.0
+2031-02-14T17:03:35.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:03:35.539,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:03:38.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:03:38.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:03:51.539,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:03:52.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:04:02.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:04:02.259,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:04:02.539,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:04:02.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:04:04.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:04:05.019,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:04:10.539,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:04:10.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:04:20.299,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:04:20.539,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:04:21.019,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:04:21.299,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:05:14.539,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:05:14.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:05:48.299,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:05:48.539,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:06:59.539,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:06:59.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:07:00.059,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:07:00.299,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:07:05.060,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:07:05.300,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:07:16.060,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:07:16.300,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:07:31.299,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:07:31.539,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:07:37.779,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:07:38.059,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:07:38.539,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:07:38.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0
+2031-02-14T17:08:17.539,ST,ANALOG,NORMAL,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit,1.0
+2031-02-14T17:08:17.779,ST,LEVEL_3,ALARMED,ST_GEN_COLD_GAS_TEMP_MIN,Generator cold gas temperature at its minimum limit (variant 2),2.0

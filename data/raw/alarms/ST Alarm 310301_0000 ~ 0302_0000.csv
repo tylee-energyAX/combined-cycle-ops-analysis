@@ -1,0 +1,564 @@
+﻿Device Time ( Local Time ),Device Name,Alarm Class,Alarm State,Variable Name,Description,Severity
+2031-03-01T00:00:17.138,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T00:05:25.444,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T00:05:25.458,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T00:07:18.418,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T00:07:18.459,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T00:08:26.565,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T00:10:28.646,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T00:12:31.646,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T00:18:39.046,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T00:20:17.220,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T00:20:17.220,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T00:20:35.060,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T00:21:42.286,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T00:23:34.326,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T00:25:27.767,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T00:29:28.888,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T00:32:52.728,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T00:35:04.288,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T00:38:32.968,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T00:40:17.222,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T00:41:52.729,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T00:46:14.689,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T00:47:40.049,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T00:59:09.011,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T01:00:17.304,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T01:00:17.304,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T01:00:35.024,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T01:01:33.731,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T01:05:09.971,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T01:13:29.252,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T01:16:25.772,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T01:20:17.307,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T01:25:17.333,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T01:26:46.214,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T01:31:43.454,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T01:36:24.614,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T01:38:08.894,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T01:40:17.389,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T01:40:17.389,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T01:40:35.228,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T01:44:22.296,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T01:50:59.296,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T01:59:23.297,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T02:00:17.391,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T02:08:20.618,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T02:09:28.616,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T02:09:28.632,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T02:11:24.219,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T02:11:24.233,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T02:18:54.459,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T02:20:17.473,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T02:20:17.473,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T02:20:35.154,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T02:22:01.299,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T02:25:04.659,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T02:39:47.861,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T02:40:17.476,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T02:42:21.061,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T02:43:14.901,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T03:00:17.558,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T03:00:17.558,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T03:00:35.118,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T03:01:17.864,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T03:03:59.744,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T03:12:53.024,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T03:14:54.344,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T03:18:54.065,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T03:20:17.560,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T03:27:57.826,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T03:38:42.267,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T03:40:17.641,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T03:40:17.641,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T03:40:35.562,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T03:41:21.787,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T03:44:00.187,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T03:46:32.507,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T03:50:10.949,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T03:53:09.669,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T04:00:17.644,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T04:02:10.830,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T04:05:03.590,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T04:10:11.110,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T04:11:51.030,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T04:20:17.726,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T04:20:17.726,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T04:20:35.366,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T04:23:32.632,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T04:30:35.032,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T04:32:12.666,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T04:32:12.687,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T04:34:00.187,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T04:34:00.208,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T04:34:58.393,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T04:37:50.034,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T04:40:17.728,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T04:40:53.834,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T05:00:17.810,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T05:00:17.810,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T05:00:35.530,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T05:20:17.812,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T05:24:25.358,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T05:34:56.999,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T05:38:14.440,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T05:40:17.894,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T05:40:17.894,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T05:40:35.495,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T05:50:53.321,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T06:00:17.897,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T06:19:57.284,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T06:20:17.979,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T06:20:17.979,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T06:20:35.899,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T06:35:41.045,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T06:40:17.981,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T06:47:40.971,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T06:47:40.982,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T06:49:41.147,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T06:49:41.182,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T06:59:23.928,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T07:00:18.063,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T07:00:18.063,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T07:00:36.263,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T07:03:00.528,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T07:06:14.289,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T07:20:18.065,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T07:40:18.148,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T07:40:18.148,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T07:40:36.067,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T07:48:30.893,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T07:49:12.493,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T07:57:45.935,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T08:00:18.149,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T08:20:18.231,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T08:20:18.231,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T08:20:36.152,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T08:39:27.193,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T08:39:27.233,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T08:40:18.234,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T08:41:39.472,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T08:41:39.514,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T08:42:25.579,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T08:43:19.859,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_2_LOW,Steam turbine: generator hydrogen seal oil differential pressure 2 low,2.0
+2031-03-01T08:44:24.379,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T08:44:24.379,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_LOW,Steam turbine: generator hydrogen seal oil differential pressure low,2.0
+2031-03-01T08:44:51.339,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_2_LOW,Steam turbine: generator hydrogen seal oil differential pressure 2 low,1.0
+2031-03-01T08:44:51.339,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_LOW,Steam turbine: generator hydrogen seal oil differential pressure low,1.0
+2031-03-01T08:48:11.300,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T09:00:18.316,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T09:00:18.316,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T09:00:35.636,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T09:06:06.181,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T09:08:23.101,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T09:11:21.222,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T09:13:52.703,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T09:17:30.783,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T09:19:18.583,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T09:20:18.318,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T09:21:41.743,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T09:26:03.103,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T09:28:07.224,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T09:32:55.904,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T09:35:02.904,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T09:38:21.744,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T09:40:18.400,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T09:40:18.400,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T09:40:35.841,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T09:44:13.866,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T09:45:55.786,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T09:54:29.106,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T10:00:18.403,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T10:02:17.867,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T10:10:59.748,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T10:15:17.269,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T10:20:05.469,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T10:20:18.485,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T10:20:18.485,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T10:20:36.285,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T10:27:43.350,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T10:31:46.151,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T10:33:47.951,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T10:37:06.511,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T10:39:34.311,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T10:40:18.486,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T10:43:37.472,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T10:44:08.386,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T10:44:08.406,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T10:45:33.672,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T10:45:48.542,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T10:45:48.567,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T10:55:13.153,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T10:57:59.753,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T11:00:18.569,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T11:00:18.569,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T11:00:36.049,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T11:02:43.074,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T11:04:42.314,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T11:07:28.714,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T11:10:39.914,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T11:13:54.235,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T11:16:52.755,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T11:17:24.755,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T11:20:18.571,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T11:21:21.796,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T11:30:20.437,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T11:35:06.637,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T11:38:40.797,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T11:40:18.653,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T11:40:18.653,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T11:40:36.533,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T11:41:37.797,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T12:00:18.655,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T12:02:27.600,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T12:04:03.760,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T12:20:18.738,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T12:20:18.738,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T12:20:36.777,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T12:22:43.402,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T12:24:20.442,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T12:29:14.202,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T12:30:35.363,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T12:40:14.804,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T12:40:18.739,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T12:43:06.484,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T12:44:52.997,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T12:44:53.020,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T12:45:19.245,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T12:45:19.260,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T12:45:48.218,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T12:45:48.260,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T12:46:52.139,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T12:46:52.181,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T13:00:18.822,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T13:00:18.822,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T13:00:36.781,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T13:13:31.847,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T13:15:53.327,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T13:20:18.824,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T13:40:18.906,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T13:40:18.906,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T13:40:36.666,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T13:51:58.811,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T13:53:25.451,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T14:00:18.908,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T14:20:18.990,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T14:20:18.990,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T14:20:37.031,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T14:40:18.993,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T14:45:46.908,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T14:45:46.953,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T14:47:35.132,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T14:47:35.154,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T14:47:41.343,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T14:47:41.354,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T14:48:36.282,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T14:48:36.314,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T14:49:22.698,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T14:51:14.538,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T15:00:19.075,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T15:00:19.075,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T15:00:37.035,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T15:20:19.076,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T15:23:00.261,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T15:25:27.541,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T15:37:15.782,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T15:38:48.103,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T15:40:19.159,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T15:40:19.159,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T15:40:36.839,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T15:50:17.064,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T15:52:45.624,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T16:00:19.161,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T16:11:18.854,ST,LEVEL_1,ALARMED,ST_EXHAUST_PRESS_HIGH,Steam turbine exhaust pressure reading is high (variant 3),2.0
+2031-03-01T16:11:21.358,ST,LEVEL_1,ALARMED,ST_GEN_SEAL_OIL_DIFF_PRESS,Generator seal oil to gas differential pressure,2.0
+2031-03-01T16:11:23.367,ST,LEVEL_2,ALARMED,ST_STEAM_SEAL_HEADER_TEMP_LOW,Seal steam header temperature is too low,2.0
+2031-03-01T16:11:24.871,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T16:11:32.378,ST,LEVEL_3,ALARMED,ST_HYDRAULIC_OIL_PRESS_AFTER_TRIP_MANIFOLD_LOW,Hydraulic oil pressure downstream of the trip manifold is low,2.0
+2031-03-01T16:20:19.243,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T16:20:19.243,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T16:20:37.163,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T16:40:19.245,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T16:40:39.205,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T16:40:39.245,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T16:42:08.558,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T16:42:08.605,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T17:00:19.328,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T17:00:19.328,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T17:00:37.328,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T17:20:19.330,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T17:40:19.412,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T17:40:19.412,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T17:40:37.372,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T17:56:04.997,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T18:00:19.414,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T18:00:42.917,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T18:10:57.415,ST,LEVEL_3,ALARMED,ST_GEN_H2_SUPPLY_HDR_PRESSURE_HIGH,Steam turbine: generator hydrogen supply header pressure high,2.0
+2031-03-01T18:11:54.598,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T18:12:52.616,ST,LEVEL_3,NORMAL,ST_GEN_H2_SUPPLY_HDR_PRESSURE_HIGH,Steam turbine: generator hydrogen supply header pressure high,1.0
+2031-03-01T18:14:27.279,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T18:17:03.585,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T18:17:03.615,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T18:17:15.279,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T18:17:27.446,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T18:17:27.456,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T18:19:12.879,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T18:20:11.319,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_2_LOW,Steam turbine: generator hydrogen seal oil differential pressure 2 low,2.0
+2031-03-01T18:20:19.496,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T18:20:19.496,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T18:20:36.576,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T18:21:26.960,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T18:21:26.960,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_LOW,Steam turbine: generator hydrogen seal oil differential pressure low,2.0
+2031-03-01T18:21:37.600,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_LOW,Steam turbine: generator hydrogen seal oil differential pressure low,1.0
+2031-03-01T18:21:37.600,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_2_LOW,Steam turbine: generator hydrogen seal oil differential pressure 2 low,1.0
+2031-03-01T18:23:34.803,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T18:23:34.817,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T18:24:31.550,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T18:24:31.576,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T18:29:29.760,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T18:38:37.682,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T18:39:33.802,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T18:40:19.498,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T18:50:08.002,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T18:51:14.643,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T18:52:18.523,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_2_LOW,Steam turbine: generator hydrogen seal oil differential pressure 2 low,2.0
+2031-03-01T18:53:31.563,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_2_LOW,Steam turbine: generator hydrogen seal oil differential pressure 2 low,1.0
+2031-03-01T18:53:56.443,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T18:57:05.443,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T19:00:19.580,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T19:00:19.580,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T19:00:37.980,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T19:11:49.645,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T19:13:27.285,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T19:20:19.582,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T19:22:44.966,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T19:23:21.766,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T19:39:56.328,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T19:40:19.664,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T19:40:19.664,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T19:40:28.048,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T19:40:37.425,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T19:44:46.648,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T19:45:55.768,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,1.0
+2031-03-01T20:00:19.666,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T20:01:42.410,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_2_LOW,Steam turbine: generator hydrogen seal oil differential pressure 2 low,2.0
+2031-03-01T20:03:45.050,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_2_LOW,Steam turbine: generator hydrogen seal oil differential pressure 2 low,1.0
+2031-03-01T20:10:03.331,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_2_LOW,Steam turbine: generator hydrogen seal oil differential pressure 2 low,2.0
+2031-03-01T20:17:08.198,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T20:17:08.238,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T20:17:08.238,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T20:17:08.278,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T20:17:09.318,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T20:17:09.358,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T20:20:19.038,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T20:20:19.038,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T20:20:39.398,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T20:21:53.399,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 3),2.0
+2031-03-01T20:22:59.821,ST,ALERT,NORMAL,ST_GEN_H2_SEAL_OIL_DP_2_LOW,Steam turbine: generator hydrogen seal oil differential pressure 2 low,1.0
+2031-03-01T20:25:38.679,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T20:25:55.222,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_1_LOW,Steam turbine: generator hydrogen seal oil differential pressure 1 low,2.0
+2031-03-01T20:26:03.702,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_LOW,Steam turbine: generator hydrogen seal oil differential pressure low,2.0
+2031-03-01T20:26:03.702,ST,ALERT,ALARMED,ST_GEN_H2_SEAL_OIL_DP_2_LOW,Steam turbine: generator hydrogen seal oil differential pressure 2 low,2.0
+2031-03-01T20:26:40.599,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T20:26:40.639,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T20:40:19.040,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T21:00:19.122,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T21:00:19.122,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T21:00:43.163,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T21:05:36.843,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:05:36.883,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:05:37.003,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:05:37.043,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:05:45.963,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:05:46.003,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:05:48.723,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:05:48.763,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:05:56.483,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:05:56.523,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:05:56.643,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:05:56.683,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:05:57.683,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:05:57.723,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:08:33.542,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T21:08:33.563,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T21:09:07.566,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T21:09:07.603,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T21:13:53.164,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:13:53.204,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:13:55.644,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:13:55.684,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:14:01.124,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:14:01.164,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:14:02.724,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:14:02.764,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:14:04.244,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:14:04.284,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:14:06.564,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:14:06.604,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:14:09.924,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:14:09.964,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:14:14.244,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:14:14.284,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:14:19.164,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:14:19.204,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:14:20.204,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:14:20.244,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:14:25.963,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:14:26.003,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:14:27.643,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:14:27.683,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:14:27.843,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:14:27.883,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:14:30.603,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:14:30.643,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:14:44.164,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:14:44.204,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:14:45.204,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:14:45.244,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:14:45.284,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:14:45.324,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:14:46.524,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:14:46.564,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:14:46.724,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:14:46.764,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:14:50.044,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:14:50.084,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:14:50.284,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:14:50.324,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:14:51.324,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:14:51.364,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:14:58.764,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:14:58.804,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:15:02.564,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:15:02.604,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:15:06.724,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:15:06.764,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:15:08.244,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:15:08.284,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:15:12.964,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:15:13.004,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:15:14.884,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:15:14.924,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:15:20.804,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:15:20.844,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:15:22.124,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:15:22.164,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:15:22.644,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:15:22.684,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:15:23.724,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:15:23.764,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:15:29.884,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:15:29.924,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:15:37.764,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:15:37.804,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:15:59.124,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:15:59.164,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:16:00.524,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:16:00.564,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:16:01.284,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:16:01.324,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:16:05.324,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:16:05.364,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:16:14.324,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:16:14.364,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:16:15.404,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:16:15.444,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:16:15.764,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:16:15.804,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:16:17.844,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:16:17.884,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:16:21.004,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:16:21.044,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:16:22.084,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:16:22.124,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:16:23.844,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:16:23.884,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:16:25.884,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:16:25.924,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:16:25.924,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:16:25.964,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:16:29.444,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:16:29.484,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:16:34.644,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:16:34.684,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:16:41.964,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:16:42.004,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:17:10.844,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:17:10.884,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:17:12.044,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:17:12.084,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:17:15.404,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:17:15.444,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:17:16.764,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:17:16.804,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:17:17.404,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:17:17.444,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:17:18.484,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:17:18.524,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:17:27.324,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:17:27.364,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:17:28.564,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:17:28.604,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:17:48.364,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:17:48.404,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:17:49.404,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:17:49.444,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:17:50.044,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:17:50.084,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:17:55.364,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:17:55.404,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:18:18.165,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:18:18.205,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:18:19.725,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:18:19.765,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:18:20.085,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:18:20.125,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:18:21.405,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:18:21.445,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:18:22.724,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:18:22.764,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:18:23.804,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:18:23.844,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:18:46.004,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:18:46.044,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:18:48.244,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:18:48.284,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:18:49.444,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:18:49.484,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:18:51.324,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:18:51.364,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:19:58.724,ST,ANALOG,NORMAL,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high (variant 2),1.0
+2031-03-01T21:19:58.764,ST,LEVEL_3,NORMAL,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,1.0
+2031-03-01T21:20:00.244,ST,ALERT,ALARMED,ST_TE_SEAL_DRAIN_TANK_OIL_LEVEL_HIGH,Turbine-end seal oil drain enlarging tank level is high,2.0
+2031-03-01T21:20:00.284,ST,LEVEL_3,ALARMED,ST_SEAL_OIL_DRAIN_LEVEL_HIGH,Liquid level in seal oil drain is high,2.0
+2031-03-01T21:20:19.124,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T21:40:19.206,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T21:40:19.206,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T21:40:42.006,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T22:00:19.209,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T22:03:21.289,ST,EVENT,ALARMED,ST_LP_ADMISSION_PRESS_XMTR_A_DISABLED,LP admission steam pressure transmitter A taken out of service,2.0
+2031-03-01T22:03:21.289,ST,ALERT,ALARMED,ST_LP_ADMISSION_PRESS_XMTR_A_BAD_QUALITY,LP admission steam pressure transmitter A signal is invalid,2.0
+2031-03-01T22:03:21.329,ST,ALERT,NORMAL,ST_LP_ADMISSION_PRESS_XMTR_A_BAD_QUALITY,LP admission steam pressure transmitter A signal is invalid,1.0
+2031-03-01T22:03:21.329,ST,EVENT,NORMAL,ST_LP_ADMISSION_PRESS_XMTR_A_DISABLED,LP admission steam pressure transmitter A taken out of service,1.0
+2031-03-01T22:03:21.369,ST,DIAG,ALARMED,ST_ANALOG_IO_MOD3_CTRL_AB_NET_FAULT,"Network fault on analog I/O module 3, shared controllers A/B",2.0
+2031-03-01T22:03:21.369,ST,DIAG,ALARMED,ST_ANALOG_IO_MOD3_CTRL_AB_NET_DIAGNOSTIC,"Network diagnostic alarm on analog I/O module 3, shared controllers A/B",2.0
+2031-03-01T22:03:26.289,ST,DIAG,NORMAL,ST_ANALOG_IO_MOD3_CTRL_AB_NET_FAULT,"Network fault on analog I/O module 3, shared controllers A/B",1.0
+2031-03-01T22:20:19.291,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T22:20:19.291,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T22:20:41.490,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T22:40:19.293,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T22:54:35.428,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T22:54:35.455,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T22:55:23.318,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T22:55:23.334,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T22:55:47.457,ST,SOE,NORMAL,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",1.0
+2031-03-01T22:55:47.495,ST,ALERT,NORMAL,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",1.0
+2031-03-01T22:56:25.620,ST,SOE,ALARMED,ST_GEN_LIQUID_DETECTOR_LEVEL_HIGH,"Liquid found in generator casing detector, high level",2.0
+2031-03-01T22:56:25.654,ST,ALERT,ALARMED,ST_GEN_LIQUID_DETECTOR_HIGH,"Liquid detected in generator, first stage",2.0
+2031-03-01T23:00:19.376,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T23:00:19.376,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T23:00:41.455,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0
+2031-03-01T23:20:19.378,ST,EVENT,NORMAL,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,1.0
+2031-03-01T23:40:19.460,ST,EVENT,ALARMED,ST_GEN_H2_ANALYZER_B_ON_CASING_PORT,Steam turbine: generator hydrogen analyzer B on casing port,2.0
+2031-03-01T23:40:19.460,ST,LEVEL_3,NORMAL,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,1.0
+2031-03-01T23:40:42.099,ST,LEVEL_3,ALARMED,ST_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,Steam turbine: generator hydrogen purity analyzer differential high,2.0

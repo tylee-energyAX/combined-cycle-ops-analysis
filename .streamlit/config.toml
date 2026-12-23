@@ -1,0 +1,5 @@
+[server]
+# output/ 폴더를 /app/static/output/ 경로로 정적 서빙 — 사이클 리포트를 대시보드
+# 안에서 st.iframe으로 미리보기할 때, 리포트 내부의 상대링크(알람 목록/챠트 버튼 등)가
+# 실제 파일 위치를 기준으로 정상 해석되도록 하기 위함(대시보드가 필요한 파일을 static/output/으로 복사함).
+enableStaticServing = true

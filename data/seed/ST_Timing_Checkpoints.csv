@@ -1,0 +1,17 @@
+﻿Sequence_Type,Avg_Time_From_Start,Tag,State,Description
+starting,+00m 00s,ST_LOAD_TO_INLET_PRESS_CTRL_FROM_DCS,ALARMED,Plant DCS selects load handover to inlet pressure control
+starting,+00m 56s,ST_SPEED_LEVEL_SIGNAL,ALARMED,Steam turbine: speed level signal
+starting,+01m 33s,ST_STARTUP_SEQ_HIGH_RPM_TARGET_REQ,ALARMED,Auto startup sequence requests high speed target
+starting,+04m 20s,ST_STARTUP_SEQ_RATED_RPM_TARGET_REQ,ALARMED,Auto startup sequence requests rated speed target
+starting,+04m 42s,ST_LIFT_OIL_GROUP_CTRL_DISCREPANCY,ALARMED,Lift oil group control command and state disagree
+starting,+05m 04s,EXC2_FIELD_BREAKER_AUX_CONTACT,ALARMED,Field breaker auxiliary contact state
+starting,+05m 04s,EXC2_FIELD_BREAKER_CLOSED,ALARMED,Exciter field breaker is closed
+starting,+07m 01s,EXC2_GEN_BREAKER_AUX_CONTACT,ALARMED,Generator breaker auxiliary contact state
+starting,+09m 19s,ST_CONTROL_VALVE_MAX_REF_COMPARE,ALARMED,Control valve maximum reference comparison logic
+starting,+09m 24s,ST_INLET_PRESS_CTRL_ON_FROM_DCS,ALARMED,Plant DCS selects inlet pressure control mode
+shutdown,-00m 00s,EXC2_GEN_BREAKER_AUX_CONTACT,NORMAL,Generator breaker auxiliary contact state
+shutdown,+00m 28s,EXC2_STOP_STATE_REACHED,ALARMED,ST exciter: stop state reached
+shutdown,+00m 28s,ST_EXCITER_STOPPED,ALARMED,Excitation is stopped and the field breaker is open
+shutdown,+00m 29s,EXC2_FIELD_BREAKER_CLOSED,NORMAL,Exciter field breaker is closed
+shutdown,+01m 11s,ST_LIFT_OIL_GROUP_CTRL_DISCREPANCY,ALARMED,Lift oil group control command and state disagree
+shutdown,+36m 21s,ST_SPEED_LEVEL_SIGNAL,NORMAL,Steam turbine: speed level signal

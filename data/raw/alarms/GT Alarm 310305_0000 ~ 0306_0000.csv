@@ -1,0 +1,211 @@
+﻿Device Time ( Local Time ),Device Name,Alarm Class,Alarm State,Variable Name,Description,Severity
+2031-03-05T09:49:29.594,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T09:49:29.666,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T09:49:29.666,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T10:09:29.677,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T10:09:29.677,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T10:09:29.749,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T10:09:29.749,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T10:09:29.797,GT,DIAG,ALARMED,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,2
+2031-03-05T10:10:01.957,GT,DIAG,NORMAL,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,1
+2031-03-05T10:10:01.957,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T10:29:29.679,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T10:29:29.751,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T10:29:29.751,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T10:49:29.762,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T10:49:29.762,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T10:49:29.834,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T10:49:29.834,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T10:49:29.882,GT,DIAG,ALARMED,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,2
+2031-03-05T10:50:01.922,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T10:50:01.922,GT,DIAG,NORMAL,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,1
+2031-03-05T11:09:29.765,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T11:09:29.837,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T11:09:29.837,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T11:29:29.848,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T11:29:29.848,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T11:29:29.920,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T11:29:29.920,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T11:29:29.968,GT,DIAG,ALARMED,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,2
+2031-03-05T11:30:01.727,GT,DIAG,NORMAL,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,1
+2031-03-05T11:30:01.727,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T11:49:29.851,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T11:49:29.922,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T11:49:29.923,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T12:09:29.933,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T12:09:29.933,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T12:09:30.005,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T12:09:30.005,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T12:09:30.053,GT,DIAG,ALARMED,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,2
+2031-03-05T12:10:02.253,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T12:10:02.253,GT,DIAG,NORMAL,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,1
+2031-03-05T12:29:29.936,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T12:29:30.007,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T12:29:30.007,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T12:49:30.019,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T12:49:30.019,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T12:49:30.090,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T12:49:30.090,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T12:49:30.139,GT,DIAG,ALARMED,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,2
+2031-03-05T12:50:02.179,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T12:50:02.179,GT,DIAG,NORMAL,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,1
+2031-03-05T13:09:30.021,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T13:09:30.093,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T13:09:30.093,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T13:29:30.104,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T13:29:30.104,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T13:29:30.176,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T13:29:30.176,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T13:29:30.224,GT,DIAG,ALARMED,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,2
+2031-03-05T13:30:02.624,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T13:30:02.624,GT,DIAG,NORMAL,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,1
+2031-03-05T13:49:30.107,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T13:49:30.179,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T13:49:30.179,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T14:09:30.189,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T14:09:30.189,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T14:09:30.261,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T14:09:30.261,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T14:09:30.309,GT,DIAG,ALARMED,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,2
+2031-03-05T14:10:02.429,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T14:10:02.429,GT,DIAG,NORMAL,GT_GEN_H2_PURITY_ANALYZER_CAL_REQUIRED,H2 purity analyzer needs to be calibrated,1
+2031-03-05T14:29:30.193,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T14:29:30.264,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T14:29:30.264,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T14:49:28.634,GT,ALERT,ALARMED,GT_GEN_H2_PURITY_TURBINE_END_LOW,Hydrogen purity measured at the turbine end is low,2
+2031-03-05T14:49:28.746,GT,SOE,ALARMED,GT_GEN_INCREASED_SCAVENGING_TE_SOLENOID,Solenoid valve for increased gas scavenging at turbine end,2
+2031-03-05T14:49:28.746,GT,SOE,ALARMED,GT_GEN_INCREASED_SCAVENGING_CE_SOLENOID,Solenoid valve for increased gas scavenging at collector end,2
+2031-03-05T14:49:30.274,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T14:49:30.274,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T14:49:30.346,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T14:49:30.346,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T14:50:02.795,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T15:09:30.277,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T15:09:30.349,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T15:09:30.349,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T15:29:30.360,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T15:29:30.360,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T15:29:30.432,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T15:29:30.432,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T15:30:02.720,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T15:49:30.362,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T15:49:30.434,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T15:49:30.434,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T16:09:30.446,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T16:09:30.446,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T16:09:30.517,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T16:09:30.517,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T16:10:02.966,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T16:29:30.448,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T16:29:30.519,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T16:29:30.519,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T16:49:30.530,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T16:49:30.530,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T16:49:30.602,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T16:49:30.602,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T16:50:02.971,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T17:09:30.533,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T17:09:30.604,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T17:09:30.604,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T17:29:30.616,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T17:29:30.616,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T17:29:30.688,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T17:29:30.688,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T17:30:03.216,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T17:49:30.619,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T17:49:30.690,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T17:49:30.690,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T18:09:30.701,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T18:09:30.701,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T18:09:30.773,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T18:09:30.773,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T18:10:03.221,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T18:29:30.704,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T18:29:30.776,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T18:29:30.776,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T18:49:30.786,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T18:49:30.786,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T18:49:30.857,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T18:49:30.857,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T18:50:03.586,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T19:09:30.296,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T19:09:30.368,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T19:09:30.368,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T19:25:40.658,GT,DIAG,ALARMED,GT_SAFETY_CTRL_A_UNLOCKED,Safety controller A is in the unlocked state,2
+2031-03-05T19:25:40.739,GT,DIAG,ALARMED,GT_SAFETY_CTRL_B_UNLOCKED,Safety controller B is in the unlocked state,2
+2031-03-05T19:25:40.818,GT,DIAG,ALARMED,GT_SAFETY_CTRL_C_UNLOCKED,Safety controller C is in the unlocked state,2
+2031-03-05T19:25:40.819,GT,ALERT,ALARMED,GT_SAFETY_CTRL_UNLOCKED_TRIP_ALARM,Trip raised because the safety controller is unlocked,2
+2031-03-05T19:27:02.859,GT,DIAG,NORMAL,GT_SAFETY_CTRL_A_UNLOCKED,Safety controller A is in the unlocked state,1
+2031-03-05T19:27:02.899,GT,DIAG,NORMAL,GT_SAFETY_CTRL_B_UNLOCKED,Safety controller B is in the unlocked state,1
+2031-03-05T19:27:03.019,GT,DIAG,NORMAL,GT_SAFETY_CTRL_C_UNLOCKED,Safety controller C is in the unlocked state,1
+2031-03-05T19:29:30.379,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T19:29:30.379,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T19:29:30.451,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T19:29:30.451,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T19:30:02.980,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T19:38:17.541,GT,ALERT,ALARMED,GT_GAS_FILTER_A_DRAIN_VLV_FAULT,Gas filter A lower drain valve has a device fault,2
+2031-03-05T19:38:17.581,GT,DIAG,ALARMED,GT_GAS_FILTER_A_DRAIN_VLV_DISCREPANCY,Gas filter A lower drain valve position disagrees with command,2
+2031-03-05T19:42:51.301,GT,ALERT,NORMAL,GT_GAS_FILTER_A_DRAIN_VLV_FAULT,Gas filter A lower drain valve has a device fault,1
+2031-03-05T19:42:51.301,GT,DIAG,NORMAL,GT_GAS_FILTER_A_DRAIN_VLV_DISCREPANCY,Gas filter A lower drain valve position disagrees with command,1
+2031-03-05T19:49:30.382,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T19:49:30.454,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T19:49:30.454,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T20:09:30.465,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T20:09:30.465,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T20:09:30.537,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T20:09:30.537,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T20:10:02.865,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T20:29:30.467,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T20:29:30.538,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T20:29:30.538,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T20:49:30.550,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T20:49:30.550,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T20:49:30.621,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T20:49:30.621,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T20:50:03.310,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T21:00:48.668,GT,DIAG,ALARMED,GT_SAFETY_CTRL_A_UNLOCKED,Safety controller A is in the unlocked state,2
+2031-03-05T21:00:48.748,GT,DIAG,ALARMED,GT_SAFETY_CTRL_B_UNLOCKED,Safety controller B is in the unlocked state,2
+2031-03-05T21:00:48.828,GT,DIAG,ALARMED,GT_SAFETY_CTRL_C_UNLOCKED,Safety controller C is in the unlocked state,2
+2031-03-05T21:03:42.748,GT,DIAG,NORMAL,GT_SAFETY_CTRL_A_UNLOCKED,Safety controller A is in the unlocked state,1
+2031-03-05T21:03:42.868,GT,DIAG,NORMAL,GT_SAFETY_CTRL_B_UNLOCKED,Safety controller B is in the unlocked state,1
+2031-03-05T21:03:42.948,GT,DIAG,NORMAL,GT_SAFETY_CTRL_C_UNLOCKED,Safety controller C is in the unlocked state,1
+2031-03-05T21:09:30.552,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T21:09:30.624,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T21:09:30.624,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T21:29:30.635,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T21:29:30.635,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T21:29:30.706,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T21:29:30.706,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T21:30:03.155,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T21:49:30.638,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T21:49:30.710,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T21:49:30.710,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T22:09:30.720,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T22:09:30.720,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T22:09:30.792,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T22:09:30.792,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T22:10:03.360,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T22:29:30.723,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T22:29:30.794,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T22:29:30.794,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T22:49:30.805,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T22:49:30.805,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T22:49:30.877,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T22:49:30.877,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T22:50:03.325,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T23:09:30.809,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T23:09:30.880,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T23:09:30.880,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T23:29:30.891,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-03-05T23:29:30.891,GT,LEVEL_3,ALARMED,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,2
+2031-03-05T23:29:30.962,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-03-05T23:29:30.962,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-03-05T23:30:03.131,GT,LEVEL_3,NORMAL,GT_GEN_H2_PURITY_ANALYZER_DIFF_HIGH,H2 purity readings between analyzers differ too much,1
+2031-03-05T23:37:00.012,GT,LEVEL_3,ALARMED,GT_EMERG_SEAL_OIL_PUMP_TEST_DUE_7_DAYS,Emergency seal oil pump test is due within a week,2
+2031-03-05T23:37:00.012,GT,LEVEL_3,ALARMED,GT_EMERG_LUBE_PUMP_TEST_DUE_7_DAYS,Emergency lube oil pump test is due within a week,2
+2031-03-05T23:49:30.893,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-03-05T23:49:30.965,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-03-05T23:49:30.965,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-03-05T23:51:30.933,GT,ALERT,NORMAL,GT_GEN_H2_PURITY_TURBINE_END_LOW,Hydrogen purity measured at the turbine end is low,1
+2031-03-05T23:51:31.046,GT,SOE,NORMAL,GT_GEN_INCREASED_SCAVENGING_TE_SOLENOID,Solenoid valve for increased gas scavenging at turbine end,1
+2031-03-05T23:51:31.046,GT,SOE,NORMAL,GT_GEN_INCREASED_SCAVENGING_CE_SOLENOID,Solenoid valve for increased gas scavenging at collector end,1

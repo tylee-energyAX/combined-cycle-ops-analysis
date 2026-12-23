@@ -1,0 +1,895 @@
+﻿Device Time ( Local Time ),Device Name,Alarm Class,Alarm State,Variable Name,Description,Severity
+2031-02-25T00:08:56.140,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T00:08:56.211,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T00:08:56.211,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T00:28:56.143,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T00:28:56.214,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T00:28:56.214,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T00:28:56.220,GT,SOE,NORMAL,GT_SYNC_OFF,Generator synchronizing function is switched off,1
+2031-02-25T00:28:56.221,GT,SOE,ALARMED,GT_SYNC_OFF,Generator synchronizing function is switched off,2
+2031-02-25T00:36:01.264,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_1_CASING_TC_FAIL_LATCH,Latched: zone 1 upper or lower casing thermocouple failed,1
+2031-02-25T00:36:01.264,GT,DIAG,NORMAL,GT_HEATING_BLANKET_ZONE_1_CASING_TC_FAIL_ALARM,Heating blanket zone 1 upper and lower casing thermocouples failed,1
+2031-02-25T00:36:01.264,GT,ALERT,NORMAL,GT_HEATING_BLANKET_ZONE_1_BOTTOM_TEMP_FAILED,Heating blanket zone 1 lower casing temperature signal failed,1
+2031-02-25T00:36:01.264,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_1_BOTTOM_TEMP_FAILED,Heating blanket zone 1 lower casing temperature signal failed,1
+2031-02-25T00:36:01.264,GT,ALERT,NORMAL,GT_HEATING_BLANKET_ZONE_1_BOTTOM_TEMP_DEV_HIGH,Gas turbine: heating blanket zone 1 bottom temperature deviation high,1
+2031-02-25T00:48:56.226,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T00:48:56.297,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T00:48:56.297,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T01:08:56.229,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T01:08:56.300,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T01:08:56.300,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T01:18:05.454,GT,DIAG,ALARMED,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_SENSOR_FAIL,Generator bearing 1 metal temp transmitter B sensing element failed,2
+2031-02-25T01:18:06.447,GT,DIAG,ALARMED,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_MAINT_REQUIRED,Generator bearing 1 metal temp transmitter B needs maintenance now,2
+2031-02-25T01:18:06.566,GT,DIAG,ALARMED,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_INPUT_FAIL,Generator bearing 1 metal temp transmitter B input reports failure,2
+2031-02-25T01:18:11.189,GT,EVENT,ALARMED,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_DISABLED,Generator bearing 1 metal temp transmitter B taken out of service,2
+2031-02-25T01:19:49.439,GT,DIAG,NORMAL,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_SENSOR_FAIL,Generator bearing 1 metal temp transmitter B sensing element failed,1
+2031-02-25T01:19:50.433,GT,DIAG,NORMAL,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_MAINT_REQUIRED,Generator bearing 1 metal temp transmitter B needs maintenance now,1
+2031-02-25T01:19:54.087,GT,DIAG,NORMAL,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_INPUT_FAIL,Generator bearing 1 metal temp transmitter B input reports failure,1
+2031-02-25T01:19:58.710,GT,EVENT,NORMAL,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_DISABLED,Generator bearing 1 metal temp transmitter B taken out of service,1
+2031-02-25T01:19:59.950,GT,SOE,ALARMED,GT_REMOTE_TEMP_CONTROL_IND,Indication to remote panel that turbine is on temperature control,2
+2031-02-25T01:26:13.831,GT,SOE,NORMAL,GT_REMOTE_TEMP_CONTROL_IND,Indication to remote panel that turbine is on temperature control,1
+2031-02-25T01:28:56.310,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T01:28:56.382,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T01:28:56.382,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T01:48:56.314,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T01:48:56.385,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T01:48:56.385,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T02:08:56.397,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T02:08:56.468,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T02:08:56.468,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T02:28:56.399,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T02:28:56.471,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T02:28:56.471,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T02:48:56.481,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T02:48:56.554,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T02:48:56.554,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T03:08:56.485,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T03:08:56.555,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T03:08:56.555,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T03:14:47.006,GT,ALERT,ALARMED,GT_GAS_FILTER_A_DRAIN_VLV_FAULT,Gas filter A lower drain valve has a device fault,2
+2031-02-25T03:14:47.046,GT,DIAG,ALARMED,GT_GAS_FILTER_A_DRAIN_VLV_DISCREPANCY,Gas filter A lower drain valve position disagrees with command,2
+2031-02-25T03:27:42.528,GT,DIAG,NORMAL,GT_GAS_FILTER_A_DRAIN_VLV_DISCREPANCY,Gas filter A lower drain valve position disagrees with command,1
+2031-02-25T03:27:42.528,GT,ALERT,NORMAL,GT_GAS_FILTER_A_DRAIN_VLV_FAULT,Gas filter A lower drain valve has a device fault,1
+2031-02-25T03:28:56.567,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T03:28:56.639,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T03:28:56.639,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T03:48:56.570,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T03:48:56.641,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T03:48:56.641,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T04:08:56.653,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T04:08:56.725,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T04:08:56.725,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T04:28:56.655,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T04:28:56.727,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T04:28:56.727,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T04:48:56.738,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T04:48:56.809,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T04:48:56.809,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T05:08:56.740,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T05:08:56.813,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T05:08:56.813,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T05:28:56.824,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T05:28:56.896,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T05:28:56.896,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T05:48:56.826,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T05:48:56.898,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T05:48:56.898,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T06:08:56.909,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T06:08:56.981,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T06:08:56.981,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T06:23:23.351,GT,ALERT,ALARMED,GT_INLET_BLEED_HEAT_FLOW_MODEL_INVALID,Inlet bleed heat flow calculation is not valid,2
+2031-02-25T06:23:30.991,GT,ALERT,NORMAL,GT_INLET_BLEED_HEAT_FLOW_MODEL_INVALID,Inlet bleed heat flow calculation is not valid,1
+2031-02-25T06:28:56.912,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T06:28:56.983,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T06:28:56.983,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T06:48:56.994,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T06:48:57.066,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T06:48:57.066,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T06:57:33.876,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:57:34.156,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T06:57:34.956,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:57:35.236,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T06:57:41.956,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:57:42.236,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T06:57:42.996,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:57:43.276,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T06:57:51.996,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:57:52.276,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T06:57:52.996,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:57:53.276,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T06:58:02.036,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:58:02.316,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T06:58:03.076,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:58:03.356,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T06:58:09.116,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:58:09.396,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T06:58:10.156,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:58:10.436,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T06:58:13.116,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:58:13.396,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T06:58:22.156,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:58:22.436,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T06:58:26.156,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:58:26.436,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T06:58:39.236,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T06:58:39.516,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T07:08:56.997,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T07:08:57.069,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T07:08:57.069,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T07:28:57.080,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T07:28:57.152,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T07:28:57.152,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T07:48:57.082,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T07:48:57.153,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T07:48:57.153,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T08:08:57.166,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T08:08:57.237,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T08:08:57.237,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T08:21:51.567,GT,ALERT,ALARMED,GT_INLET_BLEED_HEAT_FLOW_MODEL_INVALID,Inlet bleed heat flow calculation is not valid,2
+2031-02-25T08:21:59.567,GT,ALERT,NORMAL,GT_INLET_BLEED_HEAT_FLOW_MODEL_INVALID,Inlet bleed heat flow calculation is not valid,1
+2031-02-25T08:25:29.968,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T08:25:30.248,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T08:25:30.968,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T08:25:31.248,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T08:25:36.008,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T08:25:36.288,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T08:25:37.048,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T08:25:37.328,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T08:25:42.048,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T08:25:42.328,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T08:25:47.088,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T08:25:47.368,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T08:25:51.088,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T08:25:51.368,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T08:28:57.169,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T08:28:57.240,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T08:28:57.240,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T08:40:21.529,GT,DIAG,ALARMED,GT_EXH_PRESS_DROP_DEV_HIGH,Exhaust pressure drop transmitters disagree too much,2
+2031-02-25T08:40:24.690,GT,DIAG,NORMAL,GT_EXH_PRESS_DROP_DEV_HIGH,Exhaust pressure drop transmitters disagree too much,1
+2031-02-25T08:48:57.251,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T08:48:57.322,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T08:48:57.322,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T09:08:57.253,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T09:08:57.325,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T09:08:57.325,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T09:28:57.337,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T09:28:57.408,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T09:28:57.408,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T09:48:57.339,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T09:48:57.410,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T09:48:57.410,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T09:55:00.139,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T09:55:00.419,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T09:55:01.139,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T09:55:01.419,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T09:55:07.459,GT,DIAG,ALARMED,GT_HEATING_BLANKET_ZONE_1_CASING_TC_FAIL_ALARM,Heating blanket zone 1 upper and lower casing thermocouples failed,2
+2031-02-25T09:55:07.459,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_1_CASING_TC_FAIL_LATCH,Latched: zone 1 upper or lower casing thermocouple failed,2
+2031-02-25T09:55:07.459,GT,ALERT,ALARMED,GT_HEATING_BLANKET_ZONE_1_BOTTOM_TEMP_DEV_HIGH,Gas turbine: heating blanket zone 1 bottom temperature deviation high,2
+2031-02-25T09:55:07.459,GT,ALERT,ALARMED,GT_HEATING_BLANKET_ZONE_1_BOTTOM_TEMP_FAILED,Heating blanket zone 1 lower casing temperature signal failed,2
+2031-02-25T09:55:07.459,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_1_BOTTOM_TEMP_FAILED,Heating blanket zone 1 lower casing temperature signal failed,2
+2031-02-25T10:08:57.421,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T10:08:57.493,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T10:08:57.493,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T10:28:57.425,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T10:28:57.496,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T10:28:57.496,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T10:48:57.507,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T10:48:57.579,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T10:48:57.579,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T11:08:57.510,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T11:08:57.581,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T11:08:57.581,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T11:28:57.592,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T11:28:57.665,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T11:28:57.665,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T11:36:05.353,GT,ALERT,ALARMED,GT_INLET_BLEED_HEAT_FLOW_MODEL_INVALID,Inlet bleed heat flow calculation is not valid,2
+2031-02-25T11:36:13.193,GT,ALERT,NORMAL,GT_INLET_BLEED_HEAT_FLOW_MODEL_INVALID,Inlet bleed heat flow calculation is not valid,1
+2031-02-25T11:36:58.273,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T11:36:58.553,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T11:36:59.313,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,2
+2031-02-25T11:36:59.593,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_LOWER_PB,Operator button to lower the voltage regulator setpoint,1
+2031-02-25T11:48:57.595,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T11:48:57.667,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T11:48:57.667,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T12:08:57.678,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T12:08:57.750,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T12:08:57.750,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T12:28:57.681,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T12:28:57.752,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T12:28:57.752,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T12:48:57.763,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T12:48:57.835,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T12:48:57.835,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T13:08:57.766,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T13:08:57.838,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T13:08:57.838,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T13:28:57.849,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T13:28:57.920,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T13:28:57.920,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T13:33:54.010,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_1_BOTTOM_TEMP_FAILED,Heating blanket zone 1 lower casing temperature signal failed,1
+2031-02-25T13:33:54.010,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_1_CASING_TC_FAIL_LATCH,Latched: zone 1 upper or lower casing thermocouple failed,1
+2031-02-25T13:33:54.010,GT,DIAG,NORMAL,GT_HEATING_BLANKET_ZONE_1_CASING_TC_FAIL_ALARM,Heating blanket zone 1 upper and lower casing thermocouples failed,1
+2031-02-25T13:33:54.010,GT,ALERT,NORMAL,GT_HEATING_BLANKET_ZONE_1_BOTTOM_TEMP_DEV_HIGH,Gas turbine: heating blanket zone 1 bottom temperature deviation high,1
+2031-02-25T13:33:54.010,GT,ALERT,NORMAL,GT_HEATING_BLANKET_ZONE_1_BOTTOM_TEMP_FAILED,Heating blanket zone 1 lower casing temperature signal failed,1
+2031-02-25T13:48:57.851,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T13:48:57.923,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T13:48:57.923,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T14:08:57.934,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T14:08:58.006,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T14:08:58.006,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T14:28:57.937,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T14:28:58.008,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T14:28:58.008,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T14:48:58.020,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T14:48:58.091,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T14:48:58.091,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T15:08:58.022,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T15:08:58.094,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T15:08:58.094,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T15:12:33.463,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_RAISE_PB,Operator button to raise the voltage regulator setpoint,2
+2031-02-25T15:12:33.743,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_RAISE_PB,Operator button to raise the voltage regulator setpoint,1
+2031-02-25T15:12:39.543,GT,EVENT,ALARMED,GT_VOLTAGE_REGULATOR_RAISE_PB,Operator button to raise the voltage regulator setpoint,2
+2031-02-25T15:12:39.823,GT,EVENT,NORMAL,GT_VOLTAGE_REGULATOR_RAISE_PB,Operator button to raise the voltage regulator setpoint,1
+2031-02-25T15:28:58.105,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T15:28:58.178,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T15:28:58.178,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T15:48:58.108,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T15:48:58.179,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T15:48:58.179,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T16:08:58.191,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T16:08:58.262,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T16:08:58.262,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T16:18:43.992,GT,DIAG,ALARMED,GT_EXH_PRESS_DROP_DEV_HIGH,Exhaust pressure drop transmitters disagree too much,2
+2031-02-25T16:18:50.031,GT,DIAG,NORMAL,GT_EXH_PRESS_DROP_DEV_HIGH,Exhaust pressure drop transmitters disagree too much,1
+2031-02-25T16:28:58.193,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T16:28:58.265,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T16:28:58.265,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T16:48:58.276,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T16:48:58.348,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T16:48:58.348,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T17:08:58.279,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T17:08:58.350,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T17:08:58.350,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T17:28:58.362,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T17:28:58.433,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T17:28:58.433,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T17:48:58.364,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T17:48:58.436,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T17:48:58.436,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T18:08:58.447,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T18:08:58.519,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T18:08:58.519,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T18:28:58.450,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T18:28:58.521,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T18:28:58.521,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T18:41:39.852,GT,EVENT,ALARMED,GT_SHAFT_VOLTAGE_MON_ALARM_TEST_PB,Operator button to test shaft voltage monitor alarm,2
+2031-02-25T18:41:40.172,GT,DIAG,ALARMED,GT_SPEED_IO_MODULE_CTRL_C_DIAGNOSTIC,Turbine speed/protection I/O module on controller C diagnostic,2
+2031-02-25T18:41:40.852,GT,EVENT,NORMAL,GT_SHAFT_VOLTAGE_MON_ALARM_TEST_PB,Operator button to test shaft voltage monitor alarm,1
+2031-02-25T18:41:51.372,GT,EVENT,ALARMED,GT_SHAFT_VOLTAGE_MON_SENSOR_TEST_PB,Operator button to test shaft voltage monitor sensor,2
+2031-02-25T18:41:52.372,GT,EVENT,NORMAL,GT_SHAFT_VOLTAGE_MON_SENSOR_TEST_PB,Operator button to test shaft voltage monitor sensor,1
+2031-02-25T18:48:58.533,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T18:48:58.604,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T18:48:58.604,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T19:08:58.535,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T19:08:58.608,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T19:08:58.608,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T19:09:12.497,GT,DIAG,ALARMED,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_SENSOR_FAIL,Generator bearing 1 metal temp transmitter B sensing element failed,2
+2031-02-25T19:09:12.738,GT,DIAG,ALARMED,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_MAINT_REQUIRED,Generator bearing 1 metal temp transmitter B needs maintenance now,2
+2031-02-25T19:09:13.527,GT,DIAG,ALARMED,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_INPUT_FAIL,Generator bearing 1 metal temp transmitter B input reports failure,2
+2031-02-25T19:09:17.575,GT,EVENT,ALARMED,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_DISABLED,Generator bearing 1 metal temp transmitter B taken out of service,2
+2031-02-25T19:25:39.577,GT,EVENT,ALARMED,GT_FREQUENCY_LIMITED_MODE,Unit is in frequency limited operating mode,2
+2031-02-25T19:25:40.577,GT,EVENT,NORMAL,GT_FREQUENCY_LIMITED_MODE,Unit is in frequency limited operating mode,1
+2031-02-25T19:28:58.618,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T19:28:58.690,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T19:28:58.690,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T19:31:31.744,GT,SOE,ALARMED,GT_REMOTE_MIN_EMISSION_LOAD_SELECTED,Remote selection of minimum emissions-compliant load,2
+2031-02-25T19:31:31.850,GT,SOE,NORMAL,GT_REMOTE_EXT_LOAD_SELECTED_IND,Indication to remote panel that external load control is selected,1
+2031-02-25T19:32:16.050,GT,SOE,ALARMED,GT_AT_MIN_EMISSION_LOAD,Gas turbine is at its minimum emissions-compliant turndown load,2
+2031-02-25T19:32:23.744,GT,SOE,NORMAL,GT_REMOTE_MIN_EMISSION_LOAD_SELECTED,Remote selection of minimum emissions-compliant load,1
+2031-02-25T19:34:27.751,GT,SOE,ALARMED,GT_REMOTE_STOP_SELECTED,Hardwired remote panel selects gas turbine stop,2
+2031-02-25T19:34:27.779,GT,EVENT,ALARMED,GT_NORMAL_SHUTDOWN,Normal shutdown is in progress,2
+2031-02-25T19:34:27.819,GT,EVENT,NORMAL,GT_GAS_LEAK_TESTS_ALL_COMPLETE,All stages of fuel gas leak testing are complete,1
+2031-02-25T19:34:27.819,GT,EVENT,NORMAL,GT_COMPLETE_SEQUENCE,Turbine start sequence is complete,1
+2031-02-25T19:34:27.851,GT,SOE,ALARMED,GT_REMOTE_NORMAL_SHUTDOWN_IND,Indication to remote panel of a normal shutdown,2
+2031-02-25T19:34:27.891,GT,SOE,NORMAL,GT_REMOTE_SEQUENCE_COMPLETE_IND,Indication to remote panel that start sequence is complete,1
+2031-02-25T19:34:27.899,GT,SOE,ALARMED,GT_REMOTE_SEQUENCE_IN_PROGRESS_IND,Indication to remote panel that a sequence is in progress,2
+2031-02-25T19:34:37.251,GT,SOE,ALARMED,GT_OUT_OF_EMISSION_COMPLIANCE,Unit is operating outside emissions compliance mode,2
+2031-02-25T19:34:39.691,GT,SOE,NORMAL,GT_AT_MIN_EMISSION_LOAD,Gas turbine is at its minimum emissions-compliant turndown load,1
+2031-02-25T19:36:11.379,GT,ALERT,ALARMED,GT_GEN_AIR_SIDE_GAS_PURGE_VALVE_DEVIATION_HIGH,Air side gas purge valve manifold position deviates from demand,2
+2031-02-25T19:36:11.579,GT,ALERT,NORMAL,GT_GEN_AIR_SIDE_GAS_PURGE_VALVE_DEVIATION_HIGH,Air side gas purge valve manifold position deviates from demand,1
+2031-02-25T19:37:01.531,GT,SOE,ALARMED,GT_IGV_AT_MIN_POSITION,Compressor inlet guide vanes are at minimum position,2
+2031-02-25T19:37:01.771,GT,SOE,NORMAL,GT_IGV_AT_MIN_POSITION,Compressor inlet guide vanes are at minimum position,1
+2031-02-25T19:37:01.811,GT,SOE,ALARMED,GT_IGV_AT_MIN_POSITION,Compressor inlet guide vanes are at minimum position,2
+2031-02-25T19:37:04.020,GT,ALERT,ALARMED,GT_GAS_FUEL_TEMP_CIRCUIT_1_DEV_HIGH,Gas turbine: gas fuel temperature circuit 1 deviation high,2
+2031-02-25T19:37:41.410,GT,SOE,ALARMED,GT_GEN_BREAKER_FAILURE_INITIATE_1,Gas turbine: generator breaker failure initiate 1,2
+2031-02-25T19:37:41.410,GT,SOE,ALARMED,GT_GEN_BREAKER_FAILURE_INITIATE_2,Gas turbine: generator breaker failure initiate 2,2
+2031-02-25T19:37:41.450,GT,SOE,NORMAL,GT_GEN_BREAKER_FAILURE_INITIATE_2,Gas turbine: generator breaker failure initiate 2,1
+2031-02-25T19:37:41.450,GT,SOE,NORMAL,GT_GEN_BREAKER_FAILURE_INITIATE_1,Gas turbine: generator breaker failure initiate 1,1
+2031-02-25T19:37:41.450,GT,SOE,ALARMED,GT_GEN_BREAKER_TRIP_CMD_2,Gas turbine: generator breaker trip command 2,2
+2031-02-25T19:37:41.450,GT,SOE,ALARMED,GT_GEN_BREAKER_TRIP_CMD_1,Gas turbine: generator breaker trip command 1,2
+2031-02-25T19:37:41.490,GT,SOE,NORMAL,GT_GEN_BREAKER_TRIP_CMD_2,Gas turbine: generator breaker trip command 2,1
+2031-02-25T19:37:41.490,GT,SOE,NORMAL,GT_GEN_BREAKER_TRIP_CMD_1,Gas turbine: generator breaker trip command 1,1
+2031-02-25T19:37:41.512,GT,SOE,NORMAL,GT_GEN_BREAKER_CLOSED_AUX,Auxiliary contact shows the generator breaker is closed,1
+2031-02-25T19:37:41.521,EXC1,SOE,NORMAL,EXC1_GEN_BREAKER_AUX_CONTACT,Auxiliary contact state of the generator breaker,1
+2031-02-25T19:37:41.522,EXC1,EVENT,NORMAL,EXC1_GEN_BREAKER_CLOSED_ONLINE,Generator breaker is closed and the unit is online,1
+2031-02-25T19:37:41.539,GT,EVENT,ALARMED,GT_GEN_BREAKER_OPENED_ALARM,Generator breaker has opened,2
+2031-02-25T19:37:41.539,GT,EVENT,NORMAL,GT_GEN_BREAKER_STATUS,Generator breaker open/closed status,1
+2031-02-25T19:37:41.619,GT,SOE,NORMAL,GT_REMOTE_GEN_BREAKER_STATUS_IND,Generator breaker status sent to the hardwired remote panel,1
+2031-02-25T19:37:41.690,GT,SOE,NORMAL,GT_PRIMARY_FREQ_REGULATION_ENABLED,Primary frequency regulation is enabled,1
+2031-02-25T19:37:43.539,GT,EVENT,NORMAL,GT_GEN_BREAKER_OPENED_ALARM,Generator breaker has opened,1
+2031-02-25T19:37:47.539,GT,ALERT,ALARMED,GT_GAS_CTRL_VLV_A_DP_DEV_HIGH,Gas turbine: gas control valve A differential pressure deviation high,2
+2031-02-25T19:37:52.579,GT,EVENT,NORMAL,GT_SPEED_FIELD_FLASHING,Shaft speed has reached the field flashing level,1
+2031-02-25T19:37:52.861,EXC1,EVENT,NORMAL,EXC1_RUNNING_STATE_REACHED,Exciter has reached its running state,1
+2031-02-25T19:37:53.139,GT,EVENT,NORMAL,GT_EXCITER_RUNNING,Exciter reports running status,1
+2031-02-25T19:37:53.779,GT,LEVEL_3,ALARMED,GT_FUEL_GAS_CAVITY_A_PRESS_HIGH,Fuel gas cavity A pressure is high,2
+2031-02-25T19:37:54.499,GT,EVENT,ALARMED,GT_PERF_HTR_IP_WATER_OUTLET_FLOW_CTRL_OVERRIDE,Perf heater IP water outlet flow controller is overridden,2
+2031-02-25T19:37:54.499,GT,EVENT,NORMAL,GT_SPEED_HP_OPERATING,Shaft speed has reached operating speed,1
+2031-02-25T19:37:54.499,GT,LEVEL_3,ALARMED,GT_PERF_HTR_IP_WATER_OUTLET_FLOW_CTRL_MAN_REJECT,Perf heater IP water outlet flow controller rejected to manual,2
+2031-02-25T19:37:54.499,GT,EVENT,NORMAL,GT_PERF_HTR_IP_WATER_OUTLET_FLOW_CTRL_AUTO,Perf heater IP water outlet flow controller is in auto,1
+2031-02-25T19:37:54.610,GT,SOE,NORMAL,GT_PERF_HEATER_ON,Fuel gas performance heater is switched on,1
+2031-02-25T19:37:54.699,GT,ALERT,NORMAL,GT_GAS_CTRL_VLV_A_DP_DEV_HIGH,Gas turbine: gas control valve A differential pressure deviation high,1
+2031-02-25T19:37:56.499,GT,LEVEL_3,NORMAL,GT_PERF_HTR_IP_WATER_OUTLET_FLOW_CTRL_MAN_REJECT,Perf heater IP water outlet flow controller rejected to manual,1
+2031-02-25T19:37:57.970,EXC1,SOE,NORMAL,EXC1_FIELD_BREAKER_AUX_CONTACT,Auxiliary contact state of the exciter field breaker,1
+2031-02-25T19:37:57.971,EXC1,EVENT,ALARMED,EXC1_STOP_STATE_REACHED,Exciter has reached its stopped state,2
+2031-02-25T19:37:57.971,EXC1,EVENT,NORMAL,EXC1_FIELD_BREAKER_CLOSED,Exciter DC field breaker is closed,1
+2031-02-25T19:37:58.259,GT,EVENT,ALARMED,GT_EXCITER_STOPPED,Gas turbine: exciter stopped,2
+2031-02-25T19:38:00.179,GT,EVENT,NORMAL,GT_INLET_BLEED_HEAT_ENABLED,Inlet bleed heat is enabled,1
+2031-02-25T19:38:03.659,GT,ALERT,NORMAL,GT_GAS_FUEL_TEMP_CIRCUIT_1_DEV_HIGH,Gas turbine: gas fuel temperature circuit 1 deviation high,1
+2031-02-25T19:38:05.219,GT,EVENT,NORMAL,GT_STATIC_START_SEQUENCE_COMPLETE,Static start sequence has completed,1
+2031-02-25T19:38:05.219,GT,EVENT,NORMAL,GT_SPEED_LEVEL_SIGNAL,Gas turbine: speed level signal,1
+2031-02-25T19:38:05.741,EXC1,EVENT,ALARMED,EXC1_MANUAL_MODE_ACTIVE,Exciter is regulating in manual mode,2
+2031-02-25T19:38:05.741,EXC1,EVENT,NORMAL,EXC1_AUTO_MODE_ACTIVE,Exciter is regulating in automatic mode,1
+2031-02-25T19:38:05.939,GT,EVENT,ALARMED,GT_STATIC_START_MODE_ACTIVE,Unit is being started by the static starter,2
+2031-02-25T19:38:09.099,GT,LEVEL_3,ALARMED,GT_FUEL_GAS_CAVITY_B_PRESS_HIGH,Fuel gas cavity B pressure is high,2
+2031-02-25T19:38:09.758,GT,DIAG,NORMAL,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_SENSOR_FAIL,Generator bearing 1 metal temp transmitter B sensing element failed,1
+2031-02-25T19:38:10.504,GT,DIAG,NORMAL,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_MAINT_REQUIRED,Generator bearing 1 metal temp transmitter B needs maintenance now,1
+2031-02-25T19:38:14.346,GT,DIAG,NORMAL,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_INPUT_FAIL,Generator bearing 1 metal temp transmitter B input reports failure,1
+2031-02-25T19:38:18.379,GT,EVENT,NORMAL,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_DISABLED,Generator bearing 1 metal temp transmitter B taken out of service,1
+2031-02-25T19:38:22.259,GT,LEVEL_3,NORMAL,GT_FUEL_GAS_CAVITY_A_PRESS_HIGH,Fuel gas cavity A pressure is high,1
+2031-02-25T19:38:23.006,GT,DIAG,ALARMED,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_SENSOR_FAIL,Generator bearing 1 metal temp transmitter B sensing element failed,2
+2031-02-25T19:38:23.497,GT,DIAG,ALARMED,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_MAINT_REQUIRED,Generator bearing 1 metal temp transmitter B needs maintenance now,2
+2031-02-25T19:38:24.586,GT,DIAG,ALARMED,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_INPUT_FAIL,Generator bearing 1 metal temp transmitter B input reports failure,2
+2031-02-25T19:38:28.619,GT,EVENT,ALARMED,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_DISABLED,Generator bearing 1 metal temp transmitter B taken out of service,2
+2031-02-25T19:38:59.980,GT,LEVEL_3,NORMAL,GT_FUEL_GAS_CAVITY_B_PRESS_HIGH,Fuel gas cavity B pressure is high,1
+2031-02-25T19:39:01.780,GT,EVENT,NORMAL,GT_FUEL_GAS_MASTER_RUN_CMD,Fuel gas system run command,1
+2031-02-25T19:39:01.780,GT,EVENT,NORMAL,GT_PERF_HEATER_LEAK_TEST_RESET,Reset of the fuel gas heater leak test result,1
+2031-02-25T19:39:01.780,GT,EVENT,NORMAL,GT_MASTER_PROTECTIVE,Master protective signal (unit allowed to run),1
+2031-02-25T19:39:01.859,GT,SOE,NORMAL,GT_FUEL_GAS_VENT_VLV_B_CLOSE_CMD,Gas turbine: fuel gas vent valve B close command,1
+2031-02-25T19:39:01.860,GT,EVENT,NORMAL,GT_FUEL_GAS_PURGE_PERMISSIVE,Fuel gas system unit purge is permitted,1
+2031-02-25T19:39:01.899,GT,SOE,NORMAL,GT_FUEL_GAS_AUX_STOP_VALVE_OPEN_CMD,Gas turbine: fuel gas aux stop valve open command,1
+2031-02-25T19:39:02.080,GT,SOE,NORMAL,GT_FUEL_GAS_AUX_SSOV_OPEN_LS,Switch shows the auxiliary safety shutoff valve is open,1
+2031-02-25T19:39:02.180,GT,EVENT,NORMAL,GT_FLAME_DETECTED,Combustion flame is detected,1
+2031-02-25T19:39:02.180,GT,EVENT,NORMAL,GT_FLAME_DETECTOR_D,Gas turbine: flame detector D,1
+2031-02-25T19:39:02.180,GT,EVENT,NORMAL,GT_FLAME_DETECTOR_A,Gas turbine: flame detector A,1
+2031-02-25T19:39:02.180,GT,EVENT,NORMAL,GT_FLAME_DETECTOR_C,Gas turbine: flame detector C,1
+2031-02-25T19:39:02.220,GT,EVENT,NORMAL,GT_FLAME_DETECTOR_B,Gas turbine: flame detector B,1
+2031-02-25T19:39:02.260,GT,EVENT,NORMAL,GT_STATIC_START_MODE_ACTIVE,Unit is being started by the static starter,1
+2031-02-25T19:39:02.387,GT,SOE,ALARMED,GT_FUEL_GAS_AUX_SSOV_CLOSED_LS,Switch shows the auxiliary safety shutoff valve is closed,2
+2031-02-25T19:39:02.784,GT,SOE,NORMAL,GT_FUEL_GAS_VENT_VLV_B_CLOSED_LS,Gas turbine: fuel gas vent valve B closed limit switch,1
+2031-02-25T19:39:03.057,GT,SOE,ALARMED,GT_FUEL_GAS_VENT_VLV_B_OPEN_LS,Gas turbine: fuel gas vent valve B open limit switch,2
+2031-02-25T19:39:03.180,GT,EVENT,NORMAL,GT_SPEED_MIN_FIRING_AFTER_PURGE_COASTDOWN,Speed suitable for firing after coasting down from purge,1
+2031-02-25T19:39:03.180,GT,EVENT,NORMAL,GT_WARMUP_TIMER,Turbine warm-up timer,1
+2031-02-25T19:39:03.180,GT,EVENT,NORMAL,GT_PURGE_VENT_TIMER,Turbine purge/vent timer,1
+2031-02-25T19:39:03.226,GT,SOE,NORMAL,GT_IGNITION_PERMISSIVE_RELAY_FEEDBACK,"Relay feedback for ignition permissive output, high when closed",1
+2031-02-25T19:39:03.226,GT,SOE,NORMAL,GT_IGNITION_PERMISSIVE_SAFETY_CMD,Safety controller output permitting the ignition system to fire,1
+2031-02-25T19:39:03.260,GT,SOE,NORMAL,GT_FLAME_ON,Flame is established in the gas turbine combustors,1
+2031-02-25T19:39:03.331,GT,SOE,NORMAL,GT_PURGE_COMPLETE,Turbine purge timer has finished,1
+2031-02-25T19:39:03.402,GT,SOE,NORMAL,GT_FUEL_GAS_SSOV_OPEN_LS,Switch shows the fuel gas safety shutoff valve is open,1
+2031-02-25T19:39:04.001,GT,DIAG,NORMAL,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_SENSOR_FAIL,Generator bearing 1 metal temp transmitter B sensing element failed,1
+2031-02-25T19:39:04.492,GT,DIAG,NORMAL,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_MAINT_REQUIRED,Generator bearing 1 metal temp transmitter B needs maintenance now,1
+2031-02-25T19:39:05.504,GT,SOE,ALARMED,GT_FUEL_GAS_SSOV_CLOSED_LS,Switch shows the fuel gas safety shutoff valve is closed,2
+2031-02-25T19:39:05.547,GT,DIAG,NORMAL,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_INPUT_FAIL,Generator bearing 1 metal temp transmitter B input reports failure,1
+2031-02-25T19:39:09.460,GT,ALERT,ALARMED,GT_GAS_CTRL_VLV_D_DP_DEV_HIGH,Gas turbine: gas control valve D differential pressure deviation high,2
+2031-02-25T19:39:09.460,GT,ALERT,ALARMED,GT_GAS_CTRL_VLV_B_DP_DEV_HIGH,Gas turbine: gas control valve B differential pressure deviation high,2
+2031-02-25T19:39:09.580,GT,EVENT,NORMAL,GT_GEN_BRG_1_METAL_TEMP_XMTR_B_DISABLED,Generator bearing 1 metal temp transmitter B taken out of service,1
+2031-02-25T19:39:10.220,GT,ALERT,NORMAL,GT_GAS_CTRL_VLV_D_DP_DEV_HIGH,Gas turbine: gas control valve D differential pressure deviation high,1
+2031-02-25T19:39:10.220,GT,ALERT,NORMAL,GT_GAS_CTRL_VLV_B_DP_DEV_HIGH,Gas turbine: gas control valve B differential pressure deviation high,1
+2031-02-25T19:39:10.524,GT,SOE,NORMAL,GT_REMOTE_STOP_SELECTED,Hardwired remote panel selects gas turbine stop,1
+2031-02-25T19:39:17.660,GT,EVENT,NORMAL,GT_SPEED_HP_ACCELERATING,Shaft speed has reached the accelerating speed level,1
+2031-02-25T19:39:21.940,GT,ALERT,ALARMED,GT_PERF_HTR_IP_INLET_CAVITY_PRESS_HIGH,Fuel performance heater IP inlet cavity pressure is high,2
+2031-02-25T19:39:21.940,GT,ALERT,ALARMED,GT_PERF_HEATER_IP_OUTLET_CAVITY_PRESS_HIGH,Pressure in the fuel gas heater IP outlet cavity is high,2
+2031-02-25T19:39:41.211,GT,SOE,ALARMED,GT_TURNING_GEAR_LIFT_OIL_PRESS_INTERLOCK,Turning gear interlock based on lift oil pressure,2
+2031-02-25T19:39:41.339,GT,DIAG,NORMAL,GT_TURNING_GEAR_MOTOR_A_STARTER_GROUP_FAULT,Turning gear motor A starter reports a grouped fault,1
+2031-02-25T19:39:41.379,GT,ALERT,NORMAL,GT_TURNING_GEAR_MOTOR_A_FAULT,Turning gear motor A has a fault,1
+2031-02-25T19:39:41.379,GT,DIAG,NORMAL,GT_TURNING_GEAR_MOTOR_A_NOT_AVAILABLE,Turning gear motor A is not available,1
+2031-02-25T19:39:46.499,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-25T19:39:46.499,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-25T19:39:46.499,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-25T19:39:46.499,GT,EVENT,ALARMED,GT_HEATING_BLANKET_MASTER_ENABLE,Heating blanket system is enabled,2
+2031-02-25T19:39:46.499,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_1_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 1 A controller override command,1
+2031-02-25T19:39:46.571,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-25T19:39:46.571,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-25T19:39:46.571,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_1_A_ON_CMD,Gas turbine: heating blanket zone 1 A on command,2
+2031-02-25T19:39:46.571,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-25T19:42:39.860,GT,EVENT,NORMAL,GT_SPEED_MINIMUM,Shaft speed is above the minimum speed level,1
+2031-02-25T19:42:39.900,GT,EVENT,ALARMED,GT_START_ABORTED_FUEL_SHUTOFF,Start aborted by shutdown; fuel cut off immediately,2
+2031-02-25T19:42:39.940,GT,EVENT,NORMAL,GT_NORMAL_SHUTDOWN,Normal shutdown is in progress,1
+2031-02-25T19:42:39.980,GT,EVENT,NORMAL,GT_START_ABORTED_FUEL_SHUTOFF,Start aborted by shutdown; fuel cut off immediately,1
+2031-02-25T19:42:40.011,GT,SOE,NORMAL,GT_REMOTE_NORMAL_SHUTDOWN_IND,Indication to remote panel of a normal shutdown,1
+2031-02-25T19:43:00.460,GT,SOE,ALARMED,GT_REMOTE_READY_TO_START_IND,Indication to remote panel that turbine is ready to start,2
+2031-02-25T19:43:00.660,GT,EVENT,ALARMED,GT_STATIC_START_MODE_ACTIVE,Unit is being started by the static starter,2
+2031-02-25T19:45:23.780,GT,EVENT,NORMAL,GT_SPEED_CRANKING,Shaft speed has reached cranking speed,1
+2031-02-25T19:46:47.181,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_1_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 1 A controller override command,2
+2031-02-25T19:46:47.252,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_1_A_ON_CMD,Gas turbine: heating blanket zone 1 A on command,1
+2031-02-25T19:48:36.226,GT,SOE,ALARMED,GT_IGNITION_PERMISSIVE_RELAY_FEEDBACK,"Relay feedback for ignition permissive output, high when closed",2
+2031-02-25T19:48:36.226,GT,SOE,ALARMED,GT_IGNITION_PERMISSIVE_SAFETY_CMD,Safety controller output permitting the ignition system to fire,2
+2031-02-25T19:48:58.621,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T19:48:58.692,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T19:48:58.692,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T19:52:26.813,GT,SOE,ALARMED,GT_GEN_BREAKER_GROUND_SWITCH_INTERLOCK,Interlock between generator breaker and its grounding switch,2
+2031-02-25T19:54:53.581,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-25T19:54:53.654,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-25T19:57:24.767,GT,SOE,NORMAL,GT_IP_FEEDWATER_PUMP_RUNNING,Intermediate pressure feedwater pump is in service,1
+2031-02-25T19:58:50.382,GT,EVENT,NORMAL,GT_SPEED_COOLDOWN_SLOW_ROLL_START,Speed level at which cooldown slow roll begins,1
+2031-02-25T19:58:50.422,GT,EVENT,NORMAL,GT_IGV_COMMAND_ENABLE,Inlet guide vane positioning command is enabled,1
+2031-02-25T19:58:50.422,GT,EVENT,NORMAL,GT_IGV_TRIP_SOLENOID_ENABLE,Inlet guide vane trip solenoid is enabled,1
+2031-02-25T19:58:50.422,GT,EVENT,NORMAL,GT_VSV_TRIP_SOLENOID_ENABLE,Variable stator vane trip solenoid is enabled,1
+2031-02-25T19:58:50.422,GT,EVENT,NORMAL,GT_VSV_COMMAND_ENABLE,Variable stator vane positioning command is enabled,1
+2031-02-25T20:03:28.143,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-25T20:03:28.214,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-25T20:08:58.703,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T20:08:58.775,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T20:08:58.775,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T20:09:39.984,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-25T20:09:40.055,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-25T20:25:59.185,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-25T20:25:59.258,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-25T20:28:58.706,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T20:28:58.778,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T20:28:58.778,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T20:32:48.786,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-25T20:32:48.859,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-25T20:39:01.788,GT,DIAG,ALARMED,GT_PERF_HEATER_LEAK_TEST_FAIL_HP,Fuel gas heater leak test failed on the HP side,2
+2031-02-25T20:39:02.788,GT,EVENT,ALARMED,GT_PERF_HEATER_LEAK_TEST_RESET,Reset of the fuel gas heater leak test result,2
+2031-02-25T20:39:02.828,GT,EVENT,NORMAL,GT_PERF_HEATER_LEAK_TEST_RESET,Reset of the fuel gas heater leak test result,1
+2031-02-25T20:48:58.789,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T20:48:58.860,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T20:48:58.860,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T20:49:04.149,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-25T20:49:04.221,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-25T20:56:00.150,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-25T20:56:00.221,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-25T21:08:58.792,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T21:08:58.863,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T21:08:58.863,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T21:12:45.592,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-25T21:12:45.664,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-25T21:19:40.953,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-25T21:19:41.025,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-25T21:28:58.875,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T21:28:58.946,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T21:28:58.946,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T21:31:46.594,GT,LEVEL_3,ALARMED,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,2
+2031-02-25T21:35:56.315,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-25T21:35:56.387,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-25T21:36:09.755,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_1_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 1 A controller override command,1
+2031-02-25T21:36:09.827,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_1_A_ON_CMD,Gas turbine: heating blanket zone 1 A on command,2
+2031-02-25T21:36:47.916,GT,LEVEL_3,NORMAL,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,1
+2031-02-25T21:36:53.516,GT,LEVEL_3,ALARMED,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,2
+2031-02-25T21:40:37.277,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-25T21:40:37.277,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-25T21:40:37.277,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-25T21:40:37.348,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-25T21:40:37.348,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-25T21:40:37.348,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-25T21:42:51.676,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-25T21:42:51.749,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-25T21:44:11.677,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_1_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 1 A controller override command,2
+2031-02-25T21:44:11.748,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_1_A_ON_CMD,Gas turbine: heating blanket zone 1 A on command,1
+2031-02-25T21:48:58.877,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T21:48:58.948,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T21:48:58.948,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T21:58:49.758,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-25T21:58:49.829,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-25T22:00:24.305,GT,LEVEL_3,NORMAL,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,1
+2031-02-25T22:00:35.065,GT,LEVEL_3,ALARMED,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,2
+2031-02-25T22:01:12.146,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-25T22:01:12.146,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-25T22:01:12.146,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-25T22:01:12.217,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-25T22:01:12.217,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-25T22:01:12.217,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-25T22:04:09.586,GT,LEVEL_3,NORMAL,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,1
+2031-02-25T22:04:14.586,GT,LEVEL_3,ALARMED,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,2
+2031-02-25T22:04:24.506,GT,LEVEL_3,NORMAL,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,1
+2031-02-25T22:04:29.506,GT,LEVEL_3,ALARMED,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,2
+2031-02-25T22:04:44.106,GT,LEVEL_3,NORMAL,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,1
+2031-02-25T22:04:54.346,GT,LEVEL_3,ALARMED,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,2
+2031-02-25T22:05:10.347,GT,LEVEL_3,NORMAL,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,1
+2031-02-25T22:05:18.747,GT,LEVEL_3,ALARMED,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,2
+2031-02-25T22:05:23.667,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-25T22:05:23.738,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-25T22:05:45.307,GT,LEVEL_3,NORMAL,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,1
+2031-02-25T22:06:06.507,GT,LEVEL_3,ALARMED,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,2
+2031-02-25T22:06:07.187,GT,LEVEL_3,NORMAL,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,1
+2031-02-25T22:06:28.986,GT,LEVEL_3,ALARMED,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,2
+2031-02-25T22:06:29.826,GT,LEVEL_3,NORMAL,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,1
+2031-02-25T22:06:48.067,GT,LEVEL_3,ALARMED,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,2
+2031-02-25T22:06:50.027,GT,LEVEL_3,NORMAL,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,1
+2031-02-25T22:08:58.627,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T22:08:58.699,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T22:08:58.699,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T22:13:21.748,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_1_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 1 A controller override command,1
+2031-02-25T22:13:21.820,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_1_A_ON_CMD,Gas turbine: heating blanket zone 1 A on command,2
+2031-02-25T22:17:25.148,GT,LEVEL_3,ALARMED,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,2
+2031-02-25T22:17:27.028,GT,LEVEL_3,NORMAL,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,1
+2031-02-25T22:18:48.069,GT,LEVEL_3,ALARMED,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,2
+2031-02-25T22:18:48.189,GT,LEVEL_3,NORMAL,GT_LUBE_OIL_TEMP_CTRL_VALVE_DEVIATION_HIGH,Lube oil temperature control valve position deviates from demand,1
+2031-02-25T22:22:19.349,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_1_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 1 A controller override command,2
+2031-02-25T22:22:19.421,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_1_A_ON_CMD,Gas turbine: heating blanket zone 1 A on command,1
+2031-02-25T22:25:05.749,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-25T22:25:05.820,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-25T22:28:58.630,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T22:28:58.702,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T22:28:58.702,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T22:29:23.669,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-25T22:29:23.669,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-25T22:29:23.669,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-25T22:29:23.741,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-25T22:29:23.741,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-25T22:29:23.741,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-25T22:31:08.630,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-25T22:31:08.702,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-25T22:45:50.552,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-25T22:45:50.552,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-25T22:45:50.552,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-25T22:45:50.623,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-25T22:45:50.623,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-25T22:45:50.623,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-25T22:46:30.536,GT,SOE,ALARMED,GT_DCS_FAST_RUNBACK_2,Gas turbine: plant DCS fast runback 2,2
+2031-02-25T22:46:30.536,GT,SOE,ALARMED,GT_DCS_FAST_RUNBACK_1,Gas turbine: plant DCS fast runback 1,2
+2031-02-25T22:46:30.537,GT,SOE,ALARMED,GT_DCS_FAST_RUNBACK_3,Gas turbine: plant DCS fast runback 3,2
+2031-02-25T22:46:30.552,GT,EVENT,ALARMED,GT_DCS_RUNBACK_RATE_SELECT_2,Gas turbine: plant DCS runback rate select 2,2
+2031-02-25T22:48:58.713,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T22:48:58.784,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T22:48:58.784,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T22:50:35.993,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-25T22:50:36.064,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-25T22:50:44.809,GT,SOE,ALARMED,GT_DCS_STEP_TO_SPINNING_RESERVE,Plant DCS asks the gas turbine to step to spinning reserve,2
+2031-02-25T22:50:44.833,GT,EVENT,ALARMED,GT_DCS_STEP_TO_SPIN_RESERVE_CMD,Plant control system command to go to spinning reserve,2
+2031-02-25T22:50:44.833,GT,EVENT,ALARMED,GT_DCS_STEP_TO_SPIN_RESERVE_EVENT,Plant control system stepped unit to spinning reserve,2
+2031-02-25T22:50:58.552,GT,SOE,NORMAL,GT_BOP_EXTERNAL_TRIP_INPUT_1,Gas turbine: balance-of-plant external trip input 1,1
+2031-02-25T22:50:58.554,GT,SOE,NORMAL,GT_BOP_EXTERNAL_TRIP_INPUT_2,Gas turbine: balance-of-plant external trip input 2,1
+2031-02-25T22:50:58.554,GT,SOE,NORMAL,GT_BOP_EXTERNAL_TRIP_INPUT_3,Gas turbine: balance-of-plant external trip input 3,1
+2031-02-25T22:50:58.592,GT,ALERT,ALARMED,GT_BOP_SAFETY_CTRL_TRIP_ALARM,Trip commanded by the balance of plant safety controller,2
+2031-02-25T22:50:58.593,GT,EVENT,ALARMED,GT_MASTER_PROTECTIVE_TRIP,Master protective trip has occurred,2
+2031-02-25T22:50:58.593,GT,EVENT,ALARMED,GT_GAS_FUEL_PURGE_FORCE_OFF,Gas fuel purge function forced off,2
+2031-02-25T22:50:58.593,GT,LEVEL_1,ALARMED,GT_TRIP_GENERATION_LOST_ALARM,Unit tripped and output lost; secure the other units,2
+2031-02-25T22:50:58.593,GT,EVENT,ALARMED,GT_INLET_BLEED_HEAT_VLV_FORCE_CMD,Inlet bleed heat valve command is forced,2
+2031-02-25T22:50:58.664,GT,SOE,ALARMED,GT_REMOTE_TRIP_IND,Trip indication sent to the hardwired remote panel,2
+2031-02-25T22:50:58.664,GT,SOE,NORMAL,GT_INLET_BLEED_HEAT_CTRL_VALVE_TRIP_SOLENOID,Trip solenoid for the inlet bleed heat control valve,1
+2031-02-25T22:50:58.712,GT,SOE,NORMAL,GT_IGNITION_PERMISSIVE_RELAY_FEEDBACK,"Relay feedback for ignition permissive output, high when closed",1
+2031-02-25T22:50:58.712,GT,SOE,NORMAL,GT_FUEL_GAS_VENT_VLV_B_SAFETY_CMD,Gas turbine: fuel gas vent valve B safety command,1
+2031-02-25T22:50:58.712,GT,SOE,NORMAL,GT_FUEL_GAS_VENT_VLV_B_RELAY_FEEDBACK,Gas turbine: fuel gas vent valve B relay feedback,1
+2031-02-25T22:50:58.712,GT,SOE,NORMAL,GT_IGNITION_PERMISSIVE_SAFETY_CMD,Safety controller output permitting the ignition system to fire,1
+2031-02-25T22:50:58.713,GT,SOE,NORMAL,GT_REMOTE_READY_TO_START_IND,Indication to remote panel that turbine is ready to start,1
+2031-02-25T22:50:59.073,GT,EVENT,NORMAL,GT_STATIC_START_MODE_ACTIVE,Unit is being started by the static starter,1
+2031-02-25T22:51:29.753,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_1_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 1 A controller override command,1
+2031-02-25T22:51:29.825,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_1_A_ON_CMD,Gas turbine: heating blanket zone 1 A on command,2
+2031-02-25T22:56:32.474,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-25T22:56:32.546,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-25T23:00:58.075,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_1_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 1 A controller override command,2
+2031-02-25T23:00:58.146,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_1_A_ON_CMD,Gas turbine: heating blanket zone 1 A on command,1
+2031-02-25T23:01:22.302,GT,SOE,ALARMED,GT_IP_FEEDWATER_PUMP_RUNNING,Intermediate pressure feedwater pump is in service,2
+2031-02-25T23:08:58.716,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T23:08:58.787,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T23:08:58.787,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T23:15:07.074,GT,SOE,ALARMED,GT_BOP_EXTERNAL_TRIP_INPUT_2,Gas turbine: balance-of-plant external trip input 2,2
+2031-02-25T23:15:07.074,GT,SOE,ALARMED,GT_BOP_EXTERNAL_TRIP_INPUT_1,Gas turbine: balance-of-plant external trip input 1,2
+2031-02-25T23:15:07.075,GT,SOE,NORMAL,GT_DCS_STEP_TO_SPINNING_RESERVE,Plant DCS asks the gas turbine to step to spinning reserve,1
+2031-02-25T23:15:07.076,GT,SOE,ALARMED,GT_BOP_EXTERNAL_TRIP_INPUT_3,Gas turbine: balance-of-plant external trip input 3,2
+2031-02-25T23:15:07.115,GT,ALERT,NORMAL,GT_BOP_SAFETY_CTRL_TRIP_ALARM,Trip commanded by the balance of plant safety controller,1
+2031-02-25T23:15:07.116,GT,EVENT,NORMAL,GT_DCS_STEP_TO_SPIN_RESERVE_CMD,Plant control system command to go to spinning reserve,1
+2031-02-25T23:15:07.116,GT,EVENT,NORMAL,GT_DCS_STEP_TO_SPIN_RESERVE_EVENT,Plant control system stepped unit to spinning reserve,1
+2031-02-25T23:15:07.195,GT,SOE,ALARMED,GT_IGNITION_PERMISSIVE_RELAY_FEEDBACK,"Relay feedback for ignition permissive output, high when closed",2
+2031-02-25T23:15:07.195,GT,SOE,ALARMED,GT_IGNITION_PERMISSIVE_SAFETY_CMD,Safety controller output permitting the ignition system to fire,2
+2031-02-25T23:15:07.195,GT,SOE,ALARMED,GT_FUEL_GAS_VENT_VLV_B_RELAY_FEEDBACK,Gas turbine: fuel gas vent valve B relay feedback,2
+2031-02-25T23:15:07.195,GT,SOE,ALARMED,GT_FUEL_GAS_VENT_VLV_B_SAFETY_CMD,Gas turbine: fuel gas vent valve B safety command,2
+2031-02-25T23:15:51.569,GT,SOE,NORMAL,GT_DCS_FAST_RUNBACK_2,Gas turbine: plant DCS fast runback 2,1
+2031-02-25T23:15:51.570,GT,SOE,NORMAL,GT_DCS_FAST_RUNBACK_3,Gas turbine: plant DCS fast runback 3,1
+2031-02-25T23:15:51.571,GT,SOE,NORMAL,GT_DCS_FAST_RUNBACK_1,Gas turbine: plant DCS fast runback 1,1
+2031-02-25T23:15:51.597,GT,EVENT,NORMAL,GT_DCS_RUNBACK_RATE_SELECT_2,Gas turbine: plant DCS runback rate select 2,1
+2031-02-25T23:16:20.317,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-25T23:16:20.317,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-25T23:16:20.317,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-25T23:16:20.389,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-25T23:16:20.389,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-25T23:16:20.389,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-25T23:16:43.756,GT,EVENT,ALARMED,GT_MASTER_RESET_PB,Operator master reset button,2
+2031-02-25T23:16:43.796,GT,EVENT,NORMAL,GT_GAS_FUEL_PURGE_FORCE_OFF,Gas fuel purge function forced off,1
+2031-02-25T23:16:43.796,GT,EVENT,NORMAL,GT_INLET_BLEED_HEAT_VLV_FORCE_CMD,Inlet bleed heat valve command is forced,1
+2031-02-25T23:16:43.796,GT,EVENT,ALARMED,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,2
+2031-02-25T23:16:43.796,GT,EVENT,NORMAL,GT_MASTER_PROTECTIVE_TRIP,Master protective trip has occurred,1
+2031-02-25T23:16:43.796,GT,LEVEL_1,NORMAL,GT_TRIP_GENERATION_LOST_ALARM,Unit tripped and output lost; secure the other units,1
+2031-02-25T23:16:43.836,GT,ALERT,NORMAL,GT_SHAFT_VOLTAGE_HIGH,Shaft voltage is high,1
+2031-02-25T23:16:43.836,GT,ALERT,NORMAL,GT_SHAFT_CURRENT_HIGH,Shaft grounding current is high,1
+2031-02-25T23:16:43.869,GT,SOE,ALARMED,GT_INLET_BLEED_HEAT_CTRL_VALVE_TRIP_SOLENOID,Trip solenoid for the inlet bleed heat control valve,2
+2031-02-25T23:16:43.869,GT,SOE,NORMAL,GT_REMOTE_TRIP_IND,Trip indication sent to the hardwired remote panel,1
+2031-02-25T23:16:43.917,GT,SOE,ALARMED,GT_REMOTE_READY_TO_START_IND,Indication to remote panel that turbine is ready to start,2
+2031-02-25T23:16:44.676,GT,EVENT,ALARMED,GT_STATIC_START_MODE_ACTIVE,Unit is being started by the static starter,2
+2031-02-25T23:16:44.756,GT,EVENT,NORMAL,GT_MASTER_RESET_PB,Operator master reset button,1
+2031-02-25T23:16:44.796,GT,EVENT,NORMAL,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,1
+2031-02-25T23:16:48.476,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-25T23:16:48.549,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-25T23:19:03.876,GT,EVENT,NORMAL,GT_EMERG_SEAL_OIL_PUMP_TEST_PASSED,DC emergency seal oil pump test passed all checks,1
+2031-02-25T23:19:03.989,GT,SOE,NORMAL,GT_EMERG_SEAL_OIL_PUMP_RUN_CMD,Run command to the DC emergency seal oil pump,1
+2031-02-25T23:19:04.083,GT,SOE,ALARMED,GT_EMERG_SEAL_OIL_PUMP_CONTACTOR,Contactor status of the DC emergency seal oil pump,2
+2031-02-25T23:19:04.116,GT,EVENT,ALARMED,GT_EMERG_SEAL_OIL_PUMP_RUNNING_EVENT,Event logged when emergency seal oil pump runs,2
+2031-02-25T23:19:06.035,GT,SOE,ALARMED,GT_EMERG_SEAL_OIL_PUMP_STEP_RELAY_A,Gas turbine: emergency seal oil pump step relay A,2
+2031-02-25T23:19:08.239,GT,SOE,ALARMED,GT_EMERG_SEAL_OIL_PUMP_STEP_RELAY_B,Gas turbine: emergency seal oil pump step relay B,2
+2031-02-25T23:19:11.356,GT,EVENT,ALARMED,GT_EMERG_SEAL_OIL_PUMP_TEST_PASSED,DC emergency seal oil pump test passed all checks,2
+2031-02-25T23:19:11.436,GT,ALERT,ALARMED,GT_SEAL_OIL_MASTER_CTRL_DISCREPANCY,Seal oil master control command and feedback disagree,2
+2031-02-25T23:19:11.509,GT,SOE,ALARMED,GT_EMERG_SEAL_OIL_PUMP_RUN_CMD,Run command to the DC emergency seal oil pump,2
+2031-02-25T23:19:11.517,GT,SOE,NORMAL,GT_REMOTE_READY_TO_START_IND,Indication to remote panel that turbine is ready to start,1
+2031-02-25T23:19:11.577,GT,SOE,NORMAL,GT_EMERG_SEAL_OIL_PUMP_STEP_RELAY_B,Gas turbine: emergency seal oil pump step relay B,1
+2031-02-25T23:19:11.577,GT,SOE,NORMAL,GT_EMERG_SEAL_OIL_PUMP_STEP_RELAY_A,Gas turbine: emergency seal oil pump step relay A,1
+2031-02-25T23:19:11.581,GT,SOE,NORMAL,GT_EMERG_SEAL_OIL_PUMP_CONTACTOR,Contactor status of the DC emergency seal oil pump,1
+2031-02-25T23:19:11.596,GT,EVENT,NORMAL,GT_EMERG_SEAL_OIL_PUMP_RUNNING_EVENT,Event logged when emergency seal oil pump runs,1
+2031-02-25T23:19:11.636,GT,ALERT,NORMAL,GT_SEAL_OIL_MASTER_CTRL_DISCREPANCY,Seal oil master control command and feedback disagree,1
+2031-02-25T23:19:11.757,GT,SOE,ALARMED,GT_REMOTE_READY_TO_START_IND,Indication to remote panel that turbine is ready to start,2
+2031-02-25T23:19:11.876,GT,EVENT,NORMAL,GT_STATIC_START_MODE_ACTIVE,Unit is being started by the static starter,1
+2031-02-25T23:19:12.836,GT,EVENT,ALARMED,GT_STATIC_START_MODE_ACTIVE,Unit is being started by the static starter,2
+2031-02-25T23:19:17.676,GT,EVENT,NORMAL,GT_EMERG_LUBE_PUMP_TEST_PASSED,DC emergency lube oil pump test passed all checks,1
+2031-02-25T23:19:17.788,GT,SOE,NORMAL,GT_EMERG_LUBE_PUMP_RUN_CMD,Gas turbine: emergency lube pump run command,1
+2031-02-25T23:19:17.877,GT,SOE,ALARMED,GT_EMERG_LUBE_PUMP_CONTACTOR,Gas turbine: emergency lube pump contactor,2
+2031-02-25T23:19:17.916,GT,EVENT,ALARMED,GT_EMERG_LUBE_PUMP_RUNNING_EVENT,Event logged when emergency lube oil pump runs,2
+2031-02-25T23:19:19.937,GT,SOE,ALARMED,GT_EMERG_LUBE_PUMP_STEP_RELAY_A,Gas turbine: emergency lube pump step relay A,2
+2031-02-25T23:19:21.687,GT,SOE,ALARMED,GT_EMERG_LUBE_PUMP_STEP_RELAY_B,Gas turbine: emergency lube pump step relay B,2
+2031-02-25T23:19:25.157,GT,EVENT,ALARMED,GT_EMERG_LUBE_PUMP_TEST_PASSED,DC emergency lube oil pump test passed all checks,2
+2031-02-25T23:19:25.197,GT,ALERT,ALARMED,GT_EMERG_LUBE_PUMP_RUNNING,Emergency lube oil pump is running,2
+2031-02-25T23:19:25.308,GT,SOE,ALARMED,GT_EMERG_LUBE_PUMP_RUN_CMD,Gas turbine: emergency lube pump run command,2
+2031-02-25T23:19:25.316,GT,SOE,NORMAL,GT_REMOTE_READY_TO_START_IND,Indication to remote panel that turbine is ready to start,1
+2031-02-25T23:19:25.378,GT,SOE,NORMAL,GT_EMERG_LUBE_PUMP_STEP_RELAY_A,Gas turbine: emergency lube pump step relay A,1
+2031-02-25T23:19:25.378,GT,SOE,NORMAL,GT_EMERG_LUBE_PUMP_STEP_RELAY_B,Gas turbine: emergency lube pump step relay B,1
+2031-02-25T23:19:25.383,GT,SOE,NORMAL,GT_EMERG_LUBE_PUMP_CONTACTOR,Gas turbine: emergency lube pump contactor,1
+2031-02-25T23:19:25.397,GT,EVENT,NORMAL,GT_EMERG_LUBE_PUMP_RUNNING_EVENT,Event logged when emergency lube oil pump runs,1
+2031-02-25T23:19:25.437,GT,ALERT,NORMAL,GT_EMERG_LUBE_PUMP_RUNNING,Emergency lube oil pump is running,1
+2031-02-25T23:19:25.556,GT,SOE,ALARMED,GT_REMOTE_READY_TO_START_IND,Indication to remote panel that turbine is ready to start,2
+2031-02-25T23:19:30.397,GT,ALERT,ALARMED,GT_EMERG_LUBE_PUMP_FAULT,Emergency lube oil pump has a fault,2
+2031-02-25T23:19:30.437,GT,ALERT,NORMAL,GT_EMERG_LUBE_PUMP_FAULT,Emergency lube oil pump has a fault,1
+2031-02-25T23:19:34.226,GT,SOE,ALARMED,GT_PANEL_MASTER_RESET_PB,Master reset push button on the control panel,2
+2031-02-25T23:19:34.557,GT,EVENT,ALARMED,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,2
+2031-02-25T23:19:35.390,GT,SOE,NORMAL,GT_PANEL_MASTER_RESET_PB,Master reset push button on the control panel,1
+2031-02-25T23:19:35.517,GT,EVENT,NORMAL,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,1
+2031-02-25T23:19:35.939,GT,SOE,ALARMED,GT_PANEL_DIAGNOSTIC_RESET_PB,Diagnostic reset push button on the control panel,2
+2031-02-25T23:19:36.155,GT,DIAG,NORMAL,GT_SAFETY_PROTECTION_IO_NET_DIAG_A,"I/O network diagnostic on safety protection module, controller A",1
+2031-02-25T23:19:36.734,GT,SOE,NORMAL,GT_PANEL_DIAGNOSTIC_RESET_PB,Diagnostic reset push button on the control panel,1
+2031-02-25T23:19:56.397,GT,EVENT,ALARMED,GT_MASTER_RESET_PB,Operator master reset button,2
+2031-02-25T23:19:56.437,GT,EVENT,ALARMED,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,2
+2031-02-25T23:19:57.397,GT,EVENT,NORMAL,GT_MASTER_RESET_PB,Operator master reset button,1
+2031-02-25T23:19:57.437,GT,EVENT,NORMAL,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,1
+2031-02-25T23:19:58.597,GT,EVENT,ALARMED,GT_DIAGNOSTIC_RESET_PB,Operator button to reset diagnostic alarms,2
+2031-02-25T23:19:58.757,GT,DIAG,NORMAL,GT_SPEED_IO_MODULE_CTRL_B_DIAGNOSTIC,Turbine speed/protection I/O module on controller B diagnostic,1
+2031-02-25T23:19:58.797,GT,DIAG,NORMAL,GT_SPEED_IO_MODULE_CTRL_C_DIAGNOSTIC,Turbine speed/protection I/O module on controller C diagnostic,1
+2031-02-25T23:19:59.597,GT,EVENT,NORMAL,GT_DIAGNOSTIC_RESET_PB,Operator button to reset diagnostic alarms,1
+2031-02-25T23:20:16.877,GT,EVENT,ALARMED,GT_EXCITER_ALARM_RESET_PB,Operator button to reset exciter alarms,2
+2031-02-25T23:20:17.877,GT,EVENT,NORMAL,GT_EXCITER_ALARM_RESET_PB,Operator button to reset exciter alarms,1
+2031-02-25T23:20:21.997,GT,EVENT,ALARMED,GT_MASTER_RESET_PB,Operator master reset button,2
+2031-02-25T23:20:22.037,GT,EVENT,ALARMED,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,2
+2031-02-25T23:20:22.997,GT,EVENT,NORMAL,GT_MASTER_RESET_PB,Operator master reset button,1
+2031-02-25T23:20:23.037,GT,EVENT,NORMAL,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,1
+2031-02-25T23:20:24.557,GT,EVENT,ALARMED,GT_DIAGNOSTIC_RESET_PB,Operator button to reset diagnostic alarms,2
+2031-02-25T23:20:25.557,GT,EVENT,NORMAL,GT_DIAGNOSTIC_RESET_PB,Operator button to reset diagnostic alarms,1
+2031-02-25T23:22:59.037,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,1
+2031-02-25T23:22:59.109,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,2
+2031-02-25T23:25:16.511,GT,DIAG,ALARMED,GT_WHEELSPACE_STG2_AFT_OUTER_TC_A_SENSOR_FAIL,Second-stage aft outer wheelspace thermocouple A sensor failed,2
+2031-02-25T23:25:16.638,GT,EVENT,ALARMED,GT_WHEELSPACE_STG2_AFT_OUTER_TC_A_XMTR_DISABLED,Stage 2 aft outer wheelspace thermocouple A taken out of service,2
+2031-02-25T23:25:16.638,GT,DIAG,BAD QLTY,GT_WHEELSPACE_STG2_AFT_OUTER_TC_A,"Stage 2 aft outer wheelspace temperature, thermocouple A (bad quality)",2
+2031-02-25T23:25:38.913,GT,DIAG,NORMAL,GT_WHEELSPACE_STG2_AFT_OUTER_TC_A_SENSOR_FAIL,Second-stage aft outer wheelspace thermocouple A sensor failed,1
+2031-02-25T23:25:39.038,GT,EVENT,NORMAL,GT_WHEELSPACE_STG2_AFT_OUTER_TC_A_XMTR_DISABLED,Stage 2 aft outer wheelspace thermocouple A taken out of service,1
+2031-02-25T23:25:39.038,GT,ANALOG,NORMAL,GT_WHEELSPACE_STG2_AFT_OUTER_TC_A,"Stage 2 aft outer wheelspace temperature, thermocouple A",1
+2031-02-25T23:25:41.473,GT,DIAG,ALARMED,GT_WHEELSPACE_STG2_AFT_OUTER_TC_A_SENSOR_FAIL,Second-stage aft outer wheelspace thermocouple A sensor failed,2
+2031-02-25T23:25:41.598,GT,DIAG,BAD QLTY,GT_WHEELSPACE_STG2_AFT_OUTER_TC_A,"Stage 2 aft outer wheelspace temperature, thermocouple A (bad quality)",2
+2031-02-25T23:25:41.598,GT,EVENT,ALARMED,GT_WHEELSPACE_STG2_AFT_OUTER_TC_A_XMTR_DISABLED,Stage 2 aft outer wheelspace thermocouple A taken out of service,2
+2031-02-25T23:28:58.798,GT,EVENT,ALARMED,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,2
+2031-02-25T23:28:58.870,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,2
+2031-02-25T23:28:58.870,GT,SOE,ALARMED,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,2
+2031-02-25T23:30:39.199,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_1_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 1 A controller override command,1
+2031-02-25T23:30:39.270,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_1_A_ON_CMD,Gas turbine: heating blanket zone 1 A on command,2
+2031-02-25T23:32:35.679,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,1
+2031-02-25T23:32:35.679,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,1
+2031-02-25T23:32:35.679,GT,EVENT,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,1
+2031-02-25T23:32:35.750,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,2
+2031-02-25T23:32:35.750,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,2
+2031-02-25T23:32:35.750,GT,SOE,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,2
+2031-02-25T23:32:36.295,GT,SOE,NORMAL,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,1
+2031-02-25T23:32:41.319,GT,LEVEL_1,ALARMED,GT_COMPT_DOOR_B_OPEN,Turbine compartment door B is open,2
+2031-02-25T23:32:41.462,GT,SOE,ALARMED,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,2
+2031-02-25T23:32:41.479,GT,LEVEL_1,NORMAL,GT_COMPT_DOOR_B_OPEN,Turbine compartment door B is open,1
+2031-02-25T23:33:14.355,GT,SOE,NORMAL,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,1
+2031-02-25T23:33:18.519,GT,SOE,ALARMED,GT_COMPT_DOOR_B_LIMIT_SWITCH,Gas turbine: compartment door B limit switch,2
+2031-02-25T23:39:03.359,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_C_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 C controller override command,2
+2031-02-25T23:39:03.359,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_B_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 B controller override command,2
+2031-02-25T23:39:03.359,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_3_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 3 A controller override command,2
+2031-02-25T23:39:03.359,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_2_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 2 A controller override command,2
+2031-02-25T23:39:03.359,GT,EVENT,ALARMED,GT_HEATING_BLANKET_ZONE_1_A_PID_OVERRIDE_CMD,Gas turbine: heating blanket zone 1 A controller override command,2
+2031-02-25T23:39:03.432,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_A_ON_CMD,Gas turbine: heating blanket zone 3 A on command,1
+2031-02-25T23:39:03.432,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_C_ON_CMD,Gas turbine: heating blanket zone 3 C on command,1
+2031-02-25T23:39:03.432,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_3_B_ON_CMD,Gas turbine: heating blanket zone 3 B on command,1
+2031-02-25T23:39:03.432,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_2_A_ON_CMD,Gas turbine: heating blanket zone 2 A on command,1
+2031-02-25T23:39:03.432,GT,SOE,NORMAL,GT_HEATING_BLANKET_ZONE_1_A_ON_CMD,Gas turbine: heating blanket zone 1 A on command,1
+2031-02-25T23:39:04.399,GT,DIAG,ALARMED,GT_EXH_FRAME_BLOWER_A_NOT_AVAILABLE,Exhaust frame cooling blower A is not available,2
+2031-02-25T23:39:04.399,GT,ALERT,ALARMED,GT_EXH_FRAME_BLOWER_A_FAULT,Exhaust frame cooling blower A has a fault,2
+2031-02-25T23:39:05.439,GT,ALERT,NORMAL,GT_EXH_FRAME_BLOWER_A_FAULT,Exhaust frame cooling blower A has a fault,1
+2031-02-25T23:39:05.439,GT,DIAG,NORMAL,GT_EXH_FRAME_BLOWER_A_NOT_AVAILABLE,Exhaust frame cooling blower A is not available,1
+2031-02-25T23:44:38.280,GT,EVENT,ALARMED,GT_MASTER_RESET_PB,Operator master reset button,2
+2031-02-25T23:44:38.320,GT,EVENT,ALARMED,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,2
+2031-02-25T23:44:39.280,GT,EVENT,NORMAL,GT_MASTER_RESET_PB,Operator master reset button,1
+2031-02-25T23:44:39.320,GT,EVENT,NORMAL,GT_HEATING_BLANKET_RESET,Heating blanket system reset signal,1
+2031-02-25T23:44:40.200,GT,EVENT,ALARMED,GT_DIAGNOSTIC_RESET_PB,Operator button to reset diagnostic alarms,2
+2031-02-25T23:44:41.200,GT,EVENT,NORMAL,GT_DIAGNOSTIC_RESET_PB,Operator button to reset diagnostic alarms,1
+2031-02-25T23:45:57.570,GT,SOE,ALARMED,GT_REMOTE_CONTROL_ORDER,Hardwired remote panel requests remote control mode,2
+2031-02-25T23:45:58.583,GT,SOE,ALARMED,GT_REMOTE_START_SELECTED,Hardwired remote panel selects gas turbine start,2
+2031-02-25T23:45:58.601,GT,EVENT,NORMAL,GT_EMERG_SEAL_OIL_PUMP_TEST_PASSED,DC emergency seal oil pump test passed all checks,1
+2031-02-25T23:45:58.601,GT,EVENT,NORMAL,GT_EMERG_LUBE_PUMP_TEST_PASSED,DC emergency lube oil pump test passed all checks,1
+2031-02-25T23:45:58.601,GT,EVENT,ALARMED,GT_MASTER_CTRL_STARTUP_PERMISSIVE,Master control startup permissive is satisfied,2
+2031-02-25T23:45:58.681,GT,SOE,ALARMED,GT_REMOTE_START_IND,Start indication sent to the hardwired remote panel,2
+2031-02-25T23:45:58.712,GT,SOE,NORMAL,GT_EMERG_LUBE_PUMP_RUN_CMD,Gas turbine: emergency lube pump run command,1
+2031-02-25T23:45:58.712,GT,SOE,NORMAL,GT_EMERG_SEAL_OIL_PUMP_RUN_CMD,Run command to the DC emergency seal oil pump,1
+2031-02-25T23:45:58.801,GT,SOE,ALARMED,GT_EMERG_LUBE_PUMP_CONTACTOR,Gas turbine: emergency lube pump contactor,2
+2031-02-25T23:45:58.806,GT,SOE,ALARMED,GT_EMERG_SEAL_OIL_PUMP_CONTACTOR,Contactor status of the DC emergency seal oil pump,2
+2031-02-25T23:45:58.841,GT,EVENT,ALARMED,GT_EMERG_SEAL_OIL_PUMP_RUNNING_EVENT,Event logged when emergency seal oil pump runs,2
+2031-02-25T23:45:58.841,GT,EVENT,ALARMED,GT_EMERG_LUBE_PUMP_RUNNING_EVENT,Event logged when emergency lube oil pump runs,2
+2031-02-25T23:46:00.757,GT,SOE,ALARMED,GT_EMERG_SEAL_OIL_PUMP_STEP_RELAY_A,Gas turbine: emergency seal oil pump step relay A,2
+2031-02-25T23:46:00.861,GT,SOE,ALARMED,GT_EMERG_LUBE_PUMP_STEP_RELAY_A,Gas turbine: emergency lube pump step relay A,2
+2031-02-25T23:46:01.843,GT,SOE,NORMAL,GT_REMOTE_CONTROL_ORDER,Hardwired remote panel requests remote control mode,1
+2031-02-25T23:46:02.611,GT,SOE,ALARMED,GT_EMERG_LUBE_PUMP_STEP_RELAY_B,Gas turbine: emergency lube pump step relay B,2
+2031-02-25T23:46:02.962,GT,SOE,ALARMED,GT_EMERG_SEAL_OIL_PUMP_STEP_RELAY_B,Gas turbine: emergency seal oil pump step relay B,2
+2031-02-25T23:46:06.080,GT,EVENT,ALARMED,GT_EMERG_LUBE_PUMP_TEST_PASSED,DC emergency lube oil pump test passed all checks,2
+2031-02-25T23:46:06.080,GT,EVENT,ALARMED,GT_EMERG_SEAL_OIL_PUMP_TEST_PASSED,DC emergency seal oil pump test passed all checks,2
+2031-02-25T23:46:06.120,GT,EVENT,ALARMED,GT_PERF_HEATER_LEAK_TEST_RESET,Reset of the fuel gas heater leak test result,2
+2031-02-25T23:46:06.120,GT,EVENT,ALARMED,GT_IGV_COMMAND_ENABLE,Inlet guide vane positioning command is enabled,2
+2031-02-25T23:46:06.120,GT,EVENT,ALARMED,GT_MASTER_PROTECTIVE,Master protective signal (unit allowed to run),2
+2031-02-25T23:46:06.120,GT,EVENT,ALARMED,GT_VSV_COMMAND_ENABLE,Variable stator vane positioning command is enabled,2
+2031-02-25T23:46:06.120,GT,EVENT,ALARMED,GT_IGV_TRIP_SOLENOID_ENABLE,Inlet guide vane trip solenoid is enabled,2
+2031-02-25T23:46:06.120,GT,ALERT,ALARMED,GT_EMERG_LUBE_PUMP_RUNNING,Emergency lube oil pump is running,2
+2031-02-25T23:46:06.120,GT,EVENT,ALARMED,GT_VSV_TRIP_SOLENOID_ENABLE,Variable stator vane trip solenoid is enabled,2
+2031-02-25T23:46:06.120,GT,EVENT,ALARMED,GT_FUEL_GAS_MASTER_RUN_CMD,Fuel gas system run command,2
+2031-02-25T23:46:06.120,GT,EVENT,NORMAL,GT_HEATING_BLANKET_MASTER_ENABLE,Heating blanket system is enabled,1
+2031-02-25T23:46:06.160,GT,ALERT,ALARMED,GT_SEAL_OIL_MASTER_CTRL_DISCREPANCY,Seal oil master control command and feedback disagree,2
+2031-02-25T23:46:06.160,GT,DIAG,NORMAL,GT_PERF_HEATER_LEAK_TEST_FAIL_HP,Fuel gas heater leak test failed on the HP side,1
+2031-02-25T23:46:06.192,GT,SOE,NORMAL,GT_GEN_BREAKER_GROUND_SWITCH_INTERLOCK,Interlock between generator breaker and its grounding switch,1
+2031-02-25T23:46:06.201,GT,SOE,ALARMED,GT_FUEL_GAS_AUX_STOP_VALVE_OPEN_CMD,Gas turbine: fuel gas aux stop valve open command,2
+2031-02-25T23:46:06.232,GT,SOE,ALARMED,GT_EMERG_SEAL_OIL_PUMP_RUN_CMD,Run command to the DC emergency seal oil pump,2
+2031-02-25T23:46:06.232,GT,SOE,ALARMED,GT_EMERG_LUBE_PUMP_RUN_CMD,Gas turbine: emergency lube pump run command,2
+2031-02-25T23:46:06.241,GT,SOE,NORMAL,GT_REMOTE_READY_TO_START_IND,Indication to remote panel that turbine is ready to start,1
+2031-02-25T23:46:06.300,GT,SOE,NORMAL,GT_EMERG_SEAL_OIL_PUMP_STEP_RELAY_A,Gas turbine: emergency seal oil pump step relay A,1
+2031-02-25T23:46:06.300,GT,SOE,NORMAL,GT_EMERG_SEAL_OIL_PUMP_STEP_RELAY_B,Gas turbine: emergency seal oil pump step relay B,1
+2031-02-25T23:46:06.302,GT,SOE,NORMAL,GT_EMERG_LUBE_PUMP_STEP_RELAY_A,Gas turbine: emergency lube pump step relay A,1
+2031-02-25T23:46:06.302,GT,SOE,NORMAL,GT_EMERG_LUBE_PUMP_STEP_RELAY_B,Gas turbine: emergency lube pump step relay B,1
+2031-02-25T23:46:06.304,GT,SOE,NORMAL,GT_EMERG_SEAL_OIL_PUMP_CONTACTOR,Contactor status of the DC emergency seal oil pump,1
+2031-02-25T23:46:06.307,GT,SOE,NORMAL,GT_EMERG_LUBE_PUMP_CONTACTOR,Gas turbine: emergency lube pump contactor,1
+2031-02-25T23:46:06.320,GT,EVENT,NORMAL,GT_EMERG_SEAL_OIL_PUMP_RUNNING_EVENT,Event logged when emergency seal oil pump runs,1
+2031-02-25T23:46:06.320,GT,EVENT,NORMAL,GT_EMERG_LUBE_PUMP_RUNNING_EVENT,Event logged when emergency lube oil pump runs,1
+2031-02-25T23:46:06.358,EXC1,EVENT,NORMAL,EXC1_STOP_STATE_REACHED,Exciter has reached its stopped state,1
+2031-02-25T23:46:06.360,GT,ALERT,NORMAL,GT_EMERG_LUBE_PUMP_RUNNING,Emergency lube oil pump is running,1
+2031-02-25T23:46:06.360,GT,ALERT,NORMAL,GT_SEAL_OIL_MASTER_CTRL_DISCREPANCY,Seal oil master control command and feedback disagree,1
+2031-02-25T23:46:06.517,EXC1,SOE,ALARMED,EXC1_FIELD_BREAKER_AUX_CONTACT,Auxiliary contact state of the exciter field breaker,2
+2031-02-25T23:46:06.518,GT,DIAG,ALARMED,GT_SAFETY_PROTECTION_IO_NET_DIAG_B,"I/O network diagnostic on safety protection module, controller B",2
+2031-02-25T23:46:06.518,EXC1,EVENT,ALARMED,EXC1_FIELD_BREAKER_CLOSED,Exciter DC field breaker is closed,2
+2031-02-25T23:46:06.598,GT,DIAG,ALARMED,GT_SAFETY_PROTECTION_IO_NET_DIAG_C,"I/O network diagnostic on safety protection module, controller C",2
+2031-02-25T23:46:06.598,GT,DIAG,ALARMED,GT_SAFETY_PROTECTION_IO_NET_DIAG_A,"I/O network diagnostic on safety protection module, controller A",2
+2031-02-25T23:46:06.600,GT,EVENT,NORMAL,GT_EXCITER_STOPPED,Gas turbine: exciter stopped,1
+2031-02-25T23:46:07.284,GT,SOE,NORMAL,GT_FUEL_GAS_SSOV_CLOSED_LS,Switch shows the fuel gas safety shutoff valve is closed,1
+2031-02-25T23:46:07.573,EXC1,EVENT,ALARMED,EXC1_RUNNING_STATE_REACHED,Exciter has reached its running state,2
+2031-02-25T23:46:07.880,GT,EVENT,ALARMED,GT_STATIC_STARTER_CONNECT_INITIATE,Begin sequence to connect the static starter,2
+2031-02-25T23:46:07.880,GT,EVENT,ALARMED,GT_STATIC_START_MASTER_PERMISSIVE,Static start master permissive is satisfied,2
+2031-02-25T23:46:07.880,GT,EVENT,ALARMED,GT_EXCITER_RUNNING,Exciter reports running status,2
+2031-02-25T23:46:08.479,SFC,EVENT,ALARMED,SFC_SOURCE_ISOLATOR_BREAKER_CLOSED,Static starter supply isolating breaker is closed,2
+2031-02-25T23:46:08.552,GT,SOE,ALARMED,GT_STATIC_STARTER_NEUTRAL_GND_SW_OPEN_CMD,Command to open the static starter neutral grounding switch,2
+2031-02-25T23:46:08.959,SFC,EVENT,ALARMED,SFC_DRIVE_READY,Static starter drive is ready to run,2
+2031-02-25T23:46:09.100,GT,SOE,ALARMED,GT_FUEL_GAS_SSOV_OPEN_LS,Switch shows the fuel gas safety shutoff valve is open,2
+2031-02-25T23:46:09.571,GT,SOE,NORMAL,GT_STATIC_STARTER_NEUTRAL_GND_SW_CLOSED,Static starter neutral grounding switch is closed,1
+2031-02-25T23:46:09.574,GT,SOE,ALARMED,GT_STATIC_STARTER_NEUTRAL_GND_SW_CLOSED,Static starter neutral grounding switch is closed,2
+2031-02-25T23:46:09.587,GT,SOE,NORMAL,GT_STATIC_STARTER_NEUTRAL_GND_SW_CLOSED,Static starter neutral grounding switch is closed,1
+2031-02-25T23:46:10.933,GT,SOE,ALARMED,GT_STATIC_STARTER_NEUTRAL_GND_SW_OPEN,Static starter neutral grounding switch is open,2
+2031-02-25T23:46:11.032,GT,SOE,ALARMED,GT_STATIC_STARTER_DISCONNECT_SW_CLOSE_CMD,Command to close the static starter disconnect switch,2
+2031-02-25T23:46:11.032,GT,SOE,NORMAL,GT_STATIC_STARTER_NEUTRAL_GND_SW_OPEN_CMD,Command to open the static starter neutral grounding switch,1
+2031-02-25T23:46:11.504,GT,SOE,NORMAL,GT_STATIC_STARTER_DISCONNECT_SW_OPEN,Static starter disconnect switch is open,1
+2031-02-25T23:46:11.592,GT,SOE,NORMAL,GT_STATIC_STARTER_EMERGENCY_TRIP_BYPASS,Bypass of the static starter emergency trip,1
+2031-02-25T23:46:14.160,GT,EVENT,ALARMED,GT_FUEL_GAS_PURGE_PERMISSIVE,Fuel gas system unit purge is permitted,2
+2031-02-25T23:46:16.005,GT,SOE,ALARMED,GT_STATIC_STARTER_DISCONNECT_SW_CLOSED,Static starter disconnect switch is closed,2
+2031-02-25T23:46:16.040,GT,EVENT,ALARMED,GT_STATIC_STARTER_CONNECT_COMPLETE,Static starter connection sequence has completed,2
+2031-02-25T23:46:16.112,GT,SOE,NORMAL,GT_STATIC_STARTER_DISCONNECT_SW_CLOSE_CMD,Command to close the static starter disconnect switch,1
+2031-02-25T23:46:16.112,GT,SOE,ALARMED,GT_STATIC_START_MASTER_CTRL_CMD,Master control signal telling the static starter to run,2
+2031-02-25T23:46:16.139,SFC,EVENT,ALARMED,SFC_DRIVE_RUNNING,Static starter drive is running,2
+2031-02-25T23:46:41.440,GT,EVENT,ALARMED,GT_SPEED_COOLDOWN_SLOW_ROLL_START,Speed level at which cooldown slow roll begins,2
+2031-02-25T23:46:52.438,GT,SOE,NORMAL,GT_IGNITION_PERMISSIVE_SAFETY_CMD,Safety controller output permitting the ignition system to fire,1
+2031-02-25T23:46:52.438,GT,SOE,NORMAL,GT_IGNITION_PERMISSIVE_RELAY_FEEDBACK,"Relay feedback for ignition permissive output, high when closed",1
+2031-02-25T23:46:52.920,GT,EVENT,NORMAL,GT_STATIC_STARTER_CONNECT_INITIATE,Begin sequence to connect the static starter,1
+2031-02-25T23:47:08.441,GT,EVENT,ALARMED,GT_SPEED_CRANKING,Shaft speed has reached cranking speed,2
+2031-02-25T23:47:29.201,GT,EVENT,NORMAL,GT_FUEL_GAS_PURGE_PERMISSIVE,Fuel gas system unit purge is permitted,1
+2031-02-25T23:47:29.201,GT,EVENT,ALARMED,GT_SPEED_MINIMUM,Shaft speed is above the minimum speed level,2
+2031-02-25T23:47:29.201,GT,EVENT,NORMAL,GT_GAS_LEAK_TEST_DONE_IGNITION_PERMISSIVE,"Fuel gas leak test done, ignition allowed",1
+2031-02-25T23:47:29.201,GT,EVENT,ALARMED,GT_GAS_LEAK_TEST_MASTER_ENABLE,Fuel gas leak test is enabled,2
+2031-02-25T23:47:29.681,GT,SOE,ALARMED,GT_FUEL_GAS_VENT_VLV_B_CLOSE_CMD,Gas turbine: fuel gas vent valve B close command,2
+2031-02-25T23:47:30.376,GT,SOE,NORMAL,GT_FUEL_GAS_VENT_VLV_B_OPEN_LS,Gas turbine: fuel gas vent valve B open limit switch,1
+2031-02-25T23:47:31.628,GT,SOE,ALARMED,GT_FUEL_GAS_VENT_VLV_B_CLOSED_LS,Gas turbine: fuel gas vent valve B closed limit switch,2
+2031-02-25T23:47:44.801,GT,EVENT,NORMAL,GT_FUEL_GAS_CAVITY_A_CTRL_VLV_POS_REF_OVERRIDE,Fuel gas cavity A control valve position reference is overridden,1
+2031-02-25T23:47:44.801,GT,EVENT,ALARMED,GT_FUEL_GAS_CAVITY_A_CTRL_VLV_POS_REF_FORCE,Fuel gas cavity A control valve position reference is forced,2
+2031-02-25T23:47:46.636,GT,SOE,NORMAL,GT_FUEL_GAS_AUX_SSOV_CLOSED_LS,Switch shows the auxiliary safety shutoff valve is closed,1
+2031-02-25T23:47:47.734,GT,SOE,ALARMED,GT_FUEL_GAS_AUX_SSOV_OPEN_LS,Switch shows the auxiliary safety shutoff valve is open,2
+2031-02-25T23:47:53.801,GT,EVENT,ALARMED,GT_FUEL_GAS_CAVITY_A_CTRL_VLV_POS_REF_OVERRIDE,Fuel gas cavity A control valve position reference is overridden,2
+2031-02-25T23:47:53.801,GT,EVENT,NORMAL,GT_FUEL_GAS_CAVITY_A_CTRL_VLV_POS_REF_FORCE,Fuel gas cavity A control valve position reference is forced,1
+2031-02-25T23:47:54.078,GT,SOE,NORMAL,GT_FUEL_GAS_AUX_SSOV_OPEN_LS,Switch shows the auxiliary safety shutoff valve is open,1
+2031-02-25T23:47:54.386,GT,SOE,ALARMED,GT_FUEL_GAS_AUX_SSOV_CLOSED_LS,Switch shows the auxiliary safety shutoff valve is closed,2
+2031-02-25T23:48:08.961,GT,EVENT,ALARMED,GT_GAS_LEAK_TESTS_ALL_COMPLETE,All stages of fuel gas leak testing are complete,2
+2031-02-25T23:48:09.081,GT,SOE,NORMAL,GT_FUEL_GAS_VENT_VLV_B_CLOSE_CMD,Gas turbine: fuel gas vent valve B close command,1
+2031-02-25T23:48:10.157,GT,SOE,NORMAL,GT_FUEL_GAS_VENT_VLV_B_CLOSED_LS,Gas turbine: fuel gas vent valve B closed limit switch,1
+2031-02-25T23:48:10.343,GT,SOE,ALARMED,GT_FUEL_GAS_VENT_VLV_B_OPEN_LS,Gas turbine: fuel gas vent valve B open limit switch,2
+2031-02-25T23:48:14.241,GT,EVENT,ALARMED,GT_FUEL_GAS_PURGE_PERMISSIVE,Fuel gas system unit purge is permitted,2
+2031-02-25T23:48:14.241,GT,EVENT,ALARMED,GT_GAS_LEAK_TEST_DONE_IGNITION_PERMISSIVE,"Fuel gas leak test done, ignition allowed",2
+2031-02-25T23:48:14.241,GT,EVENT,NORMAL,GT_GAS_LEAK_TEST_MASTER_ENABLE,Fuel gas leak test is enabled,1
+2031-02-25T23:48:16.881,GT,ALERT,ALARMED,GT_GAS_CTRL_VLV_D_DP_DEV_HIGH,Gas turbine: gas control valve D differential pressure deviation high,2
+2031-02-25T23:48:17.041,GT,ALERT,ALARMED,GT_GAS_CTRL_VLV_B_DP_DEV_HIGH,Gas turbine: gas control valve B differential pressure deviation high,2
+2031-02-25T23:48:17.041,GT,ALERT,ALARMED,GT_GAS_CTRL_VLV_A_DP_DEV_HIGH,Gas turbine: gas control valve A differential pressure deviation high,2
+2031-02-25T23:48:17.081,GT,ALERT,ALARMED,GT_GAS_CTRL_VLV_C_DP_DEV_HIGH,Gas turbine: gas control valve C differential pressure deviation high,2
+2031-02-25T23:48:17.121,GT,ALERT,NORMAL,GT_GAS_CTRL_VLV_D_DP_DEV_HIGH,Gas turbine: gas control valve D differential pressure deviation high,1
+2031-02-25T23:48:17.121,GT,ALERT,NORMAL,GT_GAS_CTRL_VLV_A_DP_DEV_HIGH,Gas turbine: gas control valve A differential pressure deviation high,1
+2031-02-25T23:48:17.121,GT,ALERT,NORMAL,GT_GAS_CTRL_VLV_B_DP_DEV_HIGH,Gas turbine: gas control valve B differential pressure deviation high,1
+2031-02-25T23:48:17.121,GT,ALERT,NORMAL,GT_GAS_CTRL_VLV_C_DP_DEV_HIGH,Gas turbine: gas control valve C differential pressure deviation high,1
+2031-02-25T23:48:51.878,GT,SOE,NORMAL,GT_FUEL_GAS_VENT_VLV_B_SAFETY_CMD,Gas turbine: fuel gas vent valve B safety command,1
+2031-02-25T23:48:51.878,GT,SOE,NORMAL,GT_FUEL_GAS_VENT_VLV_B_RELAY_FEEDBACK,Gas turbine: fuel gas vent valve B relay feedback,1
+2031-02-25T23:48:58.801,GT,EVENT,NORMAL,GT_GEN_H2_ANALYZER_B_ON_CASING_PORT,Gas turbine: generator hydrogen analyzer B on casing port,1
+2031-02-25T23:48:58.873,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_TE_SOLENOID,Three-way valve routing turbine end casing gas to an analyzer,1
+2031-02-25T23:48:58.873,GT,SOE,NORMAL,GT_GEN_H2_ANALYZER_SAMPLE_CE_SOLENOID,Three-way valve routing collector end casing gas to an analyzer,1
+2031-02-25T23:53:20.321,GT,ALERT,ALARMED,GT_PERF_HTR_HP_INLET_CAVITY_PRESS_HIGH,Fuel performance heater HP inlet cavity pressure is high,2
+2031-02-25T23:53:31.361,GT,ALERT,NORMAL,GT_PERF_HTR_HP_INLET_CAVITY_PRESS_HIGH,Fuel performance heater HP inlet cavity pressure is high,1
+2031-02-25T23:54:44.121,GT,EVENT,ALARMED,GT_PURGE_VENT_TIMER,Turbine purge/vent timer,2
+2031-02-25T23:54:44.165,SFC,EVENT,NORMAL,SFC_DRIVE_RUNNING,Static starter drive is running,1
+2031-02-25T23:54:44.198,GT,SOE,ALARMED,GT_IGNITION_PERMISSIVE_SAFETY_CMD,Safety controller output permitting the ignition system to fire,2
+2031-02-25T23:54:44.198,GT,SOE,ALARMED,GT_IGNITION_PERMISSIVE_RELAY_FEEDBACK,"Relay feedback for ignition permissive output, high when closed",2
+2031-02-25T23:54:44.232,GT,SOE,ALARMED,GT_PURGE_COMPLETE,Turbine purge timer has finished,2
+2031-02-25T23:54:44.358,GT,SOE,ALARMED,GT_FUEL_GAS_VENT_VLV_B_RELAY_FEEDBACK,Gas turbine: fuel gas vent valve B relay feedback,2
+2031-02-25T23:54:44.358,GT,SOE,ALARMED,GT_FUEL_GAS_VENT_VLV_B_SAFETY_CMD,Gas turbine: fuel gas vent valve B safety command,2
+2031-02-25T23:54:51.849,GT,SOE,NORMAL,GT_REMOTE_START_SELECTED,Hardwired remote panel selects gas turbine start,1
+2031-02-25T23:54:58.882,GT,ALERT,ALARMED,GT_SHAFT_VOLTAGE_HIGH,Shaft voltage is high,2
+2031-02-25T23:55:00.282,GT,LEVEL_1,ALARMED,GT_GAS_CTRL_VLV_C_POSITION_ERROR_HIGH,Gas turbine: gas control valve C position error high,2
+2031-02-25T23:55:00.362,GT,LEVEL_1,NORMAL,GT_GAS_CTRL_VLV_C_POSITION_ERROR_HIGH,Gas turbine: gas control valve C position error high,1
+2031-02-25T23:55:02.202,GT,DIAG,ALARMED,GT_SPEED_IO_MODULE_CTRL_A_DIAGNOSTIC,Turbine speed/protection I/O module on controller A diagnostic,2
+2031-02-25T23:55:03.201,GT,DIAG,ALARMED,GT_SPEED_IO_MODULE_CTRL_C_DIAGNOSTIC,Turbine speed/protection I/O module on controller C diagnostic,2
+2031-02-25T23:56:00.322,GT,ALERT,ALARMED,GT_PERF_HTR_HP_INLET_CAVITY_PRESS_HIGH,Fuel performance heater HP inlet cavity pressure is high,2
+2031-02-25T23:57:08.002,GT,EVENT,NORMAL,GT_SPEED_MINIMUM,Shaft speed is above the minimum speed level,1
+2031-02-25T23:57:08.002,GT,EVENT,ALARMED,GT_SPEED_MIN_FIRING_AFTER_PURGE_COASTDOWN,Speed suitable for firing after coasting down from purge,2
+2031-02-25T23:57:08.039,GT,SOE,NORMAL,GT_IGNITION_PERMISSIVE_RELAY_FEEDBACK,"Relay feedback for ignition permissive output, high when closed",1
+2031-02-25T23:57:08.039,GT,SOE,NORMAL,GT_IGNITION_PERMISSIVE_SAFETY_CMD,Safety controller output permitting the ignition system to fire,1
+2031-02-25T23:57:08.045,SFC,EVENT,ALARMED,SFC_DRIVE_RUNNING,Static starter drive is running,2
+2031-02-25T23:57:19.239,GT,SOE,ALARMED,GT_IGNITION_PERMISSIVE_RELAY_FEEDBACK,"Relay feedback for ignition permissive output, high when closed",2
+2031-02-25T23:57:19.239,GT,SOE,ALARMED,GT_IGNITION_PERMISSIVE_SAFETY_CMD,Safety controller output permitting the ignition system to fire,2
+2031-02-25T23:57:19.321,GT,EVENT,ALARMED,GT_SPEED_MINIMUM,Shaft speed is above the minimum speed level,2
+2031-02-25T23:57:19.361,GT,EVENT,ALARMED,GT_IGNITION_PERMISSIVE_STATUS,Permissive to begin ignition is satisfied,2
+2031-02-25T23:57:19.361,GT,EVENT,NORMAL,GT_FUEL_GAS_CAVITY_A_CTRL_VLV_POS_REF_OVERRIDE,Fuel gas cavity A control valve position reference is overridden,1
+2031-02-25T23:57:19.433,GT,SOE,ALARMED,GT_IGNITION_PERMISSIVE_RELAY,Permissive that allows ignition to proceed,2
+2031-02-25T23:57:19.482,GT,SOE,ALARMED,GT_FUEL_GAS_VENT_VLV_B_CLOSE_CMD,Gas turbine: fuel gas vent valve B close command,2
+2031-02-25T23:57:19.503,GT,SOE,ALARMED,GT_IGNITION_EXCITER_CHANNEL_FAULT,"Ignition exciter channel fault, signal goes low when faulted",2
+2031-02-25T23:57:20.111,GT,SOE,NORMAL,GT_FUEL_GAS_VENT_VLV_B_OPEN_LS,Gas turbine: fuel gas vent valve B open limit switch,1
+2031-02-25T23:57:21.217,GT,SOE,ALARMED,GT_FUEL_GAS_VENT_VLV_B_CLOSED_LS,Gas turbine: fuel gas vent valve B closed limit switch,2
+2031-02-25T23:57:22.441,GT,ALERT,ALARMED,GT_FUEL_GAS_CAVITY_A_PRESS_CTRL_VLV_ERROR_HIGH,Fuel gas cavity A pressure control valve error is high,2
+2031-02-25T23:57:22.761,GT,ALERT,NORMAL,GT_FUEL_GAS_CAVITY_A_PRESS_CTRL_VLV_ERROR_HIGH,Fuel gas cavity A pressure control valve error is high,1
+2031-02-25T23:57:23.321,GT,EVENT,ALARMED,GT_FLAME_DETECTOR_A,Gas turbine: flame detector A,2
+2031-02-25T23:57:23.361,GT,EVENT,ALARMED,GT_FLAME_DETECTOR_D,Gas turbine: flame detector D,2
+2031-02-25T23:57:23.361,GT,EVENT,ALARMED,GT_FLAME_DETECTOR_C,Gas turbine: flame detector C,2
+2031-02-25T23:57:23.361,GT,EVENT,ALARMED,GT_FLAME_DETECTOR_B,Gas turbine: flame detector B,2
+2031-02-25T23:57:23.361,GT,EVENT,ALARMED,GT_FLAME_DETECTED,Combustion flame is detected,2
+2031-02-25T23:57:23.361,GT,EVENT,ALARMED,GT_WARMUP_TIMER,Turbine warm-up timer,2
+2031-02-25T23:57:23.442,GT,SOE,ALARMED,GT_FLAME_ON,Flame is established in the gas turbine combustors,2
+2031-02-25T23:57:23.473,GT,SOE,ALARMED,GT_PERF_HEATER_ON,Fuel gas performance heater is switched on,2
+2031-02-25T23:57:26.081,GT,ALERT,NORMAL,GT_PERF_HTR_HP_INLET_CAVITY_PRESS_HIGH,Fuel performance heater HP inlet cavity pressure is high,1
+2031-02-25T23:57:26.081,GT,ALERT,NORMAL,GT_PERF_HEATER_IP_OUTLET_CAVITY_PRESS_HIGH,Pressure in the fuel gas heater IP outlet cavity is high,1
+2031-02-25T23:57:26.081,GT,ALERT,NORMAL,GT_PERF_HTR_IP_INLET_CAVITY_PRESS_HIGH,Fuel performance heater IP inlet cavity pressure is high,1
+2031-02-25T23:57:26.801,GT,LEVEL_3,ALARMED,GT_LUBE_OIL_COMPT_FAN_DP_LOW,Lube oil compartment fan differential pressure is low,2
+2031-02-25T23:57:26.881,GT,LEVEL_3,NORMAL,GT_LUBE_OIL_COMPT_FAN_DP_LOW,Lube oil compartment fan differential pressure is low,1
+2031-02-25T23:57:29.361,GT,EVENT,NORMAL,GT_IGNITION_PERMISSIVE_STATUS,Permissive to begin ignition is satisfied,1
+2031-02-25T23:57:29.433,GT,SOE,NORMAL,GT_IGNITION_PERMISSIVE_RELAY,Permissive that allows ignition to proceed,1
+2031-02-25T23:57:29.690,GT,SOE,NORMAL,GT_IGNITION_EXCITER_CHANNEL_FAULT,"Ignition exciter channel fault, signal goes low when faulted",1
+2031-02-25T23:57:49.202,GT,DIAG,ALARMED,GT_PERF_HTR_WATER_OUTLET_PRESS_XMTR_A_DEV_HIGH,Perf heater water outlet pressure transmitter A deviates from others,2
+2031-02-25T23:57:51.842,GT,DIAG,NORMAL,GT_PERF_HTR_WATER_OUTLET_PRESS_XMTR_A_DEV_HIGH,Perf heater water outlet pressure transmitter A deviates from others,1
+2031-02-25T23:57:51.842,GT,DIAG,NORMAL,GT_PERF_HTR_WATER_OUTLET_PRESS_XMTR_A_DEV_HIGH,Perf heater water outlet pressure transmitter A deviates from others,1
+2031-02-25T23:59:00.033,GT,SOE,NORMAL,GT_FUEL_GAS_AUX_SSOV_CLOSED_LS,Switch shows the auxiliary safety shutoff valve is closed,1
+2031-02-25T23:59:01.418,GT,SOE,ALARMED,GT_FUEL_GAS_AUX_SSOV_OPEN_LS,Switch shows the auxiliary safety shutoff valve is open,2
+2031-02-25T23:59:09.602,GT,EVENT,ALARMED,GT_FUEL_GAS_CAVITY_A_CTRL_VLV_POS_REF_OVERRIDE,Fuel gas cavity A control valve position reference is overridden,2
+2031-02-25T23:59:40.282,GT,EVENT,ALARMED,GT_SPEED_HP_ACCELERATING,Shaft speed has reached the accelerating speed level,2
+2031-02-25T23:59:40.914,GT,SOE,NORMAL,GT_TURNING_GEAR_LIFT_OIL_PRESS_INTERLOCK,Turning gear interlock based on lift oil pressure,1
+2031-02-25T23:59:41.122,GT,DIAG,ALARMED,GT_TURNING_GEAR_MOTOR_A_STARTER_GROUP_FAULT,Turning gear motor A starter reports a grouped fault,2
+2031-02-25T23:59:42.162,GT,DIAG,ALARMED,GT_TURNING_GEAR_MOTOR_A_NOT_AVAILABLE,Turning gear motor A is not available,2
+2031-02-25T23:59:42.162,GT,ALERT,ALARMED,GT_TURNING_GEAR_MOTOR_A_FAULT,Turning gear motor A has a fault,2

@@ -1,0 +1,28 @@
+﻿Sequence_Type,Avg_Time_From_Start,Tag,State,Description
+starting,+00m 00s,GT_MASTER_CTRL_STARTUP_PERMISSIVE,ALARMED,Master control startup permissive is satisfied
+starting,+00m 07s,GT_MASTER_PROTECTIVE,ALARMED,Master protective signal (unit allowed to run)
+starting,+00m 17s,GT_STATIC_STARTER_CONNECT_COMPLETE,ALARMED,Static starter connection sequence has completed
+starting,+00m 42s,GT_SPEED_COOLDOWN_SLOW_ROLL_START,ALARMED,Speed level at which cooldown slow roll begins
+starting,+01m 09s,GT_SPEED_CRANKING,ALARMED,Shaft speed has reached cranking speed
+starting,+08m 40s,GT_PURGE_VENT_TIMER,ALARMED,Turbine purge/vent timer
+starting,+11m 30s,GT_IGNITION_PERMISSIVE_STATUS,ALARMED,Permissive to begin ignition is satisfied
+starting,+11m 34s,GT_FLAME_DETECTED,ALARMED,Combustion flame is detected
+starting,+13m 28s,GT_SPEED_HP_ACCELERATING,ALARMED,Shaft speed has reached the accelerating speed level
+starting,+17m 38s,GT_SPEED_LEVEL_SIGNAL,ALARMED,Gas turbine: speed level signal
+starting,+17m 56s,GT_SPEED_HP_OPERATING,ALARMED,Shaft speed has reached operating speed
+starting,+18m 07s,GT_SPEED_FIELD_FLASHING,ALARMED,Shaft speed has reached the field flashing level
+starting,+18m 36s,GT_COMPLETE_SEQUENCE,ALARMED,Turbine start sequence is complete
+starting,+19m 54s,EXC1_GEN_BREAKER_AUX_CONTACT,ALARMED,Auxiliary contact state of the generator breaker
+starting,+23m 30s,GT_TEMP_MATCHING_ENABLED,ALARMED,Exhaust temperature matching is enabled
+starting,+78m 14s,GT_TEMP_MATCHING_ENABLED,NORMAL,Exhaust temperature matching is enabled
+starting,+136m 06s,GT_AT_MIN_EMISSION_LOAD,ALARMED,Gas turbine is at its minimum emissions-compliant turndown load
+shutdown,+00m 00s,GT_GEN_BREAKER_STATUS,NORMAL,Generator breaker open/closed status
+shutdown,+00m 11s,GT_SPEED_FIELD_FLASHING,NORMAL,Shaft speed has reached the field flashing level
+shutdown,+00m 13s,GT_SPEED_HP_OPERATING,NORMAL,Shaft speed has reached operating speed
+shutdown,+00m 24s,GT_SPEED_LEVEL_SIGNAL,NORMAL,Gas turbine: speed level signal
+shutdown,+01m 20s,GT_MASTER_PROTECTIVE,NORMAL,Master protective signal (unit allowed to run)
+shutdown,+01m 20s,GT_FLAME_DETECTED,NORMAL,Combustion flame is detected
+shutdown,+01m 36s,GT_SPEED_HP_ACCELERATING,NORMAL,Shaft speed has reached the accelerating speed level
+shutdown,+05m 11s,GT_SPEED_MINIMUM,NORMAL,Shaft speed is above the minimum speed level
+shutdown,+08m 05s,GT_SPEED_CRANKING,NORMAL,Shaft speed has reached cranking speed
+shutdown,+24m 55s,GT_SPEED_COOLDOWN_SLOW_ROLL_START,NORMAL,Speed level at which cooldown slow roll begins

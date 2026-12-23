@@ -1,0 +1,174 @@
+# 이 파일은 scripts/deidentify.py가 자동으로 만든다 — 직접 고치지 말 것.
+# 모든 값은 태그별 0~100% 표준화 기준. 마일스톤 'col'은 config/settings.yaml의 columns 역할 이름.
+# 출력 관련 값은 실제 눈금을 역산할 수 없도록 간격이 일정하지 않은 정수 %로 정했다(PUBLIC_OUTPUT_PCT).
+thresholds:
+  gt_output_offline: 3
+  gt_speed_offline: 0.0195
+  gt_speed_crank: 2.6564
+  st_output_offline: 6
+  st_speed_offline: 0.4129
+  st_speed_rolling: 2.7528
+  gt_output_normal: 40
+  st_output_normal: 55
+  gt_output_shutdown_start: 8
+  st_output_shutdown_start: 17
+milestones:
+  GT:
+    startup:
+    - label: 01.<br>저속 회전
+      mode: closest
+      col: gt_speed
+      target: 2.6564
+    - label: 01-1. 최대 진동<br>(저속~중속)
+      mode: max
+      col: gt_vibration
+      when:
+      - - gt_speed
+        - '>='
+        - 2.6564
+      - - gt_speed
+        - <=
+        - 49.8432
+    - label: 02.<br>중속 회전
+      mode: closest
+      col: gt_speed
+      target: 49.8432
+    - label: 02-1. 최대 진동<br>(중속~정격)
+      mode: max
+      col: gt_vibration
+      when:
+      - - gt_speed
+        - '>'
+        - 49.8432
+      - - gt_speed
+        - <=
+        - 99.5281
+    - label: 03.<br>정격 속도
+      mode: closest
+      col: gt_speed
+      target: 99.5281
+    - label: 03-1. 최대 진동<br>(정격속도·저부하)
+      mode: max
+      col: gt_vibration
+      when:
+      - - gt_speed
+        - '>'
+        - 97.03
+      - - gt_output
+        - <=
+        - 15
+    - label: 04.<br>출력 15%
+      mode: closest
+      col: gt_output
+      target: 15
+    - label: 05.<br>출력 25%
+      mode: closest
+      col: gt_output
+      target: 25
+    - label: 06.<br>출력 40%
+      mode: closest
+      col: gt_output
+      target: 40
+    - label: 07.<br>출력 55%
+      mode: closest
+      col: gt_output
+      target: 55
+    - label: 08.<br>출력 65%
+      mode: closest
+      col: gt_output
+      target: 65
+    - label: 09.<br>출력 80%
+      mode: closest
+      col: gt_output
+      target: 80
+    - label: 10.<br>최대 출력
+      mode: max
+      col: gt_output
+    shutdown:
+    - label: 01.<br>저부하
+      mode: closest
+      col: gt_output
+      target: 8
+    - label: 02.<br>중속 회전
+      mode: closest
+      col: gt_speed
+      target: 49.8432
+    - label: 03.<br>저속 회전
+      mode: closest
+      col: gt_speed
+      target: 2.6564
+  ST:
+    startup:
+    - label: 01.<br>저속 회전
+      mode: closest
+      col: st_speed
+      target: 2.7528
+    - label: 01-1. 최대 진동<br>(저속~중속)
+      mode: max
+      col: st_vibration
+      when:
+      - - st_speed
+        - '>='
+        - 2.7528
+      - - st_speed
+        - <=
+        - 49.5504
+    - label: 02.<br>중속 회전
+      mode: closest
+      col: st_speed
+      target: 49.5504
+    - label: 02-1. 최대 진동<br>(중속~정격)
+      mode: max
+      col: st_vibration
+      when:
+      - - st_speed
+        - '>'
+        - 49.5504
+      - - st_speed
+        - <=
+        - 98.8255
+    - label: 03.<br>정격 속도
+      mode: closest
+      col: st_speed
+      target: 98.8255
+    - label: 03-1. 최대 진동<br>(정격속도·저부하)
+      mode: max
+      col: st_vibration
+      when:
+      - - st_speed
+        - '>'
+        - 96.348
+      - - st_output
+        - <=
+        - 30
+    - label: 04.<br>출력 30%
+      mode: closest
+      col: st_output
+      target: 30
+    - label: 05.<br>출력 55%
+      mode: closest
+      col: st_output
+      target: 55
+    - label: 06.<br>출력 85%
+      mode: closest
+      col: st_output
+      target: 85
+    - label: 07.<br>최대 출력
+      mode: max
+      col: st_output
+    shutdown:
+    - label: 01.<br>저부하
+      mode: closest
+      col: st_output
+      target: 17
+    - label: 02.<br>중속 회전
+      mode: closest
+      col: st_speed
+      target: 49.5504
+    - label: 03.<br>저속 회전
+      mode: closest
+      col: st_speed
+      target: 2.7528
+output_band_size_pct:
+  GT: 15
+  ST: 30

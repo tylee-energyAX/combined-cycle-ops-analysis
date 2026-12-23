@@ -1,0 +1,147 @@
+﻿Sequence_Type,Avg_Time_From_Start,Tag,State,Description
+starting,+00m 00s,ST_LOAD_TO_INLET_PRESS_CTRL_FROM_DCS,ALARMED,Plant DCS selects load handover to inlet pressure control
+starting,+00m 00s,ST_LOAD_TO_IPC_CMD_STATUS,ALARMED,Request state to load up to inlet pressure control
+starting,+00m 00s,ST_STARTUP_SEQ_LOW_RPM_TARGET_REQ,ALARMED,Auto startup sequence requests low speed target
+starting,+00m 00s,ST_CLOSE_VALVES_MODE_SELECTED,NORMAL,Valve closing mode is selected
+starting,+00m 00s,ST_INLET_PRESS_LOAD_MODE_SELECTED,ALARMED,Inlet pressure load mode is selected
+starting,+00m 00s,ST_CLOSE_VALVES_SELECT,NORMAL,Close-valves command selected
+starting,+00m 00s,ST_CLOSE_VALVES_SELECT_FROM_STARTUP_SEQ,NORMAL,Close-valves command from auto startup sequence
+starting,+00m 01s,ST_LOAD_TO_INLET_PRESS_CTRL_FROM_DCS,NORMAL,Plant DCS selects load handover to inlet pressure control
+starting,+00m 01s,ST_HP_EXHAUST_WATER_INJ_VALVE_OPEN,ALARMED,HP exhaust water injection valve confirmed open
+starting,+00m 01s,ST_TURNING_GEAR_ENGAGED_FEEDBACK,NORMAL,Turning gear confirmed in engaged position
+starting,+00m 01s,ST_TURNING_GEAR_DRIVE_JOG_MODE_FEEDBACK,NORMAL,Turning gear drive reports secondary jog mode
+starting,+00m 01s,ST_TURNING_GEAR_DRIVE_NOT_RELEASED,ALARMED,Turning gear drive reports it is not released
+starting,+00m 01s,ST_EQUALIZER_VALVE_LEFT_OPEN,NORMAL,Left equalizing valve open limit switch made
+starting,+00m 02s,ST_FORWARD_FLOW_PERMISSIVE_1,ALARMED,Steam turbine: forward flow permissive 1
+starting,+00m 02s,ST_FORWARD_FLOW_PERMISSIVE_2,ALARMED,Steam turbine: forward flow permissive 2
+starting,+00m 02s,ST_FORWARD_FLOW_PERMISSIVE_3,ALARMED,Steam turbine: forward flow permissive 3
+starting,+00m 04s,ST_LOAD_TO_IPC_CMD_STATUS,NORMAL,Request state to load up to inlet pressure control
+starting,+00m 13s,ST_TURNING_GEAR_ENGAGE_SOLENOID_FORCED_CLOSE,ALARMED,Turning gear engagement solenoid has been forced closed
+starting,+00m 36s,ST_EXCITER_AUTO_MODE_FOR_RESTART,NORMAL,Exciter auto mode chosen for restart
+starting,+00m 56s,ST_SPEED_LEVEL_SIGNAL,ALARMED,Steam turbine: speed level signal
+starting,+01m 33s,ST_STARTUP_SEQ_HIGH_RPM_TARGET_REQ,ALARMED,Auto startup sequence requests high speed target
+starting,+01m 33s,ST_STARTUP_SEQ_LOW_RPM_TARGET_REQ,NORMAL,Auto startup sequence requests low speed target
+starting,+04m 20s,ST_STARTUP_SEQ_HIGH_RPM_TARGET_REQ,NORMAL,Auto startup sequence requests high speed target
+starting,+04m 20s,ST_STARTUP_SEQ_RATED_RPM_TARGET_REQ,ALARMED,Auto startup sequence requests rated speed target
+starting,+04m 42s,ST_LIFT_OIL_GROUP_CTRL_DISCREPANCY,ALARMED,Lift oil group control command and state disagree
+starting,+04m 43s,ST_LIFT_OIL_GROUP_CTRL_DISCREPANCY,NORMAL,Lift oil group control command and state disagree
+starting,+05m 04s,EXC2_STOP_STATE_REACHED,NORMAL,ST exciter: stop state reached
+starting,+05m 04s,EXC2_FIELD_BREAKER_AUX_CONTACT,ALARMED,Field breaker auxiliary contact state
+starting,+05m 04s,EXC2_FIELD_BREAKER_CLOSED,ALARMED,Exciter field breaker is closed
+starting,+05m 04s,ST_EXCITER_STOPPED,NORMAL,Excitation is stopped and the field breaker is open
+starting,+05m 05s,EXC2_RUNNING_STATE_REACHED,ALARMED,Exciter has reached running state
+starting,+05m 33s,ST_AUTO_SYNC_PERMISSIVE_ALARM,ALARMED,Alarm on automatic synchronising permissive
+starting,+05m 33s,ST_AUTO_SYNC_SELECT_FROM_STARTUP_SEQ,ALARMED,Automatic synchronising selected by auto startup sequence
+starting,+05m 33s,ST_FORWARD_FLOW_REQUEST,ALARMED,Auto startup sequence requests forward flow mode
+starting,+05m 34s,ST_AUTO_SYNC_SELECT_FROM_STARTUP_SEQ,NORMAL,Automatic synchronising selected by auto startup sequence
+starting,+06m 45s,ST_AUTO_SYNC_SELECT_INPUT,ALARMED,DCS selects automatic synchronization
+starting,+06m 45s,ST_AUTO_SYNC_SELECT_FROM_DCS,ALARMED,Automatic synchronising selected from plant DCS
+starting,+06m 45s,ST_AUTO_SYNC_SELECT_STATUS,ALARMED,Automatic synchronization selected state
+starting,+06m 45s,ST_AUTO_SYNC_SELECT,ALARMED,Automatic synchronising selected
+starting,+06m 46s,ST_AUTO_SYNC_SELECT_FROM_DCS,NORMAL,Automatic synchronising selected from plant DCS
+starting,+06m 46s,ST_AUTO_SYNC_SELECT,NORMAL,Automatic synchronising selected
+starting,+07m 01s,ST_GEN_OFF_GRID,NORMAL,Generator is off grid; false when on line
+starting,+07m 01s,EXC2_GEN_BREAKER_AUX_CONTACT,ALARMED,Generator breaker auxiliary contact state
+starting,+07m 01s,EXC2_GEN_BREAKER_CLOSED_ONLINE,ALARMED,"Generator breaker closed, unit on line"
+starting,+07m 01s,ST_GEN_CONTROL_PRESET_OFF,NORMAL,Generator control preset to off
+starting,+07m 01s,ST_AUTO_SYNC_PERMISSIVE_ALARM,NORMAL,Alarm on automatic synchronising permissive
+starting,+07m 01s,ST_GEN_SPACE_HEATER_ON_FEEDBACK,NORMAL,Generator space heater is confirmed on
+starting,+09m 02s,ST_FORWARD_FLOW_PERMISSIVE,ALARMED,Forward flow mode is permitted
+starting,+09m 02s,ST_FORWARD_FLOW_ACTIVE,ALARMED,Auto startup sequence forward flow mode active
+starting,+09m 05s,ST_CONTROL_VALVE_A_CLOSED,NORMAL,Main control valve closed limit switch made
+starting,+09m 08s,ST_AFTER_SEAT_DRAIN_VALVE_B_CLOSED,ALARMED,Steam turbine: after seat drain valve B closed
+starting,+09m 08s,ST_REHEAT_INNER_SHELL_DRAIN_CLOSED,ALARMED,Reheat inner casing drain valve closed limit switch made
+starting,+09m 08s,ST_AFTER_SEAT_DRAIN_VALVE_B_OPEN,NORMAL,Steam turbine: after seat drain valve B open
+starting,+09m 08s,ST_REHEAT_INNER_SHELL_DRAIN_OPEN,NORMAL,Reheat inner casing drain valve open limit switch made
+starting,+09m 18s,ST_HP_INNER_SHELL_DRAIN_CLOSED,ALARMED,HP inner casing drain valve closed limit switch made
+starting,+09m 18s,ST_HP_INNER_SHELL_DRAIN_OPEN,NORMAL,HP inner casing drain valve open limit switch made
+starting,+09m 19s,ST_CONTROL_VALVE_MAX_REF_COMPARE,ALARMED,Control valve maximum reference comparison logic
+starting,+09m 20s,ST_AFTER_SEAT_DRAIN_VALVE_A_OPEN,NORMAL,Steam turbine: after seat drain valve A open
+starting,+09m 20s,ST_AFTER_SEAT_DRAIN_VALVE_A_CLOSED,ALARMED,Steam turbine: after seat drain valve A closed
+starting,+09m 22s,ST_FORWARD_FLOW_REQUEST,NORMAL,Auto startup sequence requests forward flow mode
+starting,+09m 24s,ST_INLET_PRESS_CTRL_ON_FROM_DCS,ALARMED,Plant DCS selects inlet pressure control mode
+starting,+09m 24s,ST_IPC_MODE_SELECT_STATUS,ALARMED,Inlet pressure control mode selected state
+starting,+09m 25s,ST_INLET_PRESS_CTRL_ON_FROM_DCS,NORMAL,Plant DCS selects inlet pressure control mode
+starting,+09m 27s,ST_FORWARD_FLOW_PERMISSIVE_1,NORMAL,Steam turbine: forward flow permissive 1
+starting,+09m 27s,ST_FORWARD_FLOW_PERMISSIVE_2,NORMAL,Steam turbine: forward flow permissive 2
+starting,+09m 27s,ST_FORWARD_FLOW_PERMISSIVE_3,NORMAL,Steam turbine: forward flow permissive 3
+starting,+09m 31s,ST_HP_EXHAUST_VALVE_DRAIN_OPEN,NORMAL,HP exhaust valve drain confirmed open
+starting,+09m 31s,ST_HP_EXHAUST_VALVE_DRAIN_CLOSED,ALARMED,HP exhaust valve drain confirmed closed
+starting,+09m 45s,ST_LP_ADMISSION_PERMISSIVE_FROM_DCS,ALARMED,Plant DCS permits LP steam admission
+starting,+09m 48s,ST_IPC_MODE_SELECT_STATUS,NORMAL,Inlet pressure control mode selected state
+starting,+11m 45s,ST_ADMISSION_CV_BEFORE_SEAT_DRAIN_OPEN,NORMAL,Drain upstream of admission control valve seat is open
+starting,+11m 45s,ST_ADMISSION_CV_BEFORE_SEAT_DRAIN_CLOSED,ALARMED,Drain upstream of admission control valve seat is closed
+starting,+11m 45s,ST_ADMISSION_CV_AFTER_SEAT_DRAIN_OPEN,NORMAL,Drain downstream of admission control valve seat is open
+starting,+11m 45s,ST_ADMISSION_CV_AFTER_SEAT_DRAIN_CLOSED,ALARMED,Drain downstream of admission control valve seat is closed
+starting,+11m 47s,ST_ADMISSION_CTRL_VALVE_A_CLOSED,NORMAL,Steam turbine: admission control valve A closed
+starting,+12m 18s,ST_IMMERSION_HEATERS_FORCE_OFF,ALARMED,Group of immersion heaters forced off
+starting,+19m 14s,ST_FORWARD_FLOW_INTERCEPT_VLV_GAIN_SELECT,ALARMED,Gain selection for intercept valves in forward flow
+shutdown,-01m 09s,ST_AUTO_STOP_SELECT_INPUT,ALARMED,DCS initiates automatic shutdown sequence
+shutdown,-01m 09s,ST_AUTO_STOP_SELECT_FROM_DCS,ALARMED,Auto stop shutdown selected from plant DCS
+shutdown,-01m 09s,ST_LP_ADMISSION_OPEN_FLOW_LIMITED,ALARMED,LP admission allowed to open but flow is being limited
+shutdown,-01m 08s,ST_AUTO_STOP_SELECT_FROM_DCS,NORMAL,Auto stop shutdown selected from plant DCS
+shutdown,-01m 02s,ST_AUTO_STOP_SELECT_INPUT,NORMAL,DCS initiates automatic shutdown sequence
+shutdown,-00m 18s,ST_FORWARD_FLOW_PERMISSIVE,NORMAL,Forward flow mode is permitted
+shutdown,-00m 18s,ST_FORWARD_FLOW_ACTIVE,NORMAL,Auto startup sequence forward flow mode active
+shutdown,-00m 18s,ST_FORWARD_FLOW_INTERCEPT_VLV_GAIN_SELECT,NORMAL,Gain selection for intercept valves in forward flow
+shutdown,-00m 18s,ST_LP_ADMISSION_OPEN_FLOW_LIMITED,NORMAL,LP admission allowed to open but flow is being limited
+shutdown,-00m 18s,ST_ADMISSION_CTRL_VALVE_A_CLOSED,ALARMED,Steam turbine: admission control valve A closed
+shutdown,-00m 17s,ST_AFTER_SEAT_DRAIN_VALVE_B_OPEN,ALARMED,Steam turbine: after seat drain valve B open
+shutdown,-00m 17s,ST_HP_INNER_SHELL_DRAIN_OPEN,ALARMED,HP inner casing drain valve open limit switch made
+shutdown,-00m 17s,ST_REHEAT_INNER_SHELL_DRAIN_OPEN,ALARMED,Reheat inner casing drain valve open limit switch made
+shutdown,-00m 17s,ST_AFTER_SEAT_DRAIN_VALVE_B_CLOSED,NORMAL,Steam turbine: after seat drain valve B closed
+shutdown,-00m 17s,ST_HP_INNER_SHELL_DRAIN_CLOSED,NORMAL,HP inner casing drain valve closed limit switch made
+shutdown,-00m 17s,ST_REHEAT_INNER_SHELL_DRAIN_CLOSED,NORMAL,Reheat inner casing drain valve closed limit switch made
+shutdown,-00m 16s,ST_HP_EXHAUST_VALVE_DRAIN_CLOSED,NORMAL,HP exhaust valve drain confirmed closed
+shutdown,-00m 16s,ST_HP_EXHAUST_VALVE_DRAIN_OPEN,ALARMED,HP exhaust valve drain confirmed open
+shutdown,-00m 16s,ST_AFTER_SEAT_DRAIN_VALVE_A_CLOSED,NORMAL,Steam turbine: after seat drain valve A closed
+shutdown,-00m 16s,ST_AFTER_SEAT_DRAIN_VALVE_A_OPEN,ALARMED,Steam turbine: after seat drain valve A open
+shutdown,-00m 04s,ST_ADMISSION_CV_AFTER_SEAT_DRAIN_CLOSED,NORMAL,Drain downstream of admission control valve seat is closed
+shutdown,-00m 04s,ST_ADMISSION_CV_AFTER_SEAT_DRAIN_OPEN,ALARMED,Drain downstream of admission control valve seat is open
+shutdown,-00m 03s,ST_CONTROL_VALVE_A_CLOSED,ALARMED,Main control valve closed limit switch made
+shutdown,-00m 03s,ST_GEN_CONTROL_MODE_OFF,ALARMED,Generator control mode is off
+shutdown,-00m 03s,ST_GEN_CONTROL_PRESET_OFF,ALARMED,Generator control preset to off
+shutdown,-00m 03s,ST_STARTUP_SEQ_RATED_RPM_TARGET_REQ,NORMAL,Auto startup sequence requests rated speed target
+shutdown,-00m 03s,ST_INLET_PRESS_LOAD_MODE_SELECTED,NORMAL,Inlet pressure load mode is selected
+shutdown,-00m 03s,ST_CLOSE_VALVES_SELECT,ALARMED,Close-valves command selected
+shutdown,-00m 02s,ST_CONTROL_VALVE_TRIGGER_EVENT,ALARMED,Control valve fast-action trigger event occurred
+shutdown,-00m 02s,ST_INTERCEPT_VALVE_TRIGGER_EVENT,ALARMED,Intercept valve fast-action trigger event occurred
+shutdown,-00m 02s,ST_REHEAT_STOP_VALVE_A_CLOSED,ALARMED,Steam turbine: reheat stop valve A closed
+shutdown,-00m 00s,ST_GEN_PROTECTION_RELAY_B_TRIP_INPUT,ALARMED,Second generator protection relay has operated
+shutdown,-00m 00s,ST_GEN_PROTECTION_RELAY_A_TRIP_INPUT,ALARMED,First generator protection relay has operated
+shutdown,-00m 00s,ST_GEN_PROTECTION_RELAY_B_TRIP_ALARM,ALARMED,Generator protection relay A has tripped
+shutdown,-00m 00s,ST_GEN_PROTECTION_RELAY_TRIP_ALARM,ALARMED,Generator protection relay B has tripped
+shutdown,-00m 00s,EXC2_GEN_BREAKER_AUX_CONTACT,NORMAL,Generator breaker auxiliary contact state
+shutdown,+00m 00s,EXC2_GEN_BREAKER_CLOSED_ONLINE,NORMAL,"Generator breaker closed, unit on line"
+shutdown,+00m 00s,ST_GEN_OFF_GRID,ALARMED,Generator is off grid; false when on line
+shutdown,+00m 00s,ST_GEN_BREAKER_OPENED,ALARMED,Generator circuit breaker has opened
+shutdown,+00m 00s,ST_GEN_PROTECTION_RELAY_B_TRIP_INPUT,NORMAL,Second generator protection relay has operated
+shutdown,+00m 00s,ST_GEN_PROTECTION_RELAY_A_TRIP_INPUT,NORMAL,First generator protection relay has operated
+shutdown,+00m 00s,ST_GEN_SPACE_HEATER_ON_FEEDBACK,ALARMED,Generator space heater is confirmed on
+shutdown,+00m 00s,ST_GEN_PROTECTION_RELAY_B_TRIP_ALARM,NORMAL,Generator protection relay A has tripped
+shutdown,+00m 00s,ST_GEN_PROTECTION_RELAY_TRIP_ALARM,NORMAL,Generator protection relay B has tripped
+shutdown,+00m 00s,ST_AUTO_SYNC_SELECT_INPUT,NORMAL,DCS selects automatic synchronization
+shutdown,+00m 00s,ST_AUTO_SYNC_SELECT_STATUS,NORMAL,Automatic synchronization selected state
+shutdown,+00m 02s,ST_GEN_BREAKER_OPENED,NORMAL,Generator circuit breaker has opened
+shutdown,+00m 02s,ST_LP_ADMISSION_PERMISSIVE_FROM_DCS,NORMAL,Plant DCS permits LP steam admission
+shutdown,+00m 03s,ST_CONTROL_VALVE_TRIGGER_EVENT,NORMAL,Control valve fast-action trigger event occurred
+shutdown,+00m 03s,ST_INTERCEPT_VALVE_TRIGGER_EVENT,NORMAL,Intercept valve fast-action trigger event occurred
+shutdown,+00m 23s,EXC2_RUNNING_STATE_REACHED,NORMAL,Exciter has reached running state
+shutdown,+00m 27s,ST_HP_EXHAUST_WATER_INJ_VALVE_OPEN,NORMAL,HP exhaust water injection valve confirmed open
+shutdown,+00m 27s,ST_HP_EXHAUST_WATER_INJ_VALVE_CLOSED,ALARMED,HP exhaust water injection valve confirmed closed
+shutdown,+00m 29s,EXC2_FIELD_BREAKER_AUX_CONTACT,NORMAL,Field breaker auxiliary contact state
+shutdown,+00m 29s,EXC2_FIELD_BREAKER_CLOSED,NORMAL,Exciter field breaker is closed
+shutdown,+00m 29s,EXC2_STOP_STATE_REACHED,ALARMED,ST exciter: stop state reached
+shutdown,+00m 29s,ST_EXCITER_STOPPED,ALARMED,Excitation is stopped and the field breaker is open
+shutdown,+00m 31s,ST_FLOW_CTRL_LOOP_FORCE_CMD,NORMAL,Steam turbine: flow control loop force command
+shutdown,+00m 31s,ST_FLOW_CTRL_LOOP_OVERRIDE_CMD,ALARMED,Steam turbine: flow control loop override command
+shutdown,+01m 05s,ST_LIFT_OIL_PUMPS_OFF_BELOW_AUTO_SPEED,ALARMED,Lift oil pumps off while speed is below auto-start point
+shutdown,+01m 13s,ST_LIFT_OIL_GROUP_CTRL_DISCREPANCY,ALARMED,Lift oil group control command and state disagree
+shutdown,+01m 13s,ST_TURNING_GEAR_GROUP_DISCREPANCY,ALARMED,Turning gear group commanded and actual states disagree
+shutdown,+01m 17s,ST_START_PERMISSIVE_FROM_DCS,NORMAL,Plant DCS permits turbine start
+shutdown,+01m 18s,ST_LIFT_OIL_PUMPS_OFF_BELOW_AUTO_SPEED,NORMAL,Lift oil pumps off while speed is below auto-start point
+shutdown,+01m 18s,ST_LIFT_OIL_GROUP_CTRL_DISCREPANCY,NORMAL,Lift oil group control command and state disagree
+shutdown,+01m 18s,ST_TURNING_GEAR_GROUP_DISCREPANCY,NORMAL,Turning gear group commanded and actual states disagree
+shutdown,+27m 05s,ST_IMMERSION_HEATERS_FORCE_OFF,NORMAL,Group of immersion heaters forced off
+shutdown,+36m 21s,ST_SPEED_LEVEL_SIGNAL,NORMAL,Steam turbine: speed level signal
+shutdown,+40m 05s,ST_EXCITER_AUTO_MODE_FOR_RESTART,ALARMED,Exciter auto mode chosen for restart
